@@ -1,0 +1,31 @@
+{
+    "id": "E701E298",
+    "path": "~/GitHub/aed/10-associacao-quantitativas.qmd",
+    "project_path": "10-associacao-quantitativas.qmd",
+    "type": "quarto_markdown",
+    "hash": "1730349878",
+    "contents": "",
+    "dirty": false,
+    "created": 1794948799327.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "cursorPosition": "637,0",
+        "scrollLine": "0",
+        "rmdVisualModeLocation": "27105:106358.21875"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1792553147,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1792553147,
+    "read_only": false,
+    "read_only_alternatives": []
+}

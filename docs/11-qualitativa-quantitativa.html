@@ -134,7 +134,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles2.css">
+<link rel="stylesheet" href="scssdefaults.css">
 </head>
 
 <body class="nav-sidebar docked">
@@ -288,7 +288,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12-extensoes-analise-multivariada.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">15-analise-multivariada</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Extensões para dados multivariados</span></span></a>
   </div>
 </li>
       </ul>
@@ -328,30 +328,41 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#exemplo-2" id="toc-exemplo-2" class="nav-link" data-scroll-target="#exemplo-2"><span class="header-section-number">11.12.1</span> Exemplo</a></li>
   </ul></li>
-  <li><a href="#tamanhos-de-grupo-diferentes" id="toc-tamanhos-de-grupo-diferentes" class="nav-link" data-scroll-target="#tamanhos-de-grupo-diferentes"><span class="header-section-number">11.13</span> Tamanhos de grupo diferentes</a></li>
-  <li><a href="#comparação-descritiva-e-inferência-estatística" id="toc-comparação-descritiva-e-inferência-estatística" class="nav-link" data-scroll-target="#comparação-descritiva-e-inferência-estatística"><span class="header-section-number">11.14</span> Comparação descritiva e inferência estatística</a></li>
-  <li><a href="#exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento" id="toc-exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento" class="nav-link" data-scroll-target="#exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento"><span class="header-section-number">11.15</span> Exemplo integrado: meio de transporte e tempo de deslocamento</a></li>
-  <li><a href="#laboratório-no-r" id="toc-laboratório-no-r" class="nav-link" data-scroll-target="#laboratório-no-r"><span class="header-section-number">11.16</span> Laboratório no R</a>
+  <li><a href="#quantificando-a-associação-por-meio-da-variância" id="toc-quantificando-a-associação-por-meio-da-variância" class="nav-link" data-scroll-target="#quantificando-a-associação-por-meio-da-variância"><span class="header-section-number">11.13</span> Quantificando a associação por meio da variância</a>
   <ul class="collapse">
-  <li><a href="#preparando-os-dados" id="toc-preparando-os-dados" class="nav-link" data-scroll-target="#preparando-os-dados"><span class="header-section-number">11.16.1</span> Preparando os dados</a></li>
-  <li><a href="#número-de-observações-por-grupo" id="toc-número-de-observações-por-grupo" class="nav-link" data-scroll-target="#número-de-observações-por-grupo"><span class="header-section-number">11.16.2</span> Número de observações por grupo</a></li>
-  <li><a href="#tabela-de-medidas-resumo-por-grupo" id="toc-tabela-de-medidas-resumo-por-grupo" class="nav-link" data-scroll-target="#tabela-de-medidas-resumo-por-grupo"><span class="header-section-number">11.16.3</span> Tabela de medidas resumo por grupo</a></li>
-  <li><a href="#diferença-absoluta-entre-dois-grupos" id="toc-diferença-absoluta-entre-dois-grupos" class="nav-link" data-scroll-target="#diferença-absoluta-entre-dois-grupos"><span class="header-section-number">11.16.4</span> Diferença absoluta entre dois grupos</a></li>
-  <li><a href="#diferença-relativa" id="toc-diferença-relativa" class="nav-link" data-scroll-target="#diferença-relativa"><span class="header-section-number">11.16.5</span> Diferença relativa</a></li>
-  <li><a href="#boxplots-lado-a-lado-1" id="toc-boxplots-lado-a-lado-1" class="nav-link" data-scroll-target="#boxplots-lado-a-lado-1"><span class="header-section-number">11.16.6</span> Boxplots lado a lado</a></li>
-  <li><a href="#boxplot-com-os-dados-individuais" id="toc-boxplot-com-os-dados-individuais" class="nav-link" data-scroll-target="#boxplot-com-os-dados-individuais"><span class="header-section-number">11.16.7</span> Boxplot com os dados individuais</a></li>
-  <li><a href="#histogramas-por-grupo-1" id="toc-histogramas-por-grupo-1" class="nav-link" data-scroll-target="#histogramas-por-grupo-1"><span class="header-section-number">11.16.8</span> Histogramas por grupo</a></li>
-  <li><a href="#histogramas-em-densidade" id="toc-histogramas-em-densidade" class="nav-link" data-scroll-target="#histogramas-em-densidade"><span class="header-section-number">11.16.9</span> Histogramas em densidade</a></li>
-  <li><a href="#curvas-de-densidade" id="toc-curvas-de-densidade" class="nav-link" data-scroll-target="#curvas-de-densidade"><span class="header-section-number">11.16.10</span> Curvas de densidade</a></li>
-  <li><a href="#gráfico-de-pontos" id="toc-gráfico-de-pontos" class="nav-link" data-scroll-target="#gráfico-de-pontos"><span class="header-section-number">11.16.11</span> Gráfico de pontos</a></li>
-  <li><a href="#gráfico-de-violino-1" id="toc-gráfico-de-violino-1" class="nav-link" data-scroll-target="#gráfico-de-violino-1"><span class="header-section-number">11.16.12</span> Gráfico de violino</a></li>
-  <li><a href="#comparação-por-outra-variável-qualitativa" id="toc-comparação-por-outra-variável-qualitativa" class="nav-link" data-scroll-target="#comparação-por-outra-variável-qualitativa"><span class="header-section-number">11.16.13</span> Comparação por outra variável qualitativa</a></li>
-  <li><a href="#roteiro-para-uma-análise-exploratória-completa" id="toc-roteiro-para-uma-análise-exploratória-completa" class="nav-link" data-scroll-target="#roteiro-para-uma-análise-exploratória-completa"><span class="header-section-number">11.16.14</span> Roteiro para uma análise exploratória completa</a></li>
-  <li><a href="#exemplo-de-conclusão-exploratória" id="toc-exemplo-de-conclusão-exploratória" class="nav-link" data-scroll-target="#exemplo-de-conclusão-exploratória"><span class="header-section-number">11.16.15</span> Exemplo de conclusão exploratória</a></li>
+  <li><a href="#variância-total" id="toc-variância-total" class="nav-link" data-scroll-target="#variância-total"><span class="header-section-number">11.13.1</span> Variância total</a></li>
+  <li><a href="#variâncias-dentro-dos-grupos" id="toc-variâncias-dentro-dos-grupos" class="nav-link" data-scroll-target="#variâncias-dentro-dos-grupos"><span class="header-section-number">11.13.2</span> Variâncias dentro dos grupos</a></li>
+  <li><a href="#variância-média-dentro-dos-grupos" id="toc-variância-média-dentro-dos-grupos" class="nav-link" data-scroll-target="#variância-média-dentro-dos-grupos"><span class="header-section-number">11.13.3</span> Variância média dentro dos grupos</a></li>
+  <li><a href="#interpretando-a-variância-dentro-dos-grupos" id="toc-interpretando-a-variância-dentro-dos-grupos" class="nav-link" data-scroll-target="#interpretando-a-variância-dentro-dos-grupos"><span class="header-section-number">11.13.4</span> Interpretando a variância dentro dos grupos</a></li>
+  <li><a href="#grau-de-associação-baseado-na-redução-da-variância" id="toc-grau-de-associação-baseado-na-redução-da-variância" class="nav-link" data-scroll-target="#grau-de-associação-baseado-na-redução-da-variância"><span class="header-section-number">11.13.5</span> Grau de associação baseado na redução da variância</a></li>
+  <li><a href="#outra-forma-de-compreender-o-r2" id="toc-outra-forma-de-compreender-o-r2" class="nav-link" data-scroll-target="#outra-forma-de-compreender-o-r2"><span class="header-section-number">11.13.6</span> Outra forma de compreender o (R^2)</a></li>
+  <li><a href="#exemplo-3" id="toc-exemplo-3" class="nav-link" data-scroll-target="#exemplo-3"><span class="header-section-number">11.13.7</span> Exemplo</a></li>
+  <li><a href="#um-cuidado-com-o-cálculo-da-variância" id="toc-um-cuidado-com-o-cálculo-da-variância" class="nav-link" data-scroll-target="#um-cuidado-com-o-cálculo-da-variância"><span class="header-section-number">11.13.8</span> Um cuidado com o cálculo da variância</a></li>
   </ul></li>
-  <li><a href="#síntese" id="toc-síntese" class="nav-link" data-scroll-target="#síntese"><span class="header-section-number">11.17</span> Síntese</a></li>
-  <li><a href="#exercícios-teóricos" id="toc-exercícios-teóricos" class="nav-link" data-scroll-target="#exercícios-teóricos"><span class="header-section-number">11.18</span> Exercícios teóricos</a></li>
-  <li><a href="#exercícios-no-r" id="toc-exercícios-no-r" class="nav-link" data-scroll-target="#exercícios-no-r"><span class="header-section-number">11.19</span> Exercícios no R</a></li>
+  <li><a href="#tamanhos-de-grupo-diferentes" id="toc-tamanhos-de-grupo-diferentes" class="nav-link" data-scroll-target="#tamanhos-de-grupo-diferentes"><span class="header-section-number">11.14</span> Tamanhos de grupo diferentes</a></li>
+  <li><a href="#comparação-descritiva-e-inferência-estatística" id="toc-comparação-descritiva-e-inferência-estatística" class="nav-link" data-scroll-target="#comparação-descritiva-e-inferência-estatística"><span class="header-section-number">11.15</span> Comparação descritiva e inferência estatística</a></li>
+  <li><a href="#exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento" id="toc-exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento" class="nav-link" data-scroll-target="#exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento"><span class="header-section-number">11.16</span> Exemplo integrado: meio de transporte e tempo de deslocamento</a></li>
+  <li><a href="#laboratório-no-r" id="toc-laboratório-no-r" class="nav-link" data-scroll-target="#laboratório-no-r"><span class="header-section-number">11.17</span> Laboratório no R</a>
+  <ul class="collapse">
+  <li><a href="#preparando-os-dados" id="toc-preparando-os-dados" class="nav-link" data-scroll-target="#preparando-os-dados"><span class="header-section-number">11.17.1</span> Preparando os dados</a></li>
+  <li><a href="#número-de-observações-por-grupo" id="toc-número-de-observações-por-grupo" class="nav-link" data-scroll-target="#número-de-observações-por-grupo"><span class="header-section-number">11.17.2</span> Número de observações por grupo</a></li>
+  <li><a href="#tabela-de-medidas-resumo-por-grupo" id="toc-tabela-de-medidas-resumo-por-grupo" class="nav-link" data-scroll-target="#tabela-de-medidas-resumo-por-grupo"><span class="header-section-number">11.17.3</span> Tabela de medidas resumo por grupo</a></li>
+  <li><a href="#diferença-absoluta-entre-dois-grupos" id="toc-diferença-absoluta-entre-dois-grupos" class="nav-link" data-scroll-target="#diferença-absoluta-entre-dois-grupos"><span class="header-section-number">11.17.4</span> Diferença absoluta entre dois grupos</a></li>
+  <li><a href="#diferença-relativa" id="toc-diferença-relativa" class="nav-link" data-scroll-target="#diferença-relativa"><span class="header-section-number">11.17.5</span> Diferença relativa</a></li>
+  <li><a href="#boxplots-lado-a-lado-1" id="toc-boxplots-lado-a-lado-1" class="nav-link" data-scroll-target="#boxplots-lado-a-lado-1"><span class="header-section-number">11.17.6</span> Boxplots lado a lado</a></li>
+  <li><a href="#boxplot-com-os-dados-individuais" id="toc-boxplot-com-os-dados-individuais" class="nav-link" data-scroll-target="#boxplot-com-os-dados-individuais"><span class="header-section-number">11.17.7</span> Boxplot com os dados individuais</a></li>
+  <li><a href="#histogramas-por-grupo-1" id="toc-histogramas-por-grupo-1" class="nav-link" data-scroll-target="#histogramas-por-grupo-1"><span class="header-section-number">11.17.8</span> Histogramas por grupo</a></li>
+  <li><a href="#histogramas-em-densidade" id="toc-histogramas-em-densidade" class="nav-link" data-scroll-target="#histogramas-em-densidade"><span class="header-section-number">11.17.9</span> Histogramas em densidade</a></li>
+  <li><a href="#curvas-de-densidade" id="toc-curvas-de-densidade" class="nav-link" data-scroll-target="#curvas-de-densidade"><span class="header-section-number">11.17.10</span> Curvas de densidade</a></li>
+  <li><a href="#gráfico-de-pontos" id="toc-gráfico-de-pontos" class="nav-link" data-scroll-target="#gráfico-de-pontos"><span class="header-section-number">11.17.11</span> Gráfico de pontos</a></li>
+  <li><a href="#gráfico-de-violino-1" id="toc-gráfico-de-violino-1" class="nav-link" data-scroll-target="#gráfico-de-violino-1"><span class="header-section-number">11.17.12</span> Gráfico de violino</a></li>
+  <li><a href="#comparação-por-outra-variável-qualitativa" id="toc-comparação-por-outra-variável-qualitativa" class="nav-link" data-scroll-target="#comparação-por-outra-variável-qualitativa"><span class="header-section-number">11.17.13</span> Comparação por outra variável qualitativa</a></li>
+  <li><a href="#roteiro-para-uma-análise-exploratória-completa" id="toc-roteiro-para-uma-análise-exploratória-completa" class="nav-link" data-scroll-target="#roteiro-para-uma-análise-exploratória-completa"><span class="header-section-number">11.17.14</span> Roteiro para uma análise exploratória completa</a></li>
+  <li><a href="#exemplo-de-conclusão-exploratória" id="toc-exemplo-de-conclusão-exploratória" class="nav-link" data-scroll-target="#exemplo-de-conclusão-exploratória"><span class="header-section-number">11.17.15</span> Exemplo de conclusão exploratória</a></li>
+  </ul></li>
+  <li><a href="#síntese" id="toc-síntese" class="nav-link" data-scroll-target="#síntese"><span class="header-section-number">11.18</span> Síntese</a></li>
+  <li><a href="#exercícios-teóricos" id="toc-exercícios-teóricos" class="nav-link" data-scroll-target="#exercícios-teóricos"><span class="header-section-number">11.19</span> Exercícios teóricos</a></li>
+  <li><a href="#exercícios-no-r" id="toc-exercícios-no-r" class="nav-link" data-scroll-target="#exercícios-no-r"><span class="header-section-number">11.20</span> Exercícios no R</a></li>
   </ul>
 </nav>
     </div>
@@ -529,7 +540,7 @@ O objeto da comparação é a distribuição
 </ul>
 <section id="exemplo-1" class="level3" data-number="11.2.1">
 <h3 data-number="11.2.1" class="anchored" data-anchor-id="exemplo-1"><span class="header-section-number">11.2.1</span> Exemplo</h3>
-<p>Para os dados da <span class="quarto-unresolved-ref">?tbl-exemplo-turno-notas</span>:</p>
+<p>Para os dados da <a href="#tbl-exemplo-turno-notas" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-exemplo-turno-notas</span></a>:</p>
 <table class="caption-top table">
 <caption>Medidas resumo das notas por turno.</caption>
 <thead>
@@ -564,7 +575,7 @@ O objeto da comparação é a distribuição
 </tr>
 </tbody>
 </table>
-<p>A <span class="quarto-unresolved-ref">?tbl-resumo-turno-notas</span> sugere duas diferenças:</p>
+<p>A <a href="#tbl-resumo-turno-notas" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-resumo-turno-notas</span></a> sugere duas diferenças:</p>
 <ol type="1">
 <li>as notas do turno da manhã estão, em geral, em uma posição mais elevada;</li>
 <li>o turno da noite apresenta maior dispersão.</li>
@@ -785,7 +796,7 @@ Figura&nbsp;11.1: Tempo de deslocamento dos estudantes segundo o meio de transpo
 </div>
 </div>
 </div>
-<p>A <a href="#fig-boxplot-transporte-tempo" class="quarto-xref">Figura&nbsp;<span>11.1</span></a> permite observar que os estudantes que utilizam ônibus apresentam tempos geralmente mais elevados e também maior dispersão que vários dos demais grupos.</p>
+<p>A <a href="#fig-boxplot-transporte-tempo" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-boxplot-transporte-tempo</span></a> permite observar que os estudantes que utilizam ônibus apresentam tempos geralmente mais elevados e também maior dispersão que vários dos demais grupos.</p>
 <p>A comparação, entretanto, não deve se limitar à mediana. Devemos observar a caixa inteira, os bigodes e possíveis pontos extremos.</p>
 <div class="callout callout-style-default callout-important callout-titled" title="Boxplots lado a lado favorecem comparações">
 <div class="callout-header d-flex align-content-center">
@@ -820,7 +831,7 @@ Figura&nbsp;11.2: Distribuições do tempo de deslocamento por meio de transport
 </div>
 </div>
 </div>
-<p>Na <a href="#fig-histogramas-transporte-tempo" class="quarto-xref">Figura&nbsp;<span>11.2</span></a>, cada painel representa a distribuição condicionada a uma categoria de transporte.</p>
+<p>Na <a href="#fig-histogramas-transporte-tempo" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-histogramas-transporte-tempo</span></a>, cada painel representa a distribuição condicionada a uma categoria de transporte.</p>
 <p>Para comparar corretamente os grupos, é recomendável manter:</p>
 <ul>
 <li>a mesma largura de classe;</li>
@@ -848,7 +859,7 @@ Figura&nbsp;11.3: Curvas de densidade do tempo de deslocamento para três meios 
 </div>
 </div>
 </div>
-<p>A <a href="#fig-densidade-transporte-tempo" class="quarto-xref">Figura&nbsp;<span>11.3</span></a> enfatiza diferenças de posição e forma.</p>
+<p>A <a href="#fig-densidade-transporte-tempo" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-densidade-transporte-tempo</span></a> enfatiza diferenças de posição e forma.</p>
 <div class="callout callout-style-default callout-warning callout-titled" title="A curva de densidade é uma suavização">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -882,7 +893,7 @@ Figura&nbsp;11.4: Valores individuais do tempo de deslocamento por meio de trans
 </div>
 </div>
 </div>
-<p>A <a href="#fig-pontos-transporte-tempo" class="quarto-xref">Figura&nbsp;<span>11.4</span></a> preserva os valores individuais e permite perceber o tamanho de cada grupo.</p>
+<p>A <a href="#fig-pontos-transporte-tempo" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-pontos-transporte-tempo</span></a> preserva os valores individuais e permite perceber o tamanho de cada grupo.</p>
 <p>Isso é especialmente importante quando alguns grupos possuem poucas observações.</p>
 </section>
 <section id="gráfico-de-violino" class="level2" data-number="11.11">
@@ -903,7 +914,7 @@ Figura&nbsp;11.5: Gráficos de violino do tempo de deslocamento segundo o meio d
 </div>
 </div>
 </div>
-<p>A <a href="#fig-violino-transporte-tempo-cap11" class="quarto-xref">Figura&nbsp;<span>11.5</span></a> combina duas informações:</p>
+<p>A <a href="#fig-violino-transporte-tempo-cap11" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-violino-transporte-tempo-cap11</span></a> combina duas informações:</p>
 <ul>
 <li>o boxplot resume posição e dispersão;</li>
 <li>o violino destaca a forma estimada da distribuição.</li>
@@ -948,8 +959,207 @@ Associação em perspectiva descritiva
 </div>
 </section>
 </section>
-<section id="tamanhos-de-grupo-diferentes" class="level2" data-number="11.13">
-<h2 data-number="11.13" class="anchored" data-anchor-id="tamanhos-de-grupo-diferentes"><span class="header-section-number">11.13</span> Tamanhos de grupo diferentes</h2>
+<section id="quantificando-a-associação-por-meio-da-variância" class="level2" data-number="11.13">
+<h2 data-number="11.13" class="anchored" data-anchor-id="quantificando-a-associação-por-meio-da-variância"><span class="header-section-number">11.13</span> Quantificando a associação por meio da variância</h2>
+<p>Até aqui, avaliamos a associação entre uma variável qualitativa e uma variável quantitativa comparando as distribuições da variável quantitativa entre os grupos.</p>
+<p>Diferenças de médias, medianas, dispersões e formas, juntamente com as representações gráficas, permitem identificar se os grupos apresentam comportamentos distintos.</p>
+<p>Podemos avançar um pouco mais e perguntar:</p>
+<blockquote class="blockquote">
+<p><strong>Quanto da variabilidade total da variável quantitativa está relacionado às diferenças entre as categorias da variável qualitativa?</strong></p>
+</blockquote>
+<p>Uma forma de responder a essa pergunta consiste em comparar:</p>
+<ol type="1">
+<li>a variabilidade da variável quantitativa quando todos os indivíduos são considerados conjuntamente;</li>
+<li>a variabilidade que permanece <strong>dentro dos grupos</strong> depois que os indivíduos são separados segundo a variável qualitativa.</li>
+</ol>
+<p>Considere:</p>
+<ul>
+<li>(G): variável qualitativa, com categorias (g_1,g_2,,g_k);</li>
+<li>(Y): variável quantitativa;</li>
+<li>(n_j): número de observações pertencentes ao grupo (g_j);</li>
+<li>(n): número total de observações.</li>
+</ul>
+<section id="variância-total" class="level3" data-number="11.13.1">
+<h3 data-number="11.13.1" class="anchored" data-anchor-id="variância-total"><span class="header-section-number">11.13.1</span> Variância total</h3>
+<p>Inicialmente, ignoramos a informação sobre os grupos e calculamos a variância de (Y) considerando conjuntamente todas as observações:</p>
+<p>[ (Y) = _{i=1}^{n} (y_i-{y})^2. ]</p>
+<p>Essa quantidade mede a <strong>variabilidade total</strong> existente nos dados.</p>
+<p>Se as categorias da variável qualitativa estiverem relacionadas aos valores de (Y), parte dessa variabilidade poderá ser atribuída às diferenças existentes entre os grupos.</p>
+</section>
+<section id="variâncias-dentro-dos-grupos" class="level3" data-number="11.13.2">
+<h3 data-number="11.13.2" class="anchored" data-anchor-id="variâncias-dentro-dos-grupos"><span class="header-section-number">11.13.2</span> Variâncias dentro dos grupos</h3>
+<p>Em seguida, calculamos separadamente a variância de (Y) dentro de cada categoria de (G).</p>
+<p>Para o grupo (g_j),</p>
+<p>[ <em>j(Y) = </em>{i g_j} (y_i-{y}_j)^2, ]</p>
+<p>em que ({y}_j) é a média da variável quantitativa no grupo (g_j).</p>
+<p>Teremos, portanto,</p>
+<p>[ _1(Y), _2(Y), , _k(Y). ]</p>
+<p>Essas variâncias descrevem a heterogeneidade que permanece <strong>entre indivíduos pertencentes ao mesmo grupo</strong>.</p>
+<p>Entretanto, simplesmente calcular a média aritmética dessas variâncias não é adequado quando os grupos possuem tamanhos diferentes.</p>
+<p>Um grupo com 40 indivíduos deve ter maior participação na medida global do que um grupo com apenas 5 indivíduos.</p>
+<p>Por isso, utilizamos uma <strong>média ponderada das variâncias dentro dos grupos</strong>.</p>
+</section>
+<section id="variância-média-dentro-dos-grupos" class="level3" data-number="11.13.3">
+<h3 data-number="11.13.3" class="anchored" data-anchor-id="variância-média-dentro-dos-grupos"><span class="header-section-number">11.13.3</span> Variância média dentro dos grupos</h3>
+<p>A variância média dentro dos grupos é definida por</p>
+<p>[ (Y) = . ]</p>
+<p>Como</p>
+<p>[ _{j=1}^{k}n_j=n, ]</p>
+<p>podemos escrever também</p>
+<p>[ (Y) = _{j=1}^{k} _j(Y). ]</p>
+<p>Assim, cada variância é ponderada pela proporção de indivíduos pertencentes ao respectivo grupo.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Por que ponderar?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Por que ponderar?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Suponha dois grupos:</p>
+<ul>
+<li>grupo A: (n_A=90);</li>
+<li>grupo B: (n_B=10).</li>
+</ul>
+<p>Uma média simples das duas variâncias daria peso de 50% a cada grupo.</p>
+<p>Isso faria com que o grupo B, mesmo possuindo apenas 10% das observações, tivesse a mesma influência que o grupo A.</p>
+<p>A ponderação por (n_j) preserva a participação de cada grupo no conjunto de dados.</p>
+</div>
+</div>
+</section>
+<section id="interpretando-a-variância-dentro-dos-grupos" class="level3" data-number="11.13.4">
+<h3 data-number="11.13.4" class="anchored" data-anchor-id="interpretando-a-variância-dentro-dos-grupos"><span class="header-section-number">11.13.4</span> Interpretando a variância dentro dos grupos</h3>
+<p>A comparação entre</p>
+<p>[ (Y) ]</p>
+<p>e</p>
+<p>[ (Y) ]</p>
+<p>é particularmente informativa.</p>
+<p>Se</p>
+<p>[ (Y) (Y), ]</p>
+<p>separar os indivíduos segundo as categorias de (G) praticamente não reduz a variabilidade.</p>
+<p>Nesse caso, conhecer a categoria à qual um indivíduo pertence acrescenta pouca informação sobre (Y).</p>
+<p>Por outro lado, se</p>
+<p>[ (Y) (Y), ]</p>
+<p>a variabilidade dentro dos grupos é muito menor do que a variabilidade observada globalmente.</p>
+<p>Isso indica que uma parcela importante da heterogeneidade total está relacionada às diferenças existentes <strong>entre os grupos</strong>.</p>
+<p>Em outras palavras, conhecer a categoria de (G) ajuda a explicar descritivamente os diferentes valores assumidos por (Y).</p>
+</section>
+<section id="grau-de-associação-baseado-na-redução-da-variância" class="level3" data-number="11.13.5">
+<h3 data-number="11.13.5" class="anchored" data-anchor-id="grau-de-associação-baseado-na-redução-da-variância"><span class="header-section-number">11.13.5</span> Grau de associação baseado na redução da variância</h3>
+<p>Podemos transformar essa comparação em uma medida entre 0 e 1.</p>
+<p>Definimos o grau de associação por</p>
+<p>[ R^2 = . ]</p>
+<p>Equivalentemente,</p>
+<p>[ R^2 = 1- . ]</p>
+<p>Essa medida representa a <strong>redução relativa da variabilidade</strong> obtida quando a variável qualitativa é utilizada para separar as observações em grupos.</p>
+<p>Temos</p>
+<p>[ 0R^2. ]</p>
+<p>Quanto mais próximo de zero estiver (R^2), menor é a redução da variabilidade produzida pela divisão em grupos.</p>
+<p>Quanto mais próximo de 1, maior é a parcela da variabilidade total associada às diferenças entre as categorias.</p>
+<p>Podemos também expressar o resultado em porcentagem:</p>
+<p>[ 100R^2%. ]</p>
+<p>Assim, um resultado</p>
+<p>[ R^2=0{,}40 ]</p>
+<p>pode ser interpretado, descritivamente, dizendo que aproximadamente</p>
+<p>[ 40% ]</p>
+<p>da variabilidade observada em (Y) está associada às diferenças entre as categorias de (G).</p>
+<div class="callout callout-style-default callout-important callout-titled" title="O que significa 'explicar' a variabilidade?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+O que significa ‘explicar’ a variabilidade?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Neste contexto, dizer que uma porcentagem da variabilidade é <strong>explicada</strong> pela variável qualitativa possui sentido exclusivamente <strong>descritivo</strong>.</p>
+<p>Isso não significa que a variável qualitativa seja necessariamente a causa das diferenças observadas.</p>
+<p>Por exemplo, se estudantes de diferentes turnos apresentam notas distintas, um valor elevado de (R^2) indica que a separação por turno organiza uma parcela importante da variabilidade das notas.</p>
+<p>Não podemos concluir, somente com essa análise, que o turno seja a causa dessas diferenças.</p>
+</div>
+</div>
+</section>
+<section id="outra-forma-de-compreender-o-r2" class="level3" data-number="11.13.6">
+<h3 data-number="11.13.6" class="anchored" data-anchor-id="outra-forma-de-compreender-o-r2"><span class="header-section-number">11.13.6</span> Outra forma de compreender o (R^2)</h3>
+<p>A variabilidade total pode ser vista como composta por duas partes:</p>
+<p>[ = + . ]</p>
+<p>Nesse sentido,</p>
+<p>[ (Y) - (Y) ]</p>
+<p>representa a parcela da variabilidade relacionada às diferenças entre os grupos.</p>
+<p>Assim,</p>
+<p>[ R^2 = . ]</p>
+<p>Essa interpretação torna mais clara a lógica da medida:</p>
+<ul>
+<li>se os grupos possuem médias muito semelhantes, a separação em categorias tende a reduzir pouco a variabilidade;</li>
+<li>se os grupos apresentam centros bastante diferentes, a separação tende a reduzir mais a variabilidade.</li>
+</ul>
+</section>
+<section id="exemplo-3" class="level3" data-number="11.13.7">
+<h3 data-number="11.13.7" class="anchored" data-anchor-id="exemplo-3"><span class="header-section-number">11.13.7</span> Exemplo</h3>
+<p>Considere três grupos de estudantes, A, B e C.</p>
+<p>Suponha que a variância global das notas seja</p>
+<p>[ (Y)=25. ]</p>
+<p>Depois de calcular as variâncias dentro de cada grupo e ponderá-las pelos respectivos tamanhos, obtemos</p>
+<p>[ (Y)=15. ]</p>
+<p>Então,</p>
+<p>[ R^2 = 1- = 1-0{,}60 = 0{,}40. ]</p>
+<p>Portanto,</p>
+<p>[ R^2=0{,}40. ]</p>
+<p>Podemos dizer que <strong>40% da variabilidade das notas observadas está associada às diferenças entre os grupos</strong>, enquanto os outros 60% correspondem à variabilidade existente dentro dos próprios grupos.</p>
+<p>Observe que essa interpretação não exige testes de hipóteses nem afirmações sobre uma população. Trata-se de uma descrição da estrutura dos dados analisados.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Uma conexão importante">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Uma conexão importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A medida apresentada nesta seção está diretamente relacionada à decomposição da variabilidade utilizada posteriormente em <strong>análise de variância</strong> e <strong>regressão</strong>.</p>
+<p>Neste capítulo, porém, seu uso é exclusivamente exploratório e descritivo.</p>
+<p>Em outros contextos, essa proporção de variabilidade explicada também aparece associada ao conceito de <strong>eta quadrado</strong> ((^2)).</p>
+</div>
+</div>
+</section>
+<section id="um-cuidado-com-o-cálculo-da-variância" class="level3" data-number="11.13.8">
+<h3 data-number="11.13.8" class="anchored" data-anchor-id="um-cuidado-com-o-cálculo-da-variância"><span class="header-section-number">11.13.8</span> Um cuidado com o cálculo da variância</h3>
+<p>Nesta seção, estamos utilizando a variância descritiva</p>
+<p>[ (Y) = _{i=1}<sup>{n}(y_i-y)</sup>2. ]</p>
+<p>Da mesma forma, dentro de cada grupo utilizamos</p>
+<p>[ <em>j(Y) = </em>{ig_j}(y_i-y_j)^2. ]</p>
+<p>Essa escolha garante a decomposição exata da variabilidade utilizada na definição de (R^2).</p>
+<div class="callout callout-style-default callout-warning callout-titled" title="A função `var()` do R">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+A função <code>var()</code> do R
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A função</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">var</span>(x)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>utiliza, por padrão, o divisor</p>
+<p>[ n-1, ]</p>
+<p>produzindo a variância amostral.</p>
+<p>Para reproduzir diretamente a medida apresentada nesta seção, utilizaremos a variância com divisor (n).</p>
+<p>Uma forma simples de calculá-la no R é:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>var_n <span class="ot">&lt;-</span> <span class="cf">function</span>(x) {</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mean</span>((x <span class="sc">-</span> <span class="fu">mean</span>(x))<span class="sc">^</span><span class="dv">2</span>)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>Esse detalhe é importante porque não devemos misturar, na mesma decomposição, variâncias calculadas com denominadores diferentes.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="tamanhos-de-grupo-diferentes" class="level2" data-number="11.14">
+<h2 data-number="11.14" class="anchored" data-anchor-id="tamanhos-de-grupo-diferentes"><span class="header-section-number">11.14</span> Tamanhos de grupo diferentes</h2>
 <p>Na prática, as categorias frequentemente possuem números diferentes de observações.</p>
 <p>No banco dos estudantes, por exemplo, os tamanhos dos grupos de transporte não são iguais.</p>
 <p>Isso exige cuidado na interpretação:</p>
@@ -965,8 +1175,8 @@ n
 \]</span></p>
 <p>de cada grupo nas tabelas de medidas resumo.</p>
 </section>
-<section id="comparação-descritiva-e-inferência-estatística" class="level2" data-number="11.14">
-<h2 data-number="11.14" class="anchored" data-anchor-id="comparação-descritiva-e-inferência-estatística"><span class="header-section-number">11.14</span> Comparação descritiva e inferência estatística</h2>
+<section id="comparação-descritiva-e-inferência-estatística" class="level2" data-number="11.15">
+<h2 data-number="11.15" class="anchored" data-anchor-id="comparação-descritiva-e-inferência-estatística"><span class="header-section-number">11.15</span> Comparação descritiva e inferência estatística</h2>
 <p>Até este ponto, fazemos afirmações sobre <strong>os dados observados</strong>.</p>
 <p>Se a média do tempo de deslocamento for maior entre usuários de ônibus que entre usuários de carro, podemos afirmar:</p>
 <blockquote class="blockquote">
@@ -1003,8 +1213,8 @@ Descrever não é testar
 </div>
 </div>
 </section>
-<section id="exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento" class="level2" data-number="11.15">
-<h2 data-number="11.15" class="anchored" data-anchor-id="exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento"><span class="header-section-number">11.15</span> Exemplo integrado: meio de transporte e tempo de deslocamento</h2>
+<section id="exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento" class="level2" data-number="11.16">
+<h2 data-number="11.16" class="anchored" data-anchor-id="exemplo-integrado-meio-de-transporte-e-tempo-de-deslocamento"><span class="header-section-number">11.16</span> Exemplo integrado: meio de transporte e tempo de deslocamento</h2>
 <p>No banco dos 80 estudantes, podemos resumir o tempo de deslocamento por meio de transporte:</p>
 <table class="caption-top table">
 <caption>Medidas resumo do tempo de deslocamento por meio de transporte.</caption>
@@ -1093,7 +1303,7 @@ Descrever não é testar
 </tr>
 </tbody>
 </table>
-<p>A <span class="quarto-unresolved-ref">?tbl-resumo-transporte-tempo</span> mostra diferenças importantes.</p>
+<p>A <a href="#tbl-resumo-transporte-tempo" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-resumo-transporte-tempo</span></a> mostra diferenças importantes.</p>
 <p>Os usuários de ônibus possuem a maior média e a maior mediana de tempo de deslocamento:</p>
 <p><span class="math display">\[
 \bar{x}_{\text{Ônibus}}
@@ -1159,36 +1369,36 @@ n_{\text{A pé}}=7.
 \]</span></p>
 <p>O conjunto observado, portanto, apresenta clara heterogeneidade entre os meios de transporte quanto à posição e à dispersão dos tempos de deslocamento.</p>
 </section>
-<section id="laboratório-no-r" class="level2" data-number="11.16">
-<h2 data-number="11.16" class="anchored" data-anchor-id="laboratório-no-r"><span class="header-section-number">11.16</span> Laboratório no R</h2>
+<section id="laboratório-no-r" class="level2" data-number="11.17">
+<h2 data-number="11.17" class="anchored" data-anchor-id="laboratório-no-r"><span class="header-section-number">11.17</span> Laboratório no R</h2>
 <p>Nesta aula prática, utilizaremos principalmente:</p>
 <ul>
 <li><code>meio_transporte</code>, variável qualitativa;</li>
 <li><code>tempo_deslocamento_min</code>, variável quantitativa.</li>
 </ul>
-<section id="preparando-os-dados" class="level3" data-number="11.16.1">
-<h3 data-number="11.16.1" class="anchored" data-anchor-id="preparando-os-dados"><span class="header-section-number">11.16.1</span> Preparando os dados</h3>
+<section id="preparando-os-dados" class="level3" data-number="11.17.1">
+<h3 data-number="11.17.1" class="anchored" data-anchor-id="preparando-os-dados"><span class="header-section-number">11.17.1</span> Preparando os dados</h3>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>dados <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"dados/estudantes80n.csv"</span>,</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">show_col_types =</span> <span class="cn">FALSE</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>dados <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"dados/estudantes80n.csv"</span>,</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">show_col_types =</span> <span class="cn">FALSE</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 </div>
 <p>Verifique as duas variáveis:</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte,</span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    tempo_deslocamento_min</span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">glimpse</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte,</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    tempo_deslocamento_min</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">glimpse</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>Rows: 80
@@ -1198,20 +1408,20 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 </div>
 </section>
-<section id="número-de-observações-por-grupo" class="level3" data-number="11.16.2">
-<h3 data-number="11.16.2" class="anchored" data-anchor-id="número-de-observações-por-grupo"><span class="header-section-number">11.16.2</span> Número de observações por grupo</h3>
+<section id="número-de-observações-por-grupo" class="level3" data-number="11.17.2">
+<h3 data-number="11.17.2" class="anchored" data-anchor-id="número-de-observações-por-grupo"><span class="header-section-number">11.17.2</span> Número de observações por grupo</h3>
 <p>Antes de comparar medidas, verifique os tamanhos dos grupos:</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte,</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">name =</span> <span class="st">"n"</span></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">desc</span>(n)</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>  )</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte,</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">name =</span> <span class="st">"n"</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">desc</span>(n)</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>  )</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 6 × 2
@@ -1227,59 +1437,59 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>Tamanhos muito diferentes devem ser considerados na interpretação dos gráficos.</p>
 </section>
-<section id="tabela-de-medidas-resumo-por-grupo" class="level3" data-number="11.16.3">
-<h3 data-number="11.16.3" class="anchored" data-anchor-id="tabela-de-medidas-resumo-por-grupo"><span class="header-section-number">11.16.3</span> Tabela de medidas resumo por grupo</h3>
+<section id="tabela-de-medidas-resumo-por-grupo" class="level3" data-number="11.17.3">
+<h3 data-number="11.17.3" class="anchored" data-anchor-id="tabela-de-medidas-resumo-por-grupo"><span class="header-section-number">11.17.3</span> Tabela de medidas resumo por grupo</h3>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>resumo_transporte <span class="ot">&lt;-</span> dados <span class="sc">|&gt;</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(</span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte</span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> <span class="fu">sum</span>(</span>
-<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>      <span class="sc">!</span><span class="fu">is.na</span>(</span>
-<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>        tempo_deslocamento_min</span>
-<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>      )</span>
-<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">media =</span> <span class="fu">mean</span>(</span>
-<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">mediana =</span> <span class="fu">median</span>(</span>
-<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>    <span class="at">q1 =</span> <span class="fu">quantile</span>(</span>
-<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a>      <span class="fl">0.25</span>,</span>
-<span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-23"><a href="#cb6-23" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-24"><a href="#cb6-24" aria-hidden="true" tabindex="-1"></a>    <span class="at">q3 =</span> <span class="fu">quantile</span>(</span>
-<span id="cb6-25"><a href="#cb6-25" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-26"><a href="#cb6-26" aria-hidden="true" tabindex="-1"></a>      <span class="fl">0.75</span>,</span>
-<span id="cb6-27"><a href="#cb6-27" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-28"><a href="#cb6-28" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-29"><a href="#cb6-29" aria-hidden="true" tabindex="-1"></a>    <span class="at">aiq =</span> <span class="fu">IQR</span>(</span>
-<span id="cb6-30"><a href="#cb6-30" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-31"><a href="#cb6-31" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-32"><a href="#cb6-32" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-33"><a href="#cb6-33" aria-hidden="true" tabindex="-1"></a>    <span class="at">desvio_padrao =</span> <span class="fu">sd</span>(</span>
-<span id="cb6-34"><a href="#cb6-34" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-35"><a href="#cb6-35" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-36"><a href="#cb6-36" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-37"><a href="#cb6-37" aria-hidden="true" tabindex="-1"></a>    <span class="at">minimo =</span> <span class="fu">min</span>(</span>
-<span id="cb6-38"><a href="#cb6-38" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-39"><a href="#cb6-39" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-40"><a href="#cb6-40" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-41"><a href="#cb6-41" aria-hidden="true" tabindex="-1"></a>    <span class="at">maximo =</span> <span class="fu">max</span>(</span>
-<span id="cb6-42"><a href="#cb6-42" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb6-43"><a href="#cb6-43" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb6-44"><a href="#cb6-44" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb6-45"><a href="#cb6-45" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
-<span id="cb6-46"><a href="#cb6-46" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb6-47"><a href="#cb6-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-48"><a href="#cb6-48" aria-hidden="true" tabindex="-1"></a>resumo_transporte</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>resumo_transporte <span class="ot">&lt;-</span> dados <span class="sc">|&gt;</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> <span class="fu">sum</span>(</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>      <span class="sc">!</span><span class="fu">is.na</span>(</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>        tempo_deslocamento_min</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>      )</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">media =</span> <span class="fu">mean</span>(</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">mediana =</span> <span class="fu">median</span>(</span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>    <span class="at">q1 =</span> <span class="fu">quantile</span>(</span>
+<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>      <span class="fl">0.25</span>,</span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>    <span class="at">q3 =</span> <span class="fu">quantile</span>(</span>
+<span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a>      <span class="fl">0.75</span>,</span>
+<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>    <span class="at">aiq =</span> <span class="fu">IQR</span>(</span>
+<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a>    <span class="at">desvio_padrao =</span> <span class="fu">sd</span>(</span>
+<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-35"><a href="#cb8-35" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-36"><a href="#cb8-36" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>    <span class="at">minimo =</span> <span class="fu">min</span>(</span>
+<span id="cb8-38"><a href="#cb8-38" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-39"><a href="#cb8-39" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-40"><a href="#cb8-40" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-41"><a href="#cb8-41" aria-hidden="true" tabindex="-1"></a>    <span class="at">maximo =</span> <span class="fu">max</span>(</span>
+<span id="cb8-42"><a href="#cb8-42" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb8-43"><a href="#cb8-43" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb8-44"><a href="#cb8-44" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb8-45"><a href="#cb8-45" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
+<span id="cb8-46"><a href="#cb8-46" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb8-47"><a href="#cb8-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-48"><a href="#cb8-48" aria-hidden="true" tabindex="-1"></a>resumo_transporte</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 6 × 10
@@ -1298,15 +1508,15 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>resumo_transporte <span class="sc">|&gt;</span></span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte,</span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    n,</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    media,</span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    mediana,</span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>    desvio_padrao,</span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>    aiq</span>
-<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>  )</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>resumo_transporte <span class="sc">|&gt;</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte,</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    n,</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    media,</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    mediana,</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    desvio_padrao,</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>    aiq</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>  )</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 6 × 6
@@ -1328,29 +1538,29 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <li>os tamanhos das amostras são semelhantes?</li>
 </ul>
 </section>
-<section id="diferença-absoluta-entre-dois-grupos" class="level3" data-number="11.16.4">
-<h3 data-number="11.16.4" class="anchored" data-anchor-id="diferença-absoluta-entre-dois-grupos"><span class="header-section-number">11.16.4</span> Diferença absoluta entre dois grupos</h3>
+<section id="diferença-absoluta-entre-dois-grupos" class="level3" data-number="11.17.4">
+<h3 data-number="11.17.4" class="anchored" data-anchor-id="diferença-absoluta-entre-dois-grupos"><span class="header-section-number">11.17.4</span> Diferença absoluta entre dois grupos</h3>
 <p>Vamos comparar ônibus e carro.</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>medias_veiculos <span class="ot">&lt;-</span> dados <span class="sc">|&gt;</span></span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">%in%</span></span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="st">"Ônibus"</span>, <span class="st">"Carro"</span>)</span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(</span>
-<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    meio_transporte</span>
-<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">media =</span> <span class="fu">mean</span>(</span>
-<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
-<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
-<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a>medias_veiculos</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>medias_veiculos <span class="ot">&lt;-</span> dados <span class="sc">|&gt;</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">%in%</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="st">"Ônibus"</span>, <span class="st">"Carro"</span>)</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>    meio_transporte</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">media =</span> <span class="fu">mean</span>(</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>      tempo_deslocamento_min,</span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
+<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>medias_veiculos</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 2 × 2
@@ -1364,25 +1574,25 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>media_onibus <span class="ot">&lt;-</span> medias_veiculos <span class="sc">|&gt;</span></span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">==</span> <span class="st">"Ônibus"</span></span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>(media)</span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>media_carro <span class="ot">&lt;-</span> medias_veiculos <span class="sc">|&gt;</span></span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">==</span> <span class="st">"Carro"</span></span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>(media)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>media_onibus <span class="ot">&lt;-</span> medias_veiculos <span class="sc">|&gt;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">==</span> <span class="st">"Ônibus"</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>(media)</span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>media_carro <span class="ot">&lt;-</span> medias_veiculos <span class="sc">|&gt;</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">==</span> <span class="st">"Carro"</span></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>(media)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 </div>
 <p>A diferença absoluta é:</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>media_onibus <span class="sc">-</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  media_carro</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>media_onibus <span class="sc">-</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  media_carro</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 27.88333</code></pre>
@@ -1390,18 +1600,18 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>Interprete o resultado em minutos.</p>
 </section>
-<section id="diferença-relativa" class="level3" data-number="11.16.5">
-<h3 data-number="11.16.5" class="anchored" data-anchor-id="diferença-relativa"><span class="header-section-number">11.16.5</span> Diferença relativa</h3>
+<section id="diferença-relativa" class="level3" data-number="11.17.5">
+<h3 data-number="11.17.5" class="anchored" data-anchor-id="diferença-relativa"><span class="header-section-number">11.17.5</span> Diferença relativa</h3>
 <p>Tomando o carro como referência:</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dv">100</span> <span class="sc">*</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  (</span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    media_onibus <span class="sc">-</span></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>      media_carro</span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">/</span></span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>  media_carro</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dv">100</span> <span class="sc">*</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  (</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    media_onibus <span class="sc">-</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>      media_carro</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">/</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>  media_carro</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 89.19812</code></pre>
@@ -1409,24 +1619,24 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>A interpretação deve sempre mencionar o grupo de referência.</p>
 </section>
-<section id="boxplots-lado-a-lado-1" class="level3" data-number="11.16.6">
-<h3 data-number="11.16.6" class="anchored" data-anchor-id="boxplots-lado-a-lado-1"><span class="header-section-number">11.16.6</span> Boxplots lado a lado</h3>
+<section id="boxplots-lado-a-lado-1" class="level3" data-number="11.17.6">
+<h3 data-number="11.17.6" class="anchored" data-anchor-id="boxplots-lado-a-lado-1"><span class="header-section-number">11.17.6</span> Boxplots lado a lado</h3>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
-<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
-<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>() <span class="sc">+</span></span>
-<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
-<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
-<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>() <span class="sc">+</span></span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1444,32 +1654,32 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <li>pontos potencialmente atípicos.</li>
 </ul>
 </section>
-<section id="boxplot-com-os-dados-individuais" class="level3" data-number="11.16.7">
-<h3 data-number="11.16.7" class="anchored" data-anchor-id="boxplot-com-os-dados-individuais"><span class="header-section-number">11.16.7</span> Boxplot com os dados individuais</h3>
+<section id="boxplot-com-os-dados-individuais" class="level3" data-number="11.17.7">
+<h3 data-number="11.17.7" class="anchored" data-anchor-id="boxplot-com-os-dados-individuais"><span class="header-section-number">11.17.7</span> Boxplot com os dados individuais</h3>
 <p>Sobrepor os pontos ajuda a visualizar o tamanho e a estrutura de cada grupo.</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
-<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>(</span>
-<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">outlier.shape =</span> <span class="cn">NA</span></span>
-<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(</span>
-<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.12</span>,</span>
-<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">height =</span> <span class="dv">0</span>,</span>
-<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">alpha =</span> <span class="fl">0.7</span></span>
-<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
-<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
-<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>(</span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">outlier.shape =</span> <span class="cn">NA</span></span>
+<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(</span>
+<span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.12</span>,</span>
+<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">height =</span> <span class="dv">0</span>,</span>
+<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">alpha =</span> <span class="fl">0.7</span></span>
+<span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
+<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
+<span id="cb20-19"><a href="#cb20-19" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb20-20"><a href="#cb20-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1480,33 +1690,33 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 </div>
 <p>O argumento</p>
-<div class="sourceCode" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>outlier.shape <span class="ot">=</span> <span class="cn">NA</span></span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>outlier.shape <span class="ot">=</span> <span class="cn">NA</span></span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p>não remove observações do conjunto. Apenas evita que os pontos sinalizados pelo boxplot sejam desenhados duas vezes, pois todas as observações já aparecem no <code>geom_jitter()</code>.</p>
 </section>
-<section id="histogramas-por-grupo-1" class="level3" data-number="11.16.8">
-<h3 data-number="11.16.8" class="anchored" data-anchor-id="histogramas-por-grupo-1"><span class="header-section-number">11.16.8</span> Histogramas por grupo</h3>
+<section id="histogramas-por-grupo-1" class="level3" data-number="11.17.8">
+<h3 data-number="11.17.8" class="anchored" data-anchor-id="histogramas-por-grupo-1"><span class="header-section-number">11.17.8</span> Histogramas por grupo</h3>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> tempo_deslocamento_min</span>
-<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(</span>
-<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">binwidth =</span> <span class="dv">15</span>,</span>
-<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">boundary =</span> <span class="dv">10</span>,</span>
-<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">closed =</span> <span class="st">"left"</span></span>
-<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(</span>
-<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a>    <span class="sc">~</span> meio_transporte</span>
-<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Tempo de deslocamento (min)"</span>,</span>
-<span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Frequência"</span></span>
-<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb20-19"><a href="#cb20-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> tempo_deslocamento_min</span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(</span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">binwidth =</span> <span class="dv">15</span>,</span>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">boundary =</span> <span class="dv">10</span>,</span>
+<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">closed =</span> <span class="st">"left"</span></span>
+<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(</span>
+<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a>    <span class="sc">~</span> meio_transporte</span>
+<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Tempo de deslocamento (min)"</span>,</span>
+<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Frequência"</span></span>
+<span id="cb22-18"><a href="#cb22-18" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1518,36 +1728,36 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>Mantenha a mesma largura das classes para tornar a comparação visual coerente.</p>
 </section>
-<section id="histogramas-em-densidade" class="level3" data-number="11.16.9">
-<h3 data-number="11.16.9" class="anchored" data-anchor-id="histogramas-em-densidade"><span class="header-section-number">11.16.9</span> Histogramas em densidade</h3>
+<section id="histogramas-em-densidade" class="level3" data-number="11.17.9">
+<h3 data-number="11.17.9" class="anchored" data-anchor-id="histogramas-em-densidade"><span class="header-section-number">11.17.9</span> Histogramas em densidade</h3>
 <p>Se o objetivo for comparar a forma em grupos de tamanhos diferentes, podemos utilizar densidade de frequência em vez de contagens.</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> tempo_deslocamento_min</span>
-<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(</span>
-<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> <span class="fu">after_stat</span>(</span>
-<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a>        density</span>
-<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a>      )</span>
-<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">binwidth =</span> <span class="dv">15</span>,</span>
-<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">boundary =</span> <span class="dv">10</span>,</span>
-<span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">closed =</span> <span class="st">"left"</span></span>
-<span id="cb21-16"><a href="#cb21-16" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(</span>
-<span id="cb21-18"><a href="#cb21-18" aria-hidden="true" tabindex="-1"></a>    <span class="sc">~</span> meio_transporte</span>
-<span id="cb21-19"><a href="#cb21-19" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb21-20"><a href="#cb21-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb21-21"><a href="#cb21-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Tempo de deslocamento (min)"</span>,</span>
-<span id="cb21-22"><a href="#cb21-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Densidade"</span></span>
-<span id="cb21-23"><a href="#cb21-23" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb21-24"><a href="#cb21-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> tempo_deslocamento_min</span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(</span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> <span class="fu">after_stat</span>(</span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>        density</span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a>      )</span>
+<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">binwidth =</span> <span class="dv">15</span>,</span>
+<span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">boundary =</span> <span class="dv">10</span>,</span>
+<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">closed =</span> <span class="st">"left"</span></span>
+<span id="cb23-16"><a href="#cb23-16" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb23-17"><a href="#cb23-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(</span>
+<span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a>    <span class="sc">~</span> meio_transporte</span>
+<span id="cb23-19"><a href="#cb23-19" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb23-20"><a href="#cb23-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb23-21"><a href="#cb23-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Tempo de deslocamento (min)"</span>,</span>
+<span id="cb23-22"><a href="#cb23-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Densidade"</span></span>
+<span id="cb23-23"><a href="#cb23-23" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb23-24"><a href="#cb23-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1559,36 +1769,36 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>Nesse caso, a área de cada histograma é igual a 1, o que facilita a comparação de forma entre grupos com tamanhos diferentes.</p>
 </section>
-<section id="curvas-de-densidade" class="level3" data-number="11.16.10">
-<h3 data-number="11.16.10" class="anchored" data-anchor-id="curvas-de-densidade"><span class="header-section-number">11.16.10</span> Curvas de densidade</h3>
+<section id="curvas-de-densidade" class="level3" data-number="11.17.10">
+<h3 data-number="11.17.10" class="anchored" data-anchor-id="curvas-de-densidade"><span class="header-section-number">11.17.10</span> Curvas de densidade</h3>
 <p>Para evitar excesso de linhas no mesmo gráfico, selecionaremos três meios:</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
-<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">%in%</span></span>
-<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(</span>
-<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>        <span class="st">"A pé"</span>,</span>
-<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Carro"</span>,</span>
-<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Ônibus"</span></span>
-<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>      )</span>
-<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> tempo_deslocamento_min,</span>
-<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a>      <span class="at">linetype =</span> meio_transporte</span>
-<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_density</span>(</span>
-<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">linewidth =</span> <span class="dv">1</span></span>
-<span id="cb22-18"><a href="#cb22-18" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb22-20"><a href="#cb22-20" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Tempo de deslocamento (min)"</span>,</span>
-<span id="cb22-21"><a href="#cb22-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Densidade"</span>,</span>
-<span id="cb22-22"><a href="#cb22-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">linetype =</span> <span class="st">"Meio de transporte"</span></span>
-<span id="cb22-23"><a href="#cb22-23" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb22-24"><a href="#cb22-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(</span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>    meio_transporte <span class="sc">%in%</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(</span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>        <span class="st">"A pé"</span>,</span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Carro"</span>,</span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Ônibus"</span></span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>      )</span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb24-11"><a href="#cb24-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb24-12"><a href="#cb24-12" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> tempo_deslocamento_min,</span>
+<span id="cb24-13"><a href="#cb24-13" aria-hidden="true" tabindex="-1"></a>      <span class="at">linetype =</span> meio_transporte</span>
+<span id="cb24-14"><a href="#cb24-14" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb24-15"><a href="#cb24-15" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb24-16"><a href="#cb24-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_density</span>(</span>
+<span id="cb24-17"><a href="#cb24-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">linewidth =</span> <span class="dv">1</span></span>
+<span id="cb24-18"><a href="#cb24-18" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb24-19"><a href="#cb24-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb24-20"><a href="#cb24-20" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Tempo de deslocamento (min)"</span>,</span>
+<span id="cb24-21"><a href="#cb24-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Densidade"</span>,</span>
+<span id="cb24-22"><a href="#cb24-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">linetype =</span> <span class="st">"Meio de transporte"</span></span>
+<span id="cb24-23"><a href="#cb24-23" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb24-24"><a href="#cb24-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1606,29 +1816,29 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <li>possíveis assimetrias.</li>
 </ul>
 </section>
-<section id="gráfico-de-pontos" class="level3" data-number="11.16.11">
-<h3 data-number="11.16.11" class="anchored" data-anchor-id="gráfico-de-pontos"><span class="header-section-number">11.16.11</span> Gráfico de pontos</h3>
+<section id="gráfico-de-pontos" class="level3" data-number="11.17.11">
+<h3 data-number="11.17.11" class="anchored" data-anchor-id="gráfico-de-pontos"><span class="header-section-number">11.17.11</span> Gráfico de pontos</h3>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
-<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
-<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(</span>
-<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.12</span>,</span>
-<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">height =</span> <span class="dv">0</span>,</span>
-<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">size =</span> <span class="fl">2.4</span>,</span>
-<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">alpha =</span> <span class="fl">0.8</span></span>
-<span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
-<span id="cb23-16"><a href="#cb23-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
-<span id="cb23-17"><a href="#cb23-17" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(</span>
+<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.12</span>,</span>
+<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">height =</span> <span class="dv">0</span>,</span>
+<span id="cb25-11"><a href="#cb25-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">size =</span> <span class="fl">2.4</span>,</span>
+<span id="cb25-12"><a href="#cb25-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">alpha =</span> <span class="fl">0.8</span></span>
+<span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb25-15"><a href="#cb25-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
+<span id="cb25-16"><a href="#cb25-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
+<span id="cb25-17"><a href="#cb25-17" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb25-18"><a href="#cb25-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1640,30 +1850,30 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>Esse gráfico é especialmente útil para perceber que alguns grupos possuem poucas observações.</p>
 </section>
-<section id="gráfico-de-violino-1" class="level3" data-number="11.16.12">
-<h3 data-number="11.16.12" class="anchored" data-anchor-id="gráfico-de-violino-1"><span class="header-section-number">11.16.12</span> Gráfico de violino</h3>
+<section id="gráfico-de-violino-1" class="level3" data-number="11.17.12">
+<h3 data-number="11.17.12" class="anchored" data-anchor-id="gráfico-de-violino-1"><span class="header-section-number">11.17.12</span> Gráfico de violino</h3>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
-<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
-<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_violin</span>(</span>
-<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">trim =</span> <span class="cn">TRUE</span></span>
-<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb24-11"><a href="#cb24-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>(</span>
-<span id="cb24-12"><a href="#cb24-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.10</span>,</span>
-<span id="cb24-13"><a href="#cb24-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">outlier.shape =</span> <span class="cn">NA</span></span>
-<span id="cb24-14"><a href="#cb24-14" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb24-15"><a href="#cb24-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb24-16"><a href="#cb24-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
-<span id="cb24-17"><a href="#cb24-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
-<span id="cb24-18"><a href="#cb24-18" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb24-19"><a href="#cb24-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> meio_transporte,</span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> tempo_deslocamento_min</span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_violin</span>(</span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">trim =</span> <span class="cn">TRUE</span></span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>(</span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.10</span>,</span>
+<span id="cb26-13"><a href="#cb26-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">outlier.shape =</span> <span class="cn">NA</span></span>
+<span id="cb26-14"><a href="#cb26-14" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb26-15"><a href="#cb26-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb26-16"><a href="#cb26-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Meio de transporte"</span>,</span>
+<span id="cb26-17"><a href="#cb26-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Tempo de deslocamento (min)"</span></span>
+<span id="cb26-18"><a href="#cb26-18" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb26-19"><a href="#cb26-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1675,41 +1885,41 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>Use o violino como complemento, e não como substituto do conhecimento sobre os tamanhos dos grupos.</p>
 </section>
-<section id="comparação-por-outra-variável-qualitativa" class="level3" data-number="11.16.13">
-<h3 data-number="11.16.13" class="anchored" data-anchor-id="comparação-por-outra-variável-qualitativa"><span class="header-section-number">11.16.13</span> Comparação por outra variável qualitativa</h3>
+<section id="comparação-por-outra-variável-qualitativa" class="level3" data-number="11.17.13">
+<h3 data-number="11.17.13" class="anchored" data-anchor-id="comparação-por-outra-variável-qualitativa"><span class="header-section-number">11.17.13</span> Comparação por outra variável qualitativa</h3>
 <p>Podemos repetir a análise utilizando <code>curso</code> e <code>altura_m</code>.</p>
 <p>Uma tabela de medidas resumo:</p>
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(</span>
-<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>    curso</span>
-<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> <span class="fu">sum</span>(</span>
-<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>      <span class="sc">!</span><span class="fu">is.na</span>(</span>
-<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>        altura_m</span>
-<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a>      )</span>
-<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb25-11"><a href="#cb25-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">media =</span> <span class="fu">mean</span>(</span>
-<span id="cb25-12"><a href="#cb25-12" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
-<span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb25-15"><a href="#cb25-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">mediana =</span> <span class="fu">median</span>(</span>
-<span id="cb25-16"><a href="#cb25-16" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
-<span id="cb25-17"><a href="#cb25-17" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb25-18"><a href="#cb25-18" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb25-19"><a href="#cb25-19" aria-hidden="true" tabindex="-1"></a>    <span class="at">desvio_padrao =</span> <span class="fu">sd</span>(</span>
-<span id="cb25-20"><a href="#cb25-20" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
-<span id="cb25-21"><a href="#cb25-21" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb25-22"><a href="#cb25-22" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb25-23"><a href="#cb25-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">aiq =</span> <span class="fu">IQR</span>(</span>
-<span id="cb25-24"><a href="#cb25-24" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
-<span id="cb25-25"><a href="#cb25-25" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
-<span id="cb25-26"><a href="#cb25-26" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb25-27"><a href="#cb25-27" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
-<span id="cb25-28"><a href="#cb25-28" aria-hidden="true" tabindex="-1"></a>  )</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(</span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>    curso</span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> <span class="fu">sum</span>(</span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a>      <span class="sc">!</span><span class="fu">is.na</span>(</span>
+<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a>        altura_m</span>
+<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a>      )</span>
+<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">media =</span> <span class="fu">mean</span>(</span>
+<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
+<span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb27-15"><a href="#cb27-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">mediana =</span> <span class="fu">median</span>(</span>
+<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
+<span id="cb27-17"><a href="#cb27-17" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb27-18"><a href="#cb27-18" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb27-19"><a href="#cb27-19" aria-hidden="true" tabindex="-1"></a>    <span class="at">desvio_padrao =</span> <span class="fu">sd</span>(</span>
+<span id="cb27-20"><a href="#cb27-20" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
+<span id="cb27-21"><a href="#cb27-21" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb27-22"><a href="#cb27-22" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb27-23"><a href="#cb27-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">aiq =</span> <span class="fu">IQR</span>(</span>
+<span id="cb27-24"><a href="#cb27-24" aria-hidden="true" tabindex="-1"></a>      altura_m,</span>
+<span id="cb27-25"><a href="#cb27-25" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb27-26"><a href="#cb27-26" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb27-27"><a href="#cb27-27" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"drop"</span></span>
+<span id="cb27-28"><a href="#cb27-28" aria-hidden="true" tabindex="-1"></a>  )</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 4 × 6
@@ -1725,24 +1935,24 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Código</summary>
-<div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
-<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
-<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
-<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> curso,</span>
-<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> altura_m</span>
-<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>() <span class="sc">+</span></span>
-<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(</span>
-<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.10</span>,</span>
-<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">height =</span> <span class="dv">0</span>,</span>
-<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">alpha =</span> <span class="fl">0.6</span></span>
-<span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
-<span id="cb27-15"><a href="#cb27-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Curso"</span>,</span>
-<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Altura (m)"</span></span>
-<span id="cb27-17"><a href="#cb27-17" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb27-18"><a href="#cb27-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>dados <span class="sc">|&gt;</span></span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(</span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">aes</span>(</span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>      <span class="at">x =</span> curso,</span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>      <span class="at">y =</span> altura_m</span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_boxplot</span>() <span class="sc">+</span></span>
+<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(</span>
+<span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">width =</span> <span class="fl">0.10</span>,</span>
+<span id="cb29-11"><a href="#cb29-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">height =</span> <span class="dv">0</span>,</span>
+<span id="cb29-12"><a href="#cb29-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">alpha =</span> <span class="fl">0.6</span></span>
+<span id="cb29-13"><a href="#cb29-13" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb29-14"><a href="#cb29-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb29-15"><a href="#cb29-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Curso"</span>,</span>
+<span id="cb29-16"><a href="#cb29-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Altura (m)"</span></span>
+<span id="cb29-17"><a href="#cb29-17" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb29-18"><a href="#cb29-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output-display">
 <div>
@@ -1754,8 +1964,8 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 </div>
 <p>A comparação entre cursos parece muito menos marcada que a comparação entre meios de transporte e tempo de deslocamento. Essa diferença ilustra por que a associação deve ser avaliada a partir do conjunto de medidas e gráficos, e não apenas pelo fato de as médias não serem exatamente iguais.</p>
 </section>
-<section id="roteiro-para-uma-análise-exploratória-completa" class="level3" data-number="11.16.14">
-<h3 data-number="11.16.14" class="anchored" data-anchor-id="roteiro-para-uma-análise-exploratória-completa"><span class="header-section-number">11.16.14</span> Roteiro para uma análise exploratória completa</h3>
+<section id="roteiro-para-uma-análise-exploratória-completa" class="level3" data-number="11.17.14">
+<h3 data-number="11.17.14" class="anchored" data-anchor-id="roteiro-para-uma-análise-exploratória-completa"><span class="header-section-number">11.17.14</span> Roteiro para uma análise exploratória completa</h3>
 <p>Para uma variável qualitativa <span class="math inline">\(G\)</span> e uma quantitativa <span class="math inline">\(Y\)</span>, um fluxo de trabalho útil é:</p>
 <ol type="1">
 <li>identificar claramente as variáveis e suas unidades;</li>
@@ -1772,16 +1982,16 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <li>restringir a conclusão aos dados observados, quando não houver procedimento inferencial.</li>
 </ol>
 </section>
-<section id="exemplo-de-conclusão-exploratória" class="level3" data-number="11.16.15">
-<h3 data-number="11.16.15" class="anchored" data-anchor-id="exemplo-de-conclusão-exploratória"><span class="header-section-number">11.16.15</span> Exemplo de conclusão exploratória</h3>
+<section id="exemplo-de-conclusão-exploratória" class="level3" data-number="11.17.15">
+<h3 data-number="11.17.15" class="anchored" data-anchor-id="exemplo-de-conclusão-exploratória"><span class="header-section-number">11.17.15</span> Exemplo de conclusão exploratória</h3>
 <p>Uma conclusão possível para <code>meio_transporte</code> e <code>tempo_deslocamento_min</code> seria:</p>
 <blockquote class="blockquote">
 <p>No conjunto dos 80 estudantes, o tempo de deslocamento apresenta diferenças claras entre os meios de transporte. Os usuários de ônibus apresentam maior média e mediana, além de maior dispersão absoluta. Os estudantes que se deslocam a pé ou de bicicleta apresentam, em geral, tempos menores. Os boxplots e os valores individuais também mostram que a distribuição dos tempos varia entre os grupos, indicando heterogeneidade não apenas de posição, mas também de dispersão. Essas conclusões descrevem o conjunto observado e não constituem, por si só, inferência para uma população nem evidência causal.</p>
 </blockquote>
 </section>
 </section>
-<section id="síntese" class="level2" data-number="11.17">
-<h2 data-number="11.17" class="anchored" data-anchor-id="síntese"><span class="header-section-number">11.17</span> Síntese</h2>
+<section id="síntese" class="level2" data-number="11.18">
+<h2 data-number="11.18" class="anchored" data-anchor-id="síntese"><span class="header-section-number">11.18</span> Síntese</h2>
 <p>Quando analisamos uma variável qualitativa e uma quantitativa, a variável qualitativa define <strong>grupos</strong> e estudamos a distribuição da variável quantitativa dentro de cada grupo.</p>
 <p>A comparação deve considerar:</p>
 <ul>
@@ -1801,8 +2011,8 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <p><strong>Ideia-chave:</strong> comparar grupos significa comparar distribuições, e não apenas comparar médias.</p>
 </blockquote>
 </section>
-<section id="exercícios-teóricos" class="level2" data-number="11.18">
-<h2 data-number="11.18" class="anchored" data-anchor-id="exercícios-teóricos"><span class="header-section-number">11.18</span> Exercícios teóricos</h2>
+<section id="exercícios-teóricos" class="level2" data-number="11.19">
+<h2 data-number="11.19" class="anchored" data-anchor-id="exercícios-teóricos"><span class="header-section-number">11.19</span> Exercícios teóricos</h2>
 <ol type="1">
 <li><p>Explique o que significa estudar a distribuição de uma variável quantitativa condicionada às categorias de uma variável qualitativa.</p></li>
 <li><p>Considere duas turmas com médias iguais a 7,0. É correto concluir que as distribuições das notas são semelhantes? Explique quais outras características deveriam ser comparadas.</p></li>
@@ -1867,8 +2077,8 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <li>Uma análise mostra que usuários de ônibus possuem maior tempo médio de deslocamento que usuários de carro. Por que isso não permite concluir automaticamente que utilizar ônibus causa a diferença observada?</li>
 </ol>
 </section>
-<section id="exercícios-no-r" class="level2" data-number="11.19">
-<h2 data-number="11.19" class="anchored" data-anchor-id="exercícios-no-r"><span class="header-section-number">11.19</span> Exercícios no R</h2>
+<section id="exercícios-no-r" class="level2" data-number="11.20">
+<h2 data-number="11.20" class="anchored" data-anchor-id="exercícios-no-r"><span class="header-section-number">11.20</span> Exercícios no R</h2>
 <ol type="1">
 <li><p>Utilize <code>meio_transporte</code> e <code>tempo_deslocamento_min</code>.</p>
 <ol type="a">
@@ -1917,13 +2127,13 @@ $ tempo_deslocamento_min &lt;dbl&gt; 96.5, 37.7, 45.1, 51.0, 112.0, 14.0, 35.7, 
 <li><p>Analise <code>satisfacao</code> e <code>tempo_deslocamento_min</code>.</p></li>
 </ol>
 <p>Antes de construir os gráficos, ordene a variável <code>satisfacao</code> como:</p>
-<div class="sourceCode" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(</span>
-<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Muito baixa"</span>,</span>
-<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Baixa"</span>,</span>
-<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Média"</span>,</span>
-<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Alta"</span>,</span>
-<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Muito alta"</span></span>
-<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(</span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Muito baixa"</span>,</span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Baixa"</span>,</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Média"</span>,</span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Alta"</span>,</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Muito alta"</span></span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p>Depois:</p>
 <ol type="a">
 <li><p>calcule medidas resumo por nível;</p></li>
@@ -2379,8 +2589,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./12-extensoes-analise-multivariada.html" class="pagination-link" aria-label="15-analise-multivariada">
-        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">15-analise-multivariada</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./12-extensoes-analise-multivariada.html" class="pagination-link" aria-label="Extensões para dados multivariados">
+        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Extensões para dados multivariados</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

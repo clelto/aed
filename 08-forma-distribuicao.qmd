@@ -309,6 +309,191 @@ dados |>
 A @fig-histograma-densidade-forma-r permite observar concentração nos tempos menores e intermediários e uma extensão da distribuição em direção aos valores mais altos. Essa evidência gráfica deve ser combinada com medidas numéricas de assimetria.
 :::
 
+### Simetria a partir do resumo de cinco números
+
+O **resumo de cinco números** também fornece informações importantes sobre a forma de uma distribuição. Recorde que ele é formado por
+
+$$
+x_{(1)},\qquad Q_1,\qquad Q_2,\qquad Q_3,\qquad x_{(n)},
+$$
+
+em que
+
+- $x_{(1)}$ é o menor valor observado;
+- $Q_1$ é o primeiro quartil;
+- $Q_2=Md$ é a mediana;
+- $Q_3$ é o terceiro quartil;
+- $x_{(n)}$ é o maior valor observado.
+
+Quando a distribuição é **simétrica ou aproximadamente simétrica**, espera-se que esses valores apresentem certo equilíbrio em torno da mediana.
+
+Uma primeira comparação pode ser feita entre a distância da mediana ao menor valor e a distância da mediana ao maior valor:
+
+$$
+Q_2-x_{(1)} \approx x_{(n)}-Q_2.
+$$
+
+Assim, em uma distribuição aproximadamente simétrica, a extensão dos dados abaixo da mediana tende a ser semelhante à extensão observada acima dela.
+
+Também podemos examinar a posição da mediana dentro da caixa formada pelos quartis. Para uma distribuição aproximadamente simétrica, esperamos
+
+$$
+Q_2-Q_1 \approx Q_3-Q_2.
+$$
+
+Isto é, a mediana tende a estar aproximadamente no centro do intervalo interquartílico.
+
+Podemos ainda comparar as regiões externas ao intervalo interquartílico:
+
+$$
+Q_1-x_{(1)} \approx x_{(n)}-Q_3.
+$$
+
+Nesse caso, estamos verificando se a extensão da parte inferior da distribuição, entre o mínimo e $Q_1$, é aproximadamente semelhante à extensão da parte superior, entre $Q_3$ e o máximo.
+
+Essas comparações podem ser organizadas da seguinte forma:
+
+$$
+\boxed{
+Q_2-x_{(1)}
+\approx
+x_{(n)}-Q_2
+}
+$$
+
+$$
+\boxed{
+Q_2-Q_1
+\approx
+Q_3-Q_2
+}
+$$
+
+$$
+\boxed{
+Q_1-x_{(1)}
+\approx
+x_{(n)}-Q_3
+}
+$$
+
+A ideia comum às três expressões é a existência de um **equilíbrio das distâncias em torno da mediana**.
+
+:::{.callout-note title="Uma leitura geométrica da simetria"}
+Em uma distribuição aproximadamente simétrica, esperamos encontrar certo equilíbrio entre as partes correspondentes do resumo de cinco números:
+- a mediana aproximadamente equidistante dos dois extremos;
+- a mediana aproximadamente equidistante de $Q_1$ e $Q_3$;
+- $Q_1$ e $Q_3$ aproximadamente equidistantes dos respectivos extremos.
+Essas relações constituem indícios descritivos de simetria, e não condições matemáticas que precisem ser satisfeitas exatamente em uma amostra.
+:::
+Extensões abaixo e acima da mediana
+Podemos denominar
+$$
+D_{\text{inf}} = Q_2-x_{(1)}
+$$
+de extensão inferior em relação à mediana e
+$$
+D_{\text{sup}} = x_{(n)}-Q_2
+$$
+de extensão superior em relação à mediana.
+
+Em uma distribuição aproximadamente simétrica,
+$$
+D_{\text{inf}} \approx D_{\text{sup}}.
+$$
+Se, ao contrário,
+$$
+D_{\text{sup}} > D_{\text{inf}},
+$$
+há indicação de que a distribuição se estende mais para valores elevados, o que pode ser compatível com assimetria à direita.
+
+Se
+$$
+D_{\text{inf}} > D_{\text{sup}},
+$$
+a distribuição apresenta maior extensão para valores baixos, o que pode ser compatível com assimetria à esquerda.
+
+Entretanto, os extremos são sensíveis a observações muito afastadas. Por isso, essa comparação deve ser feita juntamente com outras informações, especialmente
+$$
+Q_2-Q_1 \qquad\text{e}\qquad
+Q_3-Q_2,
+$$
+que utilizam a região central da distribuição.
+Exemplo
+Considere o seguinte resumo de cinco números:
+$$
+x_{(1)}=10,\qquad Q_1=20,\qquad Q_2=30,\qquad
+Q_3=40,\qquad x_{(n)}=50.
+$$
+Comparando as distâncias da mediana aos extremos,
+$$
+Q_2-x_{(1)} = 30-10 = 20
+$$
+e
+$$
+x_{(n)}-Q_2 = 50-30 = 20.
+$$
+Na região central,
+$$
+Q_2-Q_1 = 30-20 = 10
+$$
+e
+$$
+Q_3-Q_2 = 40-30 = 10.
+$$
+Nas regiões externas,
+$$
+Q_1-x_{(1)} = 20-10 = 10
+$$
+e
+$$
+x_{(n)}-Q_3 = 50-40 = 10.
+$$
+Temos, portanto,
+$$
+20=20,\qquad 10=10,\qquad 10=10.
+$$
+O resumo de cinco números apresenta perfeito equilíbrio em torno da mediana, sendo compatível com uma distribuição simétrica.
+
+Agora suponha que o máximo seja alterado para
+$$
+x_{(n)}=80,
+$$
+mantendo os demais valores.
+
+Teríamos
+$$
+Q_2-x_{(1)}=20
+$$
+e
+$$
+x_{(n)}-Q_2=50.
+$$
+Além disso,
+$$
+Q_1-x_{(1)}=10
+$$
+e
+$$
+x_{(n)}-Q_3=40.
+$$
+A distribuição passa a apresentar extensão muito maior para valores elevados, sugerindo uma cauda mais longa à direita.
+::: {.callout-important title="O resumo de cinco números fornece pistas, não uma conclusão isolada"}
+O resumo de cinco números é muito útil para investigar a forma da distribuição, mas não mostra todos os seus detalhes.
+
+Distribuições diferentes podem apresentar resumos de cinco números semelhantes. Por isso, a avaliação da simetria deve combinar:
+
+- resumo de cinco números;
+- posição da mediana no boxplot;
+- comprimento dos bigodes;
+- histograma ou gráfico de densidade;
+- medidas de assimetria, quando utilizadas.
+
+A análise da forma é mais confiável quando **medidas e gráficos apontam na mesma direção**.
+:::
+
+:::
+
 ## Coeficientes de assimetria
 
 A inspeção visual é essencial, mas podemos complementar a análise utilizando **coeficientes de assimetria**.
@@ -325,13 +510,15 @@ Neste capítulo, estudaremos:
 
 Uma forma clássica é comparar média e moda:
 
-$$A_{P1}
+$$
+A_{P1}
 =
 \frac{
 \bar{x}-Mo
 }{
 s
-},$$
+},
+$$
 
 em que $Mo$ representa a moda e $s$ o desvio padrão amostral.
 

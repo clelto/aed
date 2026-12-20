@@ -134,7 +134,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles2.css">
+<link rel="stylesheet" href="scssdefaults.css">
 </head>
 
 <body class="nav-sidebar docked">
@@ -288,7 +288,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12-extensoes-analise-multivariada.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">15-analise-multivariada</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Extensões para dados multivariados</span></span></a>
   </div>
 </li>
       </ul>
@@ -333,6 +333,7 @@ window.Quarto = {
   <li><a href="#barras-empilhadas" id="toc-barras-empilhadas" class="nav-link" data-scroll-target="#barras-empilhadas"><span class="header-section-number">9.11.2</span> Barras empilhadas</a></li>
   <li><a href="#barras-proporcionais" id="toc-barras-proporcionais" class="nav-link" data-scroll-target="#barras-proporcionais"><span class="header-section-number">9.11.3</span> Barras proporcionais</a></li>
   <li><a href="#gráfico-mosaico" id="toc-gráfico-mosaico" class="nav-link" data-scroll-target="#gráfico-mosaico"><span class="header-section-number">9.11.4</span> Gráfico mosaico</a></li>
+  <li><a href="#comparação-entre-as-representações" id="toc-comparação-entre-as-representações" class="nav-link" data-scroll-target="#comparação-entre-as-representações"><span class="header-section-number">9.11.5</span> Comparação entre as representações</a></li>
   </ul></li>
   <li><a href="#como-escrever-a-interpretação-de-uma-tabela-de-contingência" id="toc-como-escrever-a-interpretação-de-uma-tabela-de-contingência" class="nav-link" data-scroll-target="#como-escrever-a-interpretação-de-uma-tabela-de-contingência"><span class="header-section-number">9.12</span> Como escrever a interpretação de uma tabela de contingência</a></li>
   <li><a href="#cuidados-na-análise-de-associação" id="toc-cuidados-na-análise-de-associação" class="nav-link" data-scroll-target="#cuidados-na-análise-de-associação"><span class="header-section-number">9.13</span> Cuidados na análise de associação</a></li>
@@ -434,13 +435,8 @@ Objetivos do capítulo
 <section id="exemplo" class="level3" data-number="9.1.1">
 <h3 data-number="9.1.1" class="anchored" data-anchor-id="exemplo"><span class="header-section-number">9.1.1</span> Exemplo</h3>
 <p>Considere cinco estudantes para os quais foram registrados o turno e a avaliação da disciplina.</p>
-<div id="tbl-exemplo-pares-bivariados" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-exemplo-pares-bivariados-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.1: Exemplo de observações bivariadas.
-</figcaption>
-<div aria-describedby="tbl-exemplo-pares-bivariados-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Exemplo de observações bivariadas.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Estudante</th>
@@ -476,9 +472,6 @@ Tabela&nbsp;9.1: Exemplo de observações bivariadas.
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Para o primeiro estudante, o par observado é</p>
 <p><span class="math display">\[
 (\text{Manhã},\text{Alta}).
@@ -513,13 +506,8 @@ O pareamento não pode ser perdido
 <li><span class="math inline">\(Y\)</span>: avaliação, com categorias Baixa, Média e Alta.</li>
 </ul>
 <p>Suponha que 40 estudantes tenham produzido a seguinte distribuição:</p>
-<div id="tbl-conjunta-turno-avaliacao" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-conjunta-turno-avaliacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.2: Distribuição conjunta do turno e da avaliação.
-</figcaption>
-<div aria-describedby="tbl-conjunta-turno-avaliacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Distribuição conjunta do turno e da avaliação.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Turno</th>
@@ -553,10 +541,7 @@ Tabela&nbsp;9.2: Distribuição conjunta do turno e da avaliação.
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
-<p>A parte interna da <a href="#tbl-conjunta-turno-avaliacao" class="quarto-xref">Tabela&nbsp;<span>9.2</span></a> contém as <strong>frequências conjuntas</strong>.</p>
+<p>A parte interna da <span class="quarto-unresolved-ref">?tbl-conjunta-turno-avaliacao</span> contém as <strong>frequências conjuntas</strong>.</p>
 <p>Por exemplo,</p>
 <p><span class="math display">\[
 f_{\text{Manhã, Alta}}=10
@@ -608,13 +593,8 @@ f_{r_{ij}}
 \]</span></p>
 <p>Portanto, 25% de todos os estudantes pertencem simultaneamente ao turno da manhã e à categoria de avaliação alta.</p>
 <p>A distribuição conjunta em porcentagens é:</p>
-<div id="tbl-conjunta-percentual-turno" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-conjunta-percentual-turno-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.3: Distribuição conjunta percentual do turno e da avaliação.
-</figcaption>
-<div aria-describedby="tbl-conjunta-percentual-turno-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Distribuição conjunta percentual do turno e da avaliação.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Turno</th>
@@ -648,9 +628,6 @@ Tabela&nbsp;9.3: Distribuição conjunta percentual do turno e da avaliação.
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Observe que, nessa tabela, todas as células foram divididas pelo mesmo denominador:</p>
 <p><span class="math display">\[
 n=40.
@@ -660,7 +637,7 @@ n=40.
 <section id="distribuições-marginais" class="level2" data-number="9.4">
 <h2 data-number="9.4" class="anchored" data-anchor-id="distribuições-marginais"><span class="header-section-number">9.4</span> Distribuições marginais</h2>
 <p>Os totais das linhas e das colunas são chamados de <strong>frequências marginais</strong>.</p>
-<p>Na <a href="#tbl-conjunta-turno-avaliacao" class="quarto-xref">Tabela&nbsp;<span>9.2</span></a>, temos</p>
+<p>Na <span class="quarto-unresolved-ref">?tbl-conjunta-turno-avaliacao</span>, temos</p>
 <p><span class="math display">\[
 f_{\text{Manhã},\cdot}=20
 \]</span></p>
@@ -742,13 +719,8 @@ Conjunta e marginal
 <section id="percentuais-por-linha" class="level3" data-number="9.5.1">
 <h3 data-number="9.5.1" class="anchored" data-anchor-id="percentuais-por-linha"><span class="header-section-number">9.5.1</span> Percentuais por linha</h3>
 <p>Quando a variável que estabelece a condição está nas linhas, calculamos percentuais por linha.</p>
-<div id="tbl-percentuais-linha-turno" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-percentuais-linha-turno-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.4: Distribuição percentual da avaliação dentro de cada turno.
-</figcaption>
-<div aria-describedby="tbl-percentuais-linha-turno-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Distribuição percentual da avaliação dentro de cada turno.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Turno</th>
@@ -775,10 +747,7 @@ Tabela&nbsp;9.4: Distribuição percentual da avaliação dentro de cada turno.
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
-<p>Cada linha da <a href="#tbl-percentuais-linha-turno" class="quarto-xref">Tabela&nbsp;<span>9.4</span></a> soma 100%.</p>
+<p>Cada linha da <span class="quarto-unresolved-ref">?tbl-percentuais-linha-turno</span> soma 100%.</p>
 <p>Esses percentuais permitem responder à pergunta:</p>
 <blockquote class="blockquote">
 <p><strong>Como a avaliação se distribui dentro de cada turno?</strong></p>
@@ -810,13 +779,8 @@ Tabela&nbsp;9.4: Distribuição percentual da avaliação dentro de cada turno.
 \]</span></p>
 <p>são do turno da noite.</p>
 <p>A tabela completa de percentuais por coluna é:</p>
-<div id="tbl-percentuais-coluna-turno" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-percentuais-coluna-turno-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.5: Distribuição percentual do turno dentro de cada categoria de avaliação.
-</figcaption>
-<div aria-describedby="tbl-percentuais-coluna-turno-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Distribuição percentual do turno dentro de cada categoria de avaliação.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Turno</th>
@@ -846,9 +810,6 @@ Tabela&nbsp;9.5: Distribuição percentual do turno dentro de cada categoria de 
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 </section>
 <section id="a-escolha-do-denominador" class="level3" data-number="9.5.3">
 <h3 data-number="9.5.3" class="anchored" data-anchor-id="a-escolha-do-denominador"><span class="header-section-number">9.5.3</span> A escolha do denominador</h3>
@@ -930,13 +891,8 @@ Antes de calcular uma porcentagem, identifique o grupo de referência
 <p>A situação oposta é a <strong>independência</strong>.</p>
 <p>Em termos descritivos, duas variáveis seriam independentes se a distribuição de uma delas permanecesse a mesma em todas as categorias da outra.</p>
 <p>Imagine, por exemplo:</p>
-<div id="tbl-independencia-perfis" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-independencia-perfis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.6: Exemplo de perfis condicionais compatíveis com independência.
-</figcaption>
-<div aria-describedby="tbl-independencia-perfis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Exemplo de perfis condicionais compatíveis com independência.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Turno</th>
@@ -960,9 +916,6 @@ Tabela&nbsp;9.6: Exemplo de perfis condicionais compatíveis com independência.
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Nesse caso, saber o turno do estudante não modifica o perfil da avaliação. A informação sobre o turno não acrescenta informação descritiva sobre a distribuição da avaliação.</p>
 <p>Na prática, com dados observados, não esperamos necessariamente percentuais exatamente iguais. Por isso, nesta etapa, procuramos avaliar <strong>quão semelhantes ou diferentes são os perfis condicionais</strong>.</p>
 <div class="callout callout-style-default callout-warning callout-titled" title="Associação não significa causalidade">
@@ -1006,13 +959,8 @@ e_{\text{Manhã, Alta}}
 \]</span></p>
 <p>Entretanto, foram observados 10 estudantes nessa célula.</p>
 <p>Para toda a tabela, as frequências de referência sob independência são:</p>
-<div id="tbl-frequencias-esperadas-independencia" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-frequencias-esperadas-independencia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.7: Frequências de referência sob independência.
-</figcaption>
-<div aria-describedby="tbl-frequencias-esperadas-independencia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Frequências de referência sob independência.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Turno</th>
@@ -1036,9 +984,6 @@ Tabela&nbsp;9.7: Frequências de referência sob independência.
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Quanto maiores forem, de forma conjunta, as diferenças entre frequências observadas e frequências de referência, maior será a evidência <strong>descritiva</strong> de associação.</p>
 </section>
 <section id="diferença-de-proporções" class="level2" data-number="9.8">
@@ -1123,13 +1068,8 @@ Porcentagem e pontos percentuais
 {\sqrt{(a+b)(c+d)(a+c)(b+d)}}.
 \]</span></p>
 <p>No exemplo, vamos reunir Média e Baixa em uma única categoria, “Não alta”:</p>
-<div id="tbl-exemplo-phi" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-exemplo-phi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.8: Tabela <span class="math inline">\(2\times2\)</span> para avaliação alta.
-</figcaption>
-<div aria-describedby="tbl-exemplo-phi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Tabela <span class="math inline">\(2\times2\)</span> para avaliação alta.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Turno</th>
@@ -1153,9 +1093,6 @@ Tabela&nbsp;9.8: Tabela <span class="math inline">\(2\times2\)</span> para avali
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Assim,</p>
 <p><span class="math display">\[
 \phi
@@ -1170,7 +1107,7 @@ Tabela&nbsp;9.8: Tabela <span class="math inline">\(2\times2\)</span> para avali
 -1\leq\phi\leq1.
 \]</span></p>
 <p>O valor zero corresponde à ausência de associação segundo essa medida, enquanto magnitudes maiores indicam associação mais intensa.</p>
-<p>Entretanto, o <strong>sinal de <span class="math inline">\(\phi\)</span> depende da ordem e da codificação das categorias</strong>. Para variáveis puramente nominais, essa ordem pode ser arbitrária. Por isso, muitas vezes a interpretação concentra-se em <span class="math inline">\(|\phi|\)</span> e a direção é descrita por meio das proporções.</p>
+<p>Entretanto, o <strong>sinal de</strong> <span class="math inline">\(\phi\)</span> depende da ordem e da codificação das categorias. Para variáveis puramente nominais, essa ordem pode ser arbitrária. Por isso, muitas vezes a interpretação concentra-se em <span class="math inline">\(|\phi|\)</span> e a direção é descrita por meio das proporções.</p>
 <div class="callout callout-style-default callout-warning callout-titled" title="Evite classificações rígidas">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1215,7 +1152,7 @@ V
 <li>valores próximos de 0 indicam que os perfis observados estão próximos do padrão de independência;</li>
 <li>valores maiores indicam maior afastamento desse padrão e, portanto, associação descritiva mais intensa.</li>
 </ul>
-<p>Para a <a href="#tbl-conjunta-turno-avaliacao" class="quarto-xref">Tabela&nbsp;<span>9.2</span></a>,</p>
+<p>Para a <span class="quarto-unresolved-ref">?tbl-conjunta-turno-avaliacao</span>,</p>
 <p><span class="math display">\[
 \chi^2\approx3{,}077
 \]</span></p>
@@ -1266,40 +1203,249 @@ O V de Cramér não utiliza a ordem das categorias
 </section>
 <section id="representações-gráficas-para-duas-variáveis-qualitativas" class="level2" data-number="9.11">
 <h2 data-number="9.11" class="anchored" data-anchor-id="representações-gráficas-para-duas-variáveis-qualitativas"><span class="header-section-number">9.11</span> Representações gráficas para duas variáveis qualitativas</h2>
-<p>A tabela de contingência é fundamental, mas gráficos podem tornar os padrões de associação mais fáceis de perceber.</p>
+<p>A tabela de contingência é uma das principais ferramentas para organizar e resumir conjuntamente duas variáveis qualitativas. Entretanto, quando o objetivo é identificar padrões de associação, algumas características podem ser percebidas mais facilmente por meio de representações gráficas.</p>
+<p>Nesta seção, utilizaremos as variáveis <code>curso</code> e <code>satisfacao</code> para apresentar quatro representações gráficas:</p>
+<ol type="1">
+<li>barras agrupadas;</li>
+<li>barras empilhadas;</li>
+<li>barras proporcionais;</li>
+<li>gráfico mosaico.</li>
+</ol>
+<p>Em todos os casos, as duas variáveis analisadas são as mesmas. O que muda é a forma utilizada para representar suas frequências conjuntas ou condicionais.</p>
+<p>Os códigos utilizados para construir os gráficos estão ocultos nesta parte da apostila. Posteriormente, no <strong>Laboratório no R</strong>, os mesmos procedimentos serão apresentados com os códigos completos.</p>
 <section id="barras-agrupadas" class="level3" data-number="9.11.1">
 <h3 data-number="9.11.1" class="anchored" data-anchor-id="barras-agrupadas"><span class="header-section-number">9.11.1</span> Barras agrupadas</h3>
-<p>No gráfico de barras agrupadas, as categorias de uma variável são colocadas lado a lado dentro das categorias da outra.</p>
-<p>Esse gráfico facilita comparações diretas entre alturas de barras, principalmente quando o número de categorias não é muito grande.</p>
+<p>No <strong>gráfico de barras agrupadas</strong>, as categorias de uma variável são colocadas lado a lado dentro das categorias da outra.</p>
+<p>Essa representação facilita comparações diretas entre as frequências, principalmente quando o número de categorias não é muito grande.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-barras-agrupadas-qualitativas" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Gráfico de barras agrupadas mostrando as frequências dos níveis de satisfação em cada curso.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-barras-agrupadas-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="09-associacao-qualitativas_files/figure-html/fig-barras-agrupadas-qualitativas-1.png" class="img-fluid figure-img" alt="Gráfico de barras agrupadas mostrando as frequências dos níveis de satisfação em cada curso." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-barras-agrupadas-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;9.1: Distribuição dos níveis de satisfação segundo o curso — barras agrupadas.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Na <a href="#fig-barras-agrupadas-qualitativas" class="quarto-xref">Figura&nbsp;<span>9.1</span></a>, as barras correspondentes aos níveis de satisfação aparecem lado a lado dentro de cada curso.</p>
+<p>Esse tipo de gráfico permite comparar diretamente as <strong>frequências absolutas</strong> observadas em cada combinação das categorias.</p>
+<p>Por exemplo, podemos comparar quantos estudantes de determinado curso se encontram em cada nível de satisfação.</p>
+<p>Entretanto, a altura das barras também depende do número total de estudantes pertencentes a cada curso. Assim, quando os grupos apresentam tamanhos muito diferentes, a comparação baseada apenas nas frequências absolutas pode não revelar adequadamente diferenças em sua composição.</p>
+<hr>
 </section>
 <section id="barras-empilhadas" class="level3" data-number="9.11.2">
 <h3 data-number="9.11.2" class="anchored" data-anchor-id="barras-empilhadas"><span class="header-section-number">9.11.2</span> Barras empilhadas</h3>
-<p>No gráfico de barras empilhadas, as categorias são acumuladas dentro de cada barra.</p>
-<p>A altura total pode representar o número de indivíduos de cada grupo, enquanto os segmentos mostram sua composição.</p>
-<p>A comparação dos segmentos internos, entretanto, pode ser difícil quando eles não compartilham a mesma linha de base.</p>
+<p>No <strong>gráfico de barras empilhadas</strong>, as categorias de uma variável são acumuladas dentro de uma única barra correspondente a cada categoria da outra variável.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-barras-empilhadas-qualitativas" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Gráfico de barras empilhadas mostrando a composição dos níveis de satisfação em cada curso.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-barras-empilhadas-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="09-associacao-qualitativas_files/figure-html/fig-barras-empilhadas-qualitativas-1.png" class="img-fluid figure-img" alt="Gráfico de barras empilhadas mostrando a composição dos níveis de satisfação em cada curso." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-barras-empilhadas-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;9.2: Distribuição dos níveis de satisfação segundo o curso — barras empilhadas.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Na <a href="#fig-barras-empilhadas-qualitativas" class="quarto-xref">Figura&nbsp;<span>9.2</span></a>, a altura total de cada barra representa o número de estudantes pertencentes ao respectivo curso.</p>
+<p>Os segmentos internos da barra representam os diferentes níveis de satisfação.</p>
+<p>Dessa forma, o gráfico permite visualizar simultaneamente:</p>
+<ul>
+<li>o <strong>tamanho absoluto de cada grupo</strong>;</li>
+<li>a <strong>composição interna de cada grupo</strong>.</li>
+</ul>
+<p>Essa representação, entretanto, apresenta uma limitação importante.</p>
+<p>Apenas os segmentos localizados na base das barras compartilham uma mesma linha de referência. Os demais segmentos começam em alturas diferentes, tornando mais difícil comparar precisamente seus tamanhos.</p>
+<p>Assim, o gráfico de barras empilhadas é útil para visualizar a composição geral dos grupos, mas nem sempre é a melhor escolha quando o principal interesse é comparar proporções entre categorias.</p>
+<hr>
 </section>
 <section id="barras-proporcionais" class="level3" data-number="9.11.3">
 <h3 data-number="9.11.3" class="anchored" data-anchor-id="barras-proporcionais"><span class="header-section-number">9.11.3</span> Barras proporcionais</h3>
-<p>No gráfico proporcional, todas as barras possuem a mesma altura, correspondente a 100%.</p>
-<p>Assim, o foco deixa de ser o tamanho absoluto dos grupos e passa a ser a comparação das <strong>distribuições condicionais</strong>.</p>
-<p>Esse gráfico é particularmente útil para investigar associação entre duas variáveis qualitativas.</p>
+<p>Quando o objetivo principal é comparar a <strong>composição relativa dos grupos</strong>, podemos transformar cada barra em uma barra de altura igual a 100%.</p>
+<p>Nesse caso, obtemos o <strong>gráfico de barras proporcionais</strong>.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-barras-proporcionais-qualitativas" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Gráfico de barras proporcionais em que cada curso corresponde a cem por cento e os segmentos representam os percentuais dos níveis de satisfação.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-barras-proporcionais-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="09-associacao-qualitativas_files/figure-html/fig-barras-proporcionais-qualitativas-1.png" class="img-fluid figure-img" alt="Gráfico de barras proporcionais em que cada curso corresponde a cem por cento e os segmentos representam os percentuais dos níveis de satisfação." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-barras-proporcionais-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;9.3: Distribuição percentual dos níveis de satisfação segundo o curso.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Na <a href="#fig-barras-proporcionais-qualitativas" class="quarto-xref">Figura&nbsp;<span>9.3</span></a>, todas as barras possuem a mesma altura, correspondente a</p>
+<p>[ 100%. ]</p>
+<p>Consequentemente, o tamanho absoluto dos grupos deixa de ser o principal elemento da comparação.</p>
+<p>O foco passa a ser a forma como os níveis de satisfação se distribuem <strong>dentro de cada curso</strong>.</p>
+<p>Em termos das distribuições estudadas anteriormente, o gráfico apresenta visualmente as <strong>distribuições condicionais de <code>satisfacao</code>, dado o <code>curso</code></strong>.</p>
+<p>Assim, cada barra responde a uma pergunta do tipo:</p>
+<blockquote class="blockquote">
+<p>Como os níveis de satisfação se distribuem entre os estudantes deste curso?</p>
+</blockquote>
+<p>Esse tipo de gráfico é especialmente importante no estudo da associação entre duas variáveis qualitativas.</p>
+<p>Se os perfis percentuais forem aproximadamente semelhantes entre os grupos, temos um comportamento mais compatível com ausência de associação.</p>
+<p>Por outro lado, diferenças marcantes entre os perfis percentuais constituem evidência descritiva de associação entre as variáveis.</p>
+<div class="callout callout-style-default callout-important callout-titled" title="Frequências absolutas ou percentuais?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Frequências absolutas ou percentuais?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Os gráficos de barras agrupadas e empilhadas apresentados anteriormente utilizam <strong>frequências absolutas</strong>.</p>
+<p>O gráfico de barras proporcionais utiliza <strong>frequências relativas condicionais</strong>.</p>
+<p>Por isso, a escolha da representação depende da pergunta que desejamos responder.</p>
+<ul>
+<li>Se queremos observar <strong>quantos indivíduos</strong> estão em cada combinação de categorias, as frequências absolutas são informativas.</li>
+<li>Se queremos comparar <strong>a composição relativa dos grupos</strong>, as frequências condicionais geralmente são mais adequadas.</li>
+</ul>
+</div>
+</div>
+<hr>
 </section>
 <section id="gráfico-mosaico" class="level3" data-number="9.11.4">
 <h3 data-number="9.11.4" class="anchored" data-anchor-id="gráfico-mosaico"><span class="header-section-number">9.11.4</span> Gráfico mosaico</h3>
-<p>O gráfico mosaico representa cada combinação de categorias por um retângulo cuja <strong>área é proporcional à frequência conjunta</strong>.</p>
-<p>As larguras e alturas dos retângulos refletem as distribuições marginais e condicionais. Por isso, o gráfico mosaico permite visualizar simultaneamente o tamanho dos grupos e sua composição.</p>
-<p>A interpretação exige alguma familiaridade, mas ele é especialmente útil quando a tabela possui várias categorias.</p>
-<div id="tbl-graficos-qualitativos-bivariados" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-graficos-qualitativos-bivariados-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.9: Comparação entre representações gráficas de duas variáveis qualitativas.
+<p>O <strong>gráfico mosaico</strong> é uma representação especialmente desenvolvida para tabelas de contingência.</p>
+<p>Cada combinação das categorias das duas variáveis é representada por um retângulo cuja <strong>área é proporcional à frequência conjunta observada</strong>.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-mosaico-qualitativas" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Gráfico mosaico em que as áreas dos retângulos representam as frequências conjuntas entre curso e satisfação.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mosaico-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="09-associacao-qualitativas_files/figure-html/fig-mosaico-qualitativas-1.png" class="img-fluid figure-img" alt="Gráfico mosaico em que as áreas dos retângulos representam as frequências conjuntas entre curso e satisfação." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mosaico-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;9.4: Gráfico mosaico para curso e nível de satisfação.
 </figcaption>
-<div aria-describedby="tbl-graficos-qualitativos-bivariados-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+</figure>
+</div>
+</div>
+</div>
+<p>Na <a href="#fig-mosaico-qualitativas" class="quarto-xref">Figura&nbsp;<span>9.4</span></a>, cada retângulo corresponde a uma combinação entre uma categoria de <code>curso</code> e uma categoria de <code>satisfacao</code>.</p>
+<p>A largura correspondente a cada curso está relacionada à sua <strong>frequência marginal</strong>.</p>
+<p>Dentro de cada curso, as divisões representam como os estudantes se distribuem entre os diferentes níveis de satisfação.</p>
+<p>Dessa forma, a área de cada retângulo depende simultaneamente:</p>
+<ul>
+<li>da frequência do curso;</li>
+<li>da frequência do nível de satisfação dentro daquele curso.</li>
+</ul>
+<p>Portanto, quanto maior a frequência conjunta correspondente a determinada combinação de categorias, maior será a área ocupada pelo respectivo retângulo.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Como ler um gráfico mosaico">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Como ler um gráfico mosaico
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Para interpretar um gráfico mosaico, observe que:</p>
+<ol type="1">
+<li>a <strong>largura</strong> dos grandes blocos está relacionada à frequência marginal de uma das variáveis;</li>
+<li>as subdivisões internas representam a distribuição da segunda variável dentro de cada grupo;</li>
+<li>a <strong>área</strong> de cada retângulo é proporcional à frequência conjunta da respectiva combinação de categorias.</li>
+</ol>
+<p>Assim, retângulos maiores representam combinações mais frequentes no conjunto de dados.</p>
+</div>
+</div>
+<p>Uma vantagem do gráfico mosaico é representar simultaneamente informações marginais, conjuntas e condicionais.</p>
+<p>Sua interpretação, entretanto, exige um pouco mais de familiaridade do que a interpretação dos gráficos de barras.</p>
+<hr>
+</section>
+<section id="comparação-entre-as-representações" class="level3" data-number="9.11.5">
+<h3 data-number="9.11.5" class="anchored" data-anchor-id="comparação-entre-as-representações"><span class="header-section-number">9.11.5</span> Comparação entre as representações</h3>
+<p>As quatro representações apresentadas utilizam as mesmas duas variáveis, mas destacam aspectos diferentes dos dados.</p>
+<div id="tbl-graficos-duas-qualitativas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-graficos-duas-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabela&nbsp;9.1: Comparação das principais representações gráficas para duas variáveis qualitativas.
+</figcaption>
+<div aria-describedby="tbl-graficos-duas-qualitativas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
+<col style="width: 36%">
+<col style="width: 63%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Representação</th>
+<th style="text-align: left;">Principal característica</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Barras agrupadas</td>
+<td style="text-align: left;">facilita a comparação direta das frequências absolutas</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Barras empilhadas</td>
+<td style="text-align: left;">mostra simultaneamente o tamanho dos grupos e sua composição</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Barras proporcionais</td>
+<td style="text-align: left;">facilita a comparação das distribuições condicionais</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gráfico mosaico</td>
+<td style="text-align: left;">representa frequências marginais, conjuntas e condicionais por meio das áreas</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Não existe, portanto, um gráfico que seja sempre superior aos demais.</p>
+<p>A escolha deve considerar principalmente <strong>qual aspecto dos dados desejamos destacar</strong>.</p>
+<p>Se o interesse estiver nas frequências absolutas, gráficos de barras agrupadas ou empilhadas podem ser adequados.</p>
+<p>Se o interesse estiver na comparação da composição relativa dos grupos, o gráfico de barras proporcionais tende a ser mais informativo.</p>
+<p>Se desejamos representar simultaneamente a estrutura marginal e conjunta da tabela de contingência, o gráfico mosaico oferece uma alternativa particularmente útil.</p>
+<p>Podemos resumir essas escolhas da seguinte forma:</p>
+<p>[ , ]</p>
+<p>[ , ]</p>
+<p>[ . ]</p>
+<div class="callout callout-style-default callout-important callout-titled" title="O gráfico deve acompanhar a pergunta estatística">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+O gráfico deve acompanhar a pergunta estatística
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Uma representação gráfica não deve ser escolhida apenas por sua aparência.</p>
+<p>Ela deve responder à pergunta estatística que motivou a análise.</p>
+<p>No estudo da associação entre duas variáveis qualitativas, os gráficos devem ser interpretados conjuntamente com:</p>
+<ul>
+<li>a tabela de contingência;</li>
+<li>as frequências marginais;</li>
+<li>as distribuições condicionais;</li>
+<li>as medidas de associação, quando utilizadas.</li>
+</ul>
+<p>O gráfico ajuda a identificar padrões, mas não substitui a análise numérica.</p>
+</div>
+</div>
+<table class="caption-top table">
+<caption>Comparação entre representações gráficas de duas variáveis qualitativas.</caption>
+<colgroup>
 <col style="width: 31%">
-<col style="width: 42%">
-<col style="width: 25%">
+<col style="width: 41%">
+<col style="width: 26%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1331,9 +1477,6 @@ Tabela&nbsp;9.9: Comparação entre representações gráficas de duas variávei
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 </section>
 </section>
 <section id="como-escrever-a-interpretação-de-uma-tabela-de-contingência" class="level2" data-number="9.12">
@@ -1348,7 +1491,7 @@ Tabela&nbsp;9.9: Comparação entre representações gráficas de duas variávei
 <li>quando adequado, complementar a interpretação com diferença de proporções, Phi ou V de Cramér;</li>
 <li>evitar conclusões causais não sustentadas pelos dados.</li>
 </ol>
-<p>Por exemplo, para a <a href="#tbl-percentuais-linha-turno" class="quarto-xref">Tabela&nbsp;<span>9.4</span></a>, uma interpretação adequada seria:</p>
+<p>Por exemplo, para a <span class="quarto-unresolved-ref">?tbl-percentuais-linha-turno</span>, uma interpretação adequada seria:</p>
 <blockquote class="blockquote">
 <p>A distribuição da avaliação difere entre os turnos. Entre os estudantes da manhã, 50% apresentam avaliação alta, enquanto essa proporção é de 25% entre os estudantes da noite. Avaliações baixas correspondem a 20% no turno da manhã e a 40% no turno da noite. Assim, os dados apresentam um padrão descritivo de associação entre turno e avaliação.</p>
 </blockquote>
@@ -1476,13 +1619,17 @@ Tabela&nbsp;9.9: Comparação entre representações gráficas de duas variávei
 </div>
 </div>
 <p>No banco dos 80 estudantes, a tabela conjunta é:</p>
-<div id="tbl-r-curso-satisfacao" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-r-curso-satisfacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.10: Distribuição conjunta do curso e da satisfação dos 80 estudantes.
-</figcaption>
-<div aria-describedby="tbl-r-curso-satisfacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Distribuição conjunta do curso e da satisfação dos 80 estudantes.</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 10%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 17%">
+<col style="width: 11%">
+</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Curso</th>
@@ -1542,10 +1689,7 @@ Tabela&nbsp;9.10: Distribuição conjunta do curso e da satisfação dos 80 estu
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
-<p>A <a href="#tbl-r-curso-satisfacao" class="quarto-xref">Tabela&nbsp;<span>9.10</span></a> permite recuperar simultaneamente as frequências conjuntas e marginais.</p>
+<p>A <span class="quarto-unresolved-ref">?tbl-r-curso-satisfacao</span> permite recuperar simultaneamente as frequências conjuntas e marginais.</p>
 </section>
 <section id="frequências-relativas-conjuntas-1" class="level3" data-number="9.14.3">
 <h3 data-number="9.14.3" class="anchored" data-anchor-id="frequências-relativas-conjuntas-1"><span class="header-section-number">9.14.3</span> Frequências relativas conjuntas</h3>
@@ -1624,13 +1768,8 @@ Tabela&nbsp;9.10: Distribuição conjunta do curso e da satisfação dos 80 estu
 </div>
 <p>Cada linha soma 100%.</p>
 <p>Para os dados observados, obtemos aproximadamente:</p>
-<div id="tbl-r-percentual-linha" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-r-percentual-linha-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabela&nbsp;9.11: Distribuição percentual da satisfação dentro de cada curso.
-</figcaption>
-<div aria-describedby="tbl-r-percentual-linha-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Distribuição percentual da satisfação dentro de cada curso.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Curso</th>
@@ -1676,10 +1815,7 @@ Tabela&nbsp;9.11: Distribuição percentual da satisfação dentro de cada curso
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
-<p>A <a href="#tbl-r-percentual-linha" class="quarto-xref">Tabela&nbsp;<span>9.11</span></a> mostra que os perfis de satisfação não são idênticos entre os cursos. Por exemplo, as categorias Alta e Muito alta representam conjuntamente 73,4% dos estudantes de Física e 43,7% dos estudantes de Estatística.</p>
+<p>A <span class="quarto-unresolved-ref">?tbl-r-percentual-linha</span> mostra que os perfis de satisfação não são idênticos entre os cursos. Por exemplo, as categorias Alta e Muito alta representam conjuntamente 73,4% dos estudantes de Física e 43,7% dos estudantes de Estatística.</p>
 <p>Essa diferença sugere associação descritiva, mas deve ser interpretada juntamente com os tamanhos dos grupos e com as demais categorias.</p>
 </section>
 <section id="percentuais-por-coluna-1" class="level3" data-number="9.14.5">
@@ -1790,13 +1926,13 @@ Tabela&nbsp;9.11: Distribuição percentual da satisfação dentro de cada curso
 <img src="09-associacao-qualitativas_files/figure-html/fig-barras-agrupadas-curso-satisfacao-1.png" class="img-fluid figure-img" alt="Gráfico de barras lado a lado comparando os níveis de satisfação nos quatro cursos." width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-barras-agrupadas-curso-satisfacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;9.1: Frequências de satisfação por curso em barras agrupadas.
+Figura&nbsp;9.5: Frequências de satisfação por curso em barras agrupadas.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>A <a href="#fig-barras-agrupadas-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.1</span></a> facilita a comparação das frequências absolutas das categorias de satisfação. Entretanto, os cursos possuem tamanhos diferentes, o que deve ser lembrado durante a leitura.</p>
+<p>A <a href="#fig-barras-agrupadas-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.5</span></a> facilita a comparação das frequências absolutas das categorias de satisfação. Entretanto, os cursos possuem tamanhos diferentes, o que deve ser lembrado durante a leitura.</p>
 </section>
 <section id="barras-empilhadas-1" class="level3" data-number="9.14.8">
 <h3 data-number="9.14.8" class="anchored" data-anchor-id="barras-empilhadas-1"><span class="header-section-number">9.14.8</span> Barras empilhadas</h3>
@@ -1825,13 +1961,13 @@ Figura&nbsp;9.1: Frequências de satisfação por curso em barras agrupadas.
 <img src="09-associacao-qualitativas_files/figure-html/fig-barras-empilhadas-curso-satisfacao-1.png" class="img-fluid figure-img" alt="Barras empilhadas com altura correspondente ao número de estudantes e segmentos correspondentes aos níveis de satisfação." width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-barras-empilhadas-curso-satisfacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;9.2: Distribuição da satisfação por curso em barras empilhadas.
+Figura&nbsp;9.6: Distribuição da satisfação por curso em barras empilhadas.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>A <a href="#fig-barras-empilhadas-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.2</span></a> preserva visualmente o tamanho de cada curso e mostra sua composição.</p>
+<p>A <a href="#fig-barras-empilhadas-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.6</span></a> preserva visualmente o tamanho de cada curso e mostra sua composição.</p>
 </section>
 <section id="barras-proporcionais-1" class="level3" data-number="9.14.9">
 <h3 data-number="9.14.9" class="anchored" data-anchor-id="barras-proporcionais-1"><span class="header-section-number">9.14.9</span> Barras proporcionais</h3>
@@ -1866,13 +2002,13 @@ Figura&nbsp;9.2: Distribuição da satisfação por curso em barras empilhadas.
 <img src="09-associacao-qualitativas_files/figure-html/fig-barras-proporcionais-curso-satisfacao-1.png" class="img-fluid figure-img" alt="Barras de mesma altura mostrando a composição percentual dos níveis de satisfação em cada curso." width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-barras-proporcionais-curso-satisfacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;9.3: Distribuição percentual da satisfação dentro de cada curso.
+Figura&nbsp;9.7: Distribuição percentual da satisfação dentro de cada curso.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Na <a href="#fig-barras-proporcionais-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.3</span></a>, todas as barras possuem altura igual a 100%. Isso remove visualmente a diferença de tamanho entre os cursos e coloca em evidência as distribuições condicionais.</p>
+<p>Na <a href="#fig-barras-proporcionais-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.7</span></a>, todas as barras possuem altura igual a 100%. Isso remove visualmente a diferença de tamanho entre os cursos e coloca em evidência as distribuições condicionais.</p>
 <p>Para investigar associação, esse gráfico costuma ser mais informativo do que comparar apenas frequências absolutas.</p>
 </section>
 <section id="gráfico-mosaico-1" class="level3" data-number="9.14.10">
@@ -1896,7 +2032,7 @@ Figura&nbsp;9.3: Distribuição percentual da satisfação dentro de cada curso.
 <img src="09-associacao-qualitativas_files/figure-html/fig-mosaico-curso-satisfacao-1.png" class="img-fluid figure-img" alt="Gráfico mosaico com retângulos de áreas proporcionais às frequências conjuntas de curso e satisfação." width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mosaico-curso-satisfacao-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;9.4: Gráfico mosaico da associação entre curso e satisfação.
+Figura&nbsp;9.8: Gráfico mosaico da associação entre curso e satisfação.
 </figcaption>
 </figure>
 </div>
@@ -2166,7 +2302,7 @@ Química            0.75  1.69   4.5  5.62       2.44</code></pre>
 <p><span class="math display">\[
 V\approx0{,}192.
 \]</span></p>
-<p>Esse valor indica que a distribuição conjunta se afasta do padrão de independência, mas está distante da associação máxima possível. A interpretação não deve ser feita isoladamente: a <a href="#tbl-r-percentual-linha" class="quarto-xref">Tabela&nbsp;<span>9.11</span></a> e a <a href="#fig-barras-proporcionais-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.3</span></a> mostram <strong>como</strong> os perfis diferem.</p>
+<p>Esse valor indica que a distribuição conjunta se afasta do padrão de independência, mas está distante da associação máxima possível. A interpretação não deve ser feita isoladamente: a <span class="quarto-unresolved-ref">?tbl-r-percentual-linha</span> e a <a href="#fig-barras-proporcionais-curso-satisfacao" class="quarto-xref">Figura&nbsp;<span>9.7</span></a> mostram <strong>como</strong> os perfis diferem.</p>
 <div class="callout callout-style-default callout-important callout-titled" title="Medida de associação não substitui a tabela">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -2270,6 +2406,7 @@ Medida de associação não substitui a tabela
 <li><p>Entre os estudantes satisfeitos, qual percentual pertence à modalidade presencial?</p></li>
 <li><p>Explique por que os percentuais obtidos nos itens c, d e e são diferentes, embora partam da mesma célula.</p></li>
 </ol>
+<!-- -->
 <ol start="3" type="1">
 <li><p>A partir da tabela do exercício anterior, construa a distribuição percentual por linha e compare os dois perfis. Os dados sugerem associação? Justifique descritivamente.</p></li>
 <li><p>Considere duas tabelas de percentuais condicionais:</p></li>
@@ -2361,6 +2498,7 @@ Medida de associação não substitui a tabela
 <li><p>Calcule o coeficiente Phi.</p></li>
 <li><p>Interprete conjuntamente a diferença de proporções e <span class="math inline">\(|\phi|\)</span>.</p></li>
 </ol>
+<!-- -->
 <ol start="7" type="1">
 <li><p>Explique por que o V de Cramér não deve ser interpretado isoladamente, sem examinar a tabela de contingência.</p></li>
 <li><p>Uma variável possui categorias ordinais. Explique por que o V de Cramér pode ser utilizado, mas não aproveita a informação de ordenação das categorias.</p></li>

@@ -50,7 +50,7 @@ lang: pt-BR
 format:
   html:
     theme: cosmo
-    css: styles2.css
+    css: scssdefaults.css
 
     toc: true
     toc-title: "Neste capítulo"
@@ -73,4 +73,4 @@ execute:
   message: false
   error: false
 
-editor: visual
+editor: source

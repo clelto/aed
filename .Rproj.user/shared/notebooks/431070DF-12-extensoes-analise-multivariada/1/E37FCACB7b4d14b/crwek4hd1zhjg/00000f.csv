@@ -1,0 +1,7 @@
+"0","dados_quantitativos <- dados |>"
+"0","  select("
+"0","    idade_anos,"
+"0","    faltas,"
+"0","    tempo_deslocamento_min,"
+"0","    altura_m"
+"0","  )"

@@ -134,7 +134,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles2.css">
+<link rel="stylesheet" href="scssdefaults.css">
 </head>
 
 <body class="nav-sidebar docked">
@@ -288,7 +288,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12-extensoes-analise-multivariada.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">15-analise-multivariada</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Extensões para dados multivariados</span></span></a>
   </div>
 </li>
       </ul>
@@ -310,6 +310,7 @@ window.Quarto = {
   <li><a href="#assimetria-positiva" id="toc-assimetria-positiva" class="nav-link" data-scroll-target="#assimetria-positiva"><span class="header-section-number">8.2.2</span> Assimetria positiva</a></li>
   <li><a href="#assimetria-negativa" id="toc-assimetria-negativa" class="nav-link" data-scroll-target="#assimetria-negativa"><span class="header-section-number">8.2.3</span> Assimetria negativa</a></li>
   <li><a href="#propriedades-relacionadas-à-simetria" id="toc-propriedades-relacionadas-à-simetria" class="nav-link" data-scroll-target="#propriedades-relacionadas-à-simetria"><span class="header-section-number">8.2.4</span> Propriedades relacionadas à simetria</a></li>
+  <li><a href="#simetria-a-partir-do-resumo-de-cinco-números" id="toc-simetria-a-partir-do-resumo-de-cinco-números" class="nav-link" data-scroll-target="#simetria-a-partir-do-resumo-de-cinco-números"><span class="header-section-number">8.2.5</span> Simetria a partir do resumo de cinco números</a></li>
   </ul></li>
   <li><a href="#coeficientes-de-assimetria" id="toc-coeficientes-de-assimetria" class="nav-link" data-scroll-target="#coeficientes-de-assimetria"><span class="header-section-number">8.3</span> Coeficientes de assimetria</a>
   <ul class="collapse">
@@ -391,7 +392,7 @@ window.Quarto = {
 <li>medidas como média e desvio padrão representam adequadamente os dados?</li>
 </ul>
 <p>A forma não deve ser analisada apenas por meio de um número. Histogramas, curvas de densidade, boxplots e medidas resumo fornecem informações complementares.</p>
-<p>A <a href="#tbl-componentes-analise-univariada" class="quarto-xref">Tabela&nbsp;<span>8.1</span></a> apresenta as principais dimensões que estudamos até aqui.</p>
+<p>A <a href="#tbl-componentes-analise-univariada" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-componentes-analise-univariada</span></a> apresenta as principais dimensões que estudamos até aqui.</p>
 <div id="tbl-componentes-analise-univariada" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-componentes-analise-univariada-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -447,7 +448,7 @@ Tabela&nbsp;8.1: Componentes de uma análise exploratória univariada.
 </div>
 </figure>
 </div>
-<p>Como mostra a <a href="#tbl-componentes-analise-univariada" class="quarto-xref">Tabela&nbsp;<span>8.1</span></a>, uma análise univariada completa combina diferentes perspectivas. Nenhuma medida isolada descreve toda a distribuição.</p>
+<p>Como mostra a <a href="#tbl-componentes-analise-univariada" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-componentes-analise-univariada</span></a>, uma análise univariada completa combina diferentes perspectivas. Nenhuma medida isolada descreve toda a distribuição.</p>
 </section>
 <section id="simetria-e-assimetria" class="level2" data-number="8.2">
 <h2 data-number="8.2" class="anchored" data-anchor-id="simetria-e-assimetria"><span class="header-section-number">8.2</span> Simetria e assimetria</h2>
@@ -483,7 +484,7 @@ Tabela&nbsp;8.1: Componentes de uma análise exploratória univariada.
 \text{mediana}
 &lt;
 \text{moda}.\]</span></p>
-<p>A <a href="#fig-formas-assimetria" class="quarto-xref">Figura&nbsp;<span>8.1</span></a> apresenta representações esquemáticas dessas três situações.</p>
+<p>A <a href="#fig-formas-assimetria" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-formas-assimetria</span></a> apresenta representações esquemáticas dessas três situações.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-formas-assimetria" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Três curvas de densidade: uma simétrica, uma com cauda à direita e outra com cauda à esquerda.">
@@ -498,7 +499,7 @@ Figura&nbsp;8.1: Representações esquemáticas de uma distribuição simétrica
 </div>
 </div>
 </div>
-<p>Na <a href="#fig-formas-assimetria" class="quarto-xref">Figura&nbsp;<span>8.1</span></a>, a direção da assimetria é nomeada de acordo com a <strong>cauda mais prolongada</strong>, e não com a região onde se concentra a maior parte das observações.</p>
+<p>Na <a href="#fig-formas-assimetria" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-formas-assimetria</span></a>, a direção da assimetria é nomeada de acordo com a <strong>cauda mais prolongada</strong>, e não com a região onde se concentra a maior parte das observações.</p>
 <div class="callout callout-style-default callout-important callout-titled" title="A relação entre média, mediana e moda é uma orientação, não uma regra universal">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -602,9 +603,132 @@ Figura&nbsp;8.2: Histograma e curva de densidade do tempo de deslocamento dos 80
 </div>
 </div>
 </div>
-<p>A <a href="#fig-histograma-densidade-forma-r" class="quarto-xref">Figura&nbsp;<span>8.2</span></a> permite observar concentração nos tempos menores e intermediários e uma extensão da distribuição em direção aos valores mais altos. Essa evidência gráfica deve ser combinada com medidas numéricas de assimetria.</p>
+<p>A <a href="#fig-histograma-densidade-forma-r" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-histograma-densidade-forma-r</span></a> permite observar concentração nos tempos menores e intermediários e uma extensão da distribuição em direção aos valores mais altos. Essa evidência gráfica deve ser combinada com medidas numéricas de assimetria.</p>
 </div>
 </div>
+</section>
+<section id="simetria-a-partir-do-resumo-de-cinco-números" class="level3" data-number="8.2.5">
+<h3 data-number="8.2.5" class="anchored" data-anchor-id="simetria-a-partir-do-resumo-de-cinco-números"><span class="header-section-number">8.2.5</span> Simetria a partir do resumo de cinco números</h3>
+<p>O <strong>resumo de cinco números</strong> também fornece informações importantes sobre a forma de uma distribuição. Recorde que ele é formado por</p>
+<p><span class="math display">\[
+x_{(1)},\qquad Q_1,\qquad Q_2,\qquad Q_3,\qquad x_{(n)},
+\]</span></p>
+<p>em que</p>
+<ul>
+<li><span class="math inline">\(x_{(1)}\)</span> é o menor valor observado;</li>
+<li><span class="math inline">\(Q_1\)</span> é o primeiro quartil;</li>
+<li><span class="math inline">\(Q_2=Md\)</span> é a mediana;</li>
+<li><span class="math inline">\(Q_3\)</span> é o terceiro quartil;</li>
+<li><span class="math inline">\(x_{(n)}\)</span> é o maior valor observado.</li>
+</ul>
+<p>Quando a distribuição é <strong>simétrica ou aproximadamente simétrica</strong>, espera-se que esses valores apresentem certo equilíbrio em torno da mediana.</p>
+<p>Uma primeira comparação pode ser feita entre a distância da mediana ao menor valor e a distância da mediana ao maior valor:</p>
+<p><span class="math display">\[
+Q_2-x_{(1)} \approx x_{(n)}-Q_2.
+\]</span></p>
+<p>Assim, em uma distribuição aproximadamente simétrica, a extensão dos dados abaixo da mediana tende a ser semelhante à extensão observada acima dela.</p>
+<p>Também podemos examinar a posição da mediana dentro da caixa formada pelos quartis. Para uma distribuição aproximadamente simétrica, esperamos</p>
+<p><span class="math display">\[
+Q_2-Q_1 \approx Q_3-Q_2.
+\]</span></p>
+<p>Isto é, a mediana tende a estar aproximadamente no centro do intervalo interquartílico.</p>
+<p>Podemos ainda comparar as regiões externas ao intervalo interquartílico:</p>
+<p><span class="math display">\[
+Q_1-x_{(1)} \approx x_{(n)}-Q_3.
+\]</span></p>
+<p>Nesse caso, estamos verificando se a extensão da parte inferior da distribuição, entre o mínimo e <span class="math inline">\(Q_1\)</span>, é aproximadamente semelhante à extensão da parte superior, entre <span class="math inline">\(Q_3\)</span> e o máximo.</p>
+<p>Essas comparações podem ser organizadas da seguinte forma:</p>
+<p><span class="math display">\[
+\boxed{
+Q_2-x_{(1)}
+\approx
+x_{(n)}-Q_2
+}
+\]</span></p>
+<p><span class="math display">\[
+\boxed{
+Q_2-Q_1
+\approx
+Q_3-Q_2
+}
+\]</span></p>
+<p><span class="math display">\[
+\boxed{
+Q_1-x_{(1)}
+\approx
+x_{(n)}-Q_3
+}
+\]</span></p>
+<p>A ideia comum às três expressões é a existência de um <strong>equilíbrio das distâncias em torno da mediana</strong>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Uma leitura geométrica da simetria">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Uma leitura geométrica da simetria
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Em uma distribuição aproximadamente simétrica, esperamos encontrar certo equilíbrio entre as partes correspondentes do resumo de cinco números: - a mediana aproximadamente equidistante dos dois extremos; - a mediana aproximadamente equidistante de <span class="math inline">\(Q_1\)</span> e <span class="math inline">\(Q_3\)</span>; - <span class="math inline">\(Q_1\)</span> e <span class="math inline">\(Q_3\)</span> aproximadamente equidistantes dos respectivos extremos. Essas relações constituem indícios descritivos de simetria, e não condições matemáticas que precisem ser satisfeitas exatamente em uma amostra.</p>
+</div>
+</div>
+<p>Extensões abaixo e acima da mediana Podemos denominar <span class="math display">\[
+D_{\text{inf}} = Q_2-x_{(1)}
+\]</span> de extensão inferior em relação à mediana e <span class="math display">\[
+D_{\text{sup}} = x_{(n)}-Q_2
+\]</span> de extensão superior em relação à mediana.</p>
+<p>Em uma distribuição aproximadamente simétrica, <span class="math display">\[
+D_{\text{inf}} \approx D_{\text{sup}}.
+\]</span> Se, ao contrário, <span class="math display">\[
+D_{\text{sup}} &gt; D_{\text{inf}},
+\]</span> há indicação de que a distribuição se estende mais para valores elevados, o que pode ser compatível com assimetria à direita.</p>
+<p>Se <span class="math display">\[
+D_{\text{inf}} &gt; D_{\text{sup}},
+\]</span> a distribuição apresenta maior extensão para valores baixos, o que pode ser compatível com assimetria à esquerda.</p>
+<p>Entretanto, os extremos são sensíveis a observações muito afastadas. Por isso, essa comparação deve ser feita juntamente com outras informações, especialmente <span class="math display">\[
+Q_2-Q_1 \qquad\text{e}\qquad
+Q_3-Q_2,
+\]</span> que utilizam a região central da distribuição. Exemplo Considere o seguinte resumo de cinco números: <span class="math display">\[
+x_{(1)}=10,\qquad Q_1=20,\qquad Q_2=30,\qquad
+Q_3=40,\qquad x_{(n)}=50.
+\]</span> Comparando as distâncias da mediana aos extremos, <span class="math display">\[
+Q_2-x_{(1)} = 30-10 = 20
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_2 = 50-30 = 20.
+\]</span> Na região central, <span class="math display">\[
+Q_2-Q_1 = 30-20 = 10
+\]</span> e <span class="math display">\[
+Q_3-Q_2 = 40-30 = 10.
+\]</span> Nas regiões externas, <span class="math display">\[
+Q_1-x_{(1)} = 20-10 = 10
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_3 = 50-40 = 10.
+\]</span> Temos, portanto, <span class="math display">\[
+20=20,\qquad 10=10,\qquad 10=10.
+\]</span> O resumo de cinco números apresenta perfeito equilíbrio em torno da mediana, sendo compatível com uma distribuição simétrica.</p>
+<p>Agora suponha que o máximo seja alterado para <span class="math display">\[
+x_{(n)}=80,
+\]</span> mantendo os demais valores.</p>
+<p>Teríamos <span class="math display">\[
+Q_2-x_{(1)}=20
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_2=50.
+\]</span> Além disso, <span class="math display">\[
+Q_1-x_{(1)}=10
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_3=40.
+\]</span> A distribuição passa a apresentar extensão muito maior para valores elevados, sugerindo uma cauda mais longa à direita. ::: {.callout-important title=“O resumo de cinco números fornece pistas, não uma conclusão isolada”} O resumo de cinco números é muito útil para investigar a forma da distribuição, mas não mostra todos os seus detalhes.</p>
+<p>Distribuições diferentes podem apresentar resumos de cinco números semelhantes. Por isso, a avaliação da simetria deve combinar:</p>
+<ul>
+<li>resumo de cinco números;</li>
+<li>posição da mediana no boxplot;</li>
+<li>comprimento dos bigodes;</li>
+<li>histograma ou gráfico de densidade;</li>
+<li>medidas de assimetria, quando utilizadas.</li>
+</ul>
+<p>A análise da forma é mais confiável quando <strong>medidas e gráficos apontam na mesma direção</strong>. :::</p>
+<p>:::</p>
 </section>
 </section>
 <section id="coeficientes-de-assimetria" class="level2" data-number="8.3">
@@ -620,13 +744,15 @@ Figura&nbsp;8.2: Histograma e curva de densidade do tempo de deslocamento dos 80
 <section id="primeiro-coeficiente-de-pearson" class="level3" data-number="8.3.1">
 <h3 data-number="8.3.1" class="anchored" data-anchor-id="primeiro-coeficiente-de-pearson"><span class="header-section-number">8.3.1</span> Primeiro coeficiente de Pearson</h3>
 <p>Uma forma clássica é comparar média e moda:</p>
-<p><span class="math display">\[A_{P1}
+<p><span class="math display">\[
+A_{P1}
 =
 \frac{
 \bar{x}-Mo
 }{
 s
-},\]</span></p>
+},
+\]</span></p>
 <p>em que <span class="math inline">\(Mo\)</span> representa a moda e <span class="math inline">\(s\)</span> o desvio padrão amostral.</p>
 <p>A ideia é simples: quanto maior a diferença entre média e moda em relação ao desvio padrão, maior a indicação de assimetria.</p>
 <p>Entretanto, esse coeficiente possui uma limitação importante: a moda pode ser pouco estável ou difícil de definir, especialmente para variáveis quantitativas contínuas.</p>
@@ -759,7 +885,7 @@ Mo=3.\]</span></p>
 <p>A presença do valor 12 prolonga a distribuição para a direita. Assim,</p>
 <p><span class="math display">\[Mo&lt;Md&lt;\bar{x},\]</span></p>
 <p>o que é compatível com assimetria positiva.</p>
-<p>A <a href="#tbl-coeficientes-assimetria" class="quarto-xref">Tabela&nbsp;<span>8.2</span></a> compara as principais características dos coeficientes apresentados.</p>
+<p>A <a href="#tbl-coeficientes-assimetria" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-coeficientes-assimetria</span></a> compara as principais características dos coeficientes apresentados.</p>
 <div id="tbl-coeficientes-assimetria" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-coeficientes-assimetria-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -811,7 +937,7 @@ Tabela&nbsp;8.2: Comparação entre coeficientes de assimetria.
 </div>
 </figure>
 </div>
-<p>Como mostra a <a href="#tbl-coeficientes-assimetria" class="quarto-xref">Tabela&nbsp;<span>8.2</span></a>, a escolha do coeficiente depende do aspecto da distribuição que se deseja enfatizar.</p>
+<p>Como mostra a <a href="#tbl-coeficientes-assimetria" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-coeficientes-assimetria</span></a>, a escolha do coeficiente depende do aspecto da distribuição que se deseja enfatizar.</p>
 </section>
 <section id="propriedades-dos-coeficientes-de-assimetria" class="level3" data-number="8.3.6">
 <h3 data-number="8.3.6" class="anchored" data-anchor-id="propriedades-dos-coeficientes-de-assimetria"><span class="header-section-number">8.3.6</span> Propriedades dos coeficientes de assimetria</h3>
@@ -980,7 +1106,7 @@ Laboratório no R — coeficientes de assimetria
 <pre><code>[1] 1.060115</code></pre>
 </div>
 </div>
-<p>O coeficiente ajustado por momentos é positivo, reforçando a evidência de uma distribuição com cauda à direita observada na <a href="#fig-histograma-densidade-forma-r" class="quarto-xref">Figura&nbsp;<span>8.2</span></a>.</p>
+<p>O coeficiente ajustado por momentos é positivo, reforçando a evidência de uma distribuição com cauda à direita observada na <a href="#fig-histograma-densidade-forma-r" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-histograma-densidade-forma-r</span></a>.</p>
 <p>Podemos organizar os resultados em uma tabela.</p>
 <details open="" class="code-fold">
 <summary>Código</summary>
@@ -1057,7 +1183,7 @@ Tabela&nbsp;8.3: : Coeficientes de assimetria para o tempo de deslocamento dos e
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-assimetria-tempo-r" class="quarto-xref">Tabela&nbsp;<span>8.3</span></a> mostra que diferentes critérios podem produzir magnitudes distintas. O sinal e a interpretação devem ser combinados com a forma observada nos gráficos.</p>
+<p>A <a href="#tbl-assimetria-tempo-r" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-assimetria-tempo-r</span></a> mostra que diferentes critérios podem produzir magnitudes distintas. O sinal e a interpretação devem ser combinados com a forma observada nos gráficos.</p>
 </div>
 </div>
 </section>
@@ -1096,7 +1222,7 @@ Tabela&nbsp;8.3: : Coeficientes de assimetria para o tempo de deslocamento dos e
 <li><span class="math inline">\(\gamma_2&gt;0\)</span>: distribuição <strong>leptocúrtica</strong>;</li>
 <li><span class="math inline">\(\gamma_2&lt;0\)</span>: distribuição <strong>platicúrtica</strong>.</li>
 </ul>
-<p>A <a href="#tbl-classificacao-curtose" class="quarto-xref">Tabela&nbsp;<span>8.4</span></a> resume essa nomenclatura.</p>
+<p>A <a href="#tbl-classificacao-curtose" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-classificacao-curtose</span></a> resume essa nomenclatura.</p>
 <div id="tbl-classificacao-curtose" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-classificacao-curtose-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1137,7 +1263,7 @@ Tabela&nbsp;8.4: Classificação tradicional pelo excesso de curtose.
 </div>
 </figure>
 </div>
-<p>Como mostra a <a href="#tbl-classificacao-curtose" class="quarto-xref">Tabela&nbsp;<span>8.4</span></a>, a referência é a distribuição normal.</p>
+<p>Como mostra a <a href="#tbl-classificacao-curtose" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-classificacao-curtose</span></a>, a referência é a distribuição normal.</p>
 <div class="callout callout-style-default callout-important callout-titled" title="Curtose não deve ser interpretada apenas como altura do pico">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1304,7 +1430,7 @@ Laboratório no R — excesso de curtose
 <li><strong>bimodal</strong>: apresenta duas regiões principais;</li>
 <li><strong>multimodal</strong>: apresenta mais de duas regiões principais.</li>
 </ul>
-<p>A <a href="#fig-modalidade-conceitual" class="quarto-xref">Figura&nbsp;<span>8.3</span></a> apresenta representações esquemáticas.</p>
+<p>A <a href="#fig-modalidade-conceitual" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-modalidade-conceitual</span></a> apresenta representações esquemáticas.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-modalidade-conceitual" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Três curvas mostrando respectivamente um, dois e três picos.">
@@ -1319,7 +1445,7 @@ Figura&nbsp;8.3: Representações esquemáticas de distribuições unimodal, bim
 </div>
 </div>
 </div>
-<p>Na <a href="#fig-modalidade-conceitual" class="quarto-xref">Figura&nbsp;<span>8.3</span></a>, cada pico representa uma região de maior concentração.</p>
+<p>Na <a href="#fig-modalidade-conceitual" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-modalidade-conceitual</span></a>, cada pico representa uma região de maior concentração.</p>
 <section id="por-que-a-bimodalidade-é-importante" class="level3" data-number="8.5.1">
 <h3 data-number="8.5.1" class="anchored" data-anchor-id="por-que-a-bimodalidade-é-importante"><span class="header-section-number">8.5.1</span> Por que a bimodalidade é importante?</h3>
 <p>Uma distribuição bimodal ou multimodal pode indicar que os dados reúnem <strong>subgrupos com comportamentos diferentes</strong>.</p>
@@ -1385,7 +1511,7 @@ Figura&nbsp;8.4: Curva de densidade do tempo de deslocamento dos estudantes.
 </div>
 </div>
 </div>
-<p>A <a href="#fig-densidade-modalidade-r" class="quarto-xref">Figura&nbsp;<span>8.4</span></a> ajuda a identificar as principais regiões de concentração, mas sua interpretação depende do grau de suavização utilizado pelo estimador de densidade.</p>
+<p>A <a href="#fig-densidade-modalidade-r" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-densidade-modalidade-r</span></a> ajuda a identificar as principais regiões de concentração, mas sua interpretação depende do grau de suavização utilizado pelo estimador de densidade.</p>
 <p>Podemos alterar esse grau por meio do argumento <code>adjust</code>.</p>
 <div class="cell">
 <details open="" class="code-fold">
@@ -1452,7 +1578,7 @@ Figura&nbsp;8.5: Efeito do grau de suavização sobre a curva de densidade do te
 </div>
 </div>
 </div>
-<p>A <a href="#fig-densidade-suavizacao-r" class="quarto-xref">Figura&nbsp;<span>8.5</span></a> mostra que valores menores de <code>adjust</code> revelam mais irregularidades locais, enquanto valores maiores produzem uma curva mais suavizada. A identificação de modalidade deve, portanto, considerar se os picos são estruturas consistentes ou apenas pequenas oscilações da representação.</p>
+<p>A <a href="#fig-densidade-suavizacao-r" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-densidade-suavizacao-r</span></a> mostra que valores menores de <code>adjust</code> revelam mais irregularidades locais, enquanto valores maiores produzem uma curva mais suavizada. A identificação de modalidade deve, portanto, considerar se os picos são estruturas consistentes ou apenas pequenas oscilações da representação.</p>
 </div>
 </div>
 </section>
@@ -1460,7 +1586,7 @@ Figura&nbsp;8.5: Efeito do grau de suavização sobre a curva de densidade do te
 <section id="relações-entre-centro-posição-dispersão-e-forma" class="level2" data-number="8.6">
 <h2 data-number="8.6" class="anchored" data-anchor-id="relações-entre-centro-posição-dispersão-e-forma"><span class="header-section-number">8.6</span> Relações entre centro, posição, dispersão e forma</h2>
 <p>Os capítulos desta parte da apostila estudaram medidas separadamente para facilitar a aprendizagem. Na análise de dados, entretanto, elas devem ser interpretadas em conjunto.</p>
-<p>A <a href="#tbl-integracao-medidas" class="quarto-xref">Tabela&nbsp;<span>8.5</span></a> apresenta algumas relações úteis.</p>
+<p>A <a href="#tbl-integracao-medidas" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-integracao-medidas</span></a> apresenta algumas relações úteis.</p>
 <div id="tbl-integracao-medidas" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-integracao-medidas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1526,12 +1652,12 @@ Tabela&nbsp;8.5: Exemplos de integração entre medidas resumo e representaçõe
 </div>
 </figure>
 </div>
-<p>Como mostra a <a href="#tbl-integracao-medidas" class="quarto-xref">Tabela&nbsp;<span>8.5</span></a>, uma conclusão deve ser sustentada por <strong>conjunto de evidências</strong>, e não por uma única medida.</p>
+<p>Como mostra a <a href="#tbl-integracao-medidas" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-integracao-medidas</span></a>, uma conclusão deve ser sustentada por <strong>conjunto de evidências</strong>, e não por uma única medida.</p>
 </section>
 <section id="medidas-sensíveis-e-resistentes-na-análise-da-forma" class="level2" data-number="8.7">
 <h2 data-number="8.7" class="anchored" data-anchor-id="medidas-sensíveis-e-resistentes-na-análise-da-forma"><span class="header-section-number">8.7</span> Medidas sensíveis e resistentes na análise da forma</h2>
 <p>A escolha das medidas deve considerar a presença de assimetria e de valores extremos.</p>
-<p>A <a href="#tbl-sensiveis-resistentes-forma" class="quarto-xref">Tabela&nbsp;<span>8.6</span></a> reúne medidas estudadas nos capítulos anteriores e neste capítulo.</p>
+<p>A <a href="#tbl-sensiveis-resistentes-forma" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-sensiveis-resistentes-forma</span></a> reúne medidas estudadas nos capítulos anteriores e neste capítulo.</p>
 <div id="tbl-sensiveis-resistentes-forma" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sensiveis-resistentes-forma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1582,7 +1708,7 @@ Tabela&nbsp;8.6: Medidas sensíveis e resistentes úteis na análise univariada.
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-sensiveis-resistentes-forma" class="quarto-xref">Tabela&nbsp;<span>8.6</span></a> sugere uma estratégia importante: quando uma distribuição apresenta forte assimetria ou valores extremos, é recomendável não depender apenas de média, desvio padrão, assimetria por momentos e curtose.</p>
+<p>A <a href="#tbl-sensiveis-resistentes-forma" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-sensiveis-resistentes-forma</span></a> sugere uma estratégia importante: quando uma distribuição apresenta forte assimetria ou valores extremos, é recomendável não depender apenas de média, desvio padrão, assimetria por momentos e curtose.</p>
 <p>Nessas situações, mediana, quartis, AIQ, DAM e boxplots oferecem uma perspectiva mais resistente.</p>
 <section id="escolha-de-combinações-de-medidas" class="level3" data-number="8.7.1">
 <h3 data-number="8.7.1" class="anchored" data-anchor-id="escolha-de-combinações-de-medidas"><span class="header-section-number">8.7.1</span> Escolha de combinações de medidas</h3>
@@ -1599,7 +1725,7 @@ Tabela&nbsp;8.6: Medidas sensíveis e resistentes úteis na análise univariada.
 <section id="histogramas-boxplots-e-medidas-resumo-funções-complementares" class="level2" data-number="8.8">
 <h2 data-number="8.8" class="anchored" data-anchor-id="histogramas-boxplots-e-medidas-resumo-funções-complementares"><span class="header-section-number">8.8</span> Histogramas, boxplots e medidas resumo: funções complementares</h2>
 <p>O histograma mostra detalhes da distribuição por intervalos. A curva de densidade apresenta uma versão suavizada da forma. O boxplot resume posição, dispersão e valores potencialmente atípicos.</p>
-<p>A <a href="#tbl-graficos-integrados" class="quarto-xref">Tabela&nbsp;<span>8.7</span></a> compara essas representações.</p>
+<p>A <a href="#tbl-graficos-integrados" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-graficos-integrados</span></a> compara essas representações.</p>
 <div id="tbl-graficos-integrados" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-graficos-integrados-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1640,7 +1766,7 @@ Tabela&nbsp;8.7: Informações destacadas por histograma, densidade e boxplot.
 </div>
 </figure>
 </div>
-<p>Como mostra a <a href="#tbl-graficos-integrados" class="quarto-xref">Tabela&nbsp;<span>8.7</span></a>, nenhuma das três representações substitui completamente as demais.</p>
+<p>Como mostra a <a href="#tbl-graficos-integrados" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-graficos-integrados</span></a>, nenhuma das três representações substitui completamente as demais.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Um boxplot não revela multimodalidade">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1659,7 +1785,7 @@ Um boxplot não revela multimodalidade
 <section id="análise-exploratória-univariada-integrada" class="level2" data-number="8.9">
 <h2 data-number="8.9" class="anchored" data-anchor-id="análise-exploratória-univariada-integrada"><span class="header-section-number">8.9</span> Análise exploratória univariada integrada</h2>
 <p>Chegamos agora ao objetivo central deste capítulo: reunir os conteúdos estudados em um fluxo coerente de análise.</p>
-<p>Uma análise univariada integrada pode seguir a lógica apresentada na <a href="#tbl-roteiro-univariado" class="quarto-xref">Tabela&nbsp;<span>8.8</span></a>.</p>
+<p>Uma análise univariada integrada pode seguir a lógica apresentada na <a href="#tbl-roteiro-univariado" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-roteiro-univariado</span></a>.</p>
 <div id="tbl-roteiro-univariado" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-roteiro-univariado-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1725,7 +1851,7 @@ Tabela&nbsp;8.8: Roteiro para uma análise exploratória univariada integrada.
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-roteiro-univariado" class="quarto-xref">Tabela&nbsp;<span>8.8</span></a> apresenta uma sequência útil, mas não rígida. A análise exploratória é iterativa: uma descoberta gráfica pode exigir que retornemos ao banco original, recalculemos medidas ou investiguemos subgrupos.</p>
+<p>A <a href="#tbl-roteiro-univariado" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-roteiro-univariado</span></a> apresenta uma sequência útil, mas não rígida. A análise exploratória é iterativa: uma descoberta gráfica pode exigir que retornemos ao banco original, recalculemos medidas ou investiguemos subgrupos.</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Laboratório no R — análise completa do tempo de deslocamento">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1978,7 +2104,7 @@ Tabela&nbsp;8.9: : Resumo numérico integrado do tempo de deslocamento dos estud
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-resumo-integrado-tempo-r" class="quarto-xref">Tabela&nbsp;<span>8.9</span></a> reúne informações que devem ser interpretadas em conjunto. A média superior à mediana, associada aos coeficientes positivos de assimetria, sugere cauda à direita. O desvio padrão relativamente elevado e a diferença entre medidas sensíveis e resistentes também merecem atenção.</p>
+<p>A <a href="#tbl-resumo-integrado-tempo-r" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-resumo-integrado-tempo-r</span></a> reúne informações que devem ser interpretadas em conjunto. A média superior à mediana, associada aos coeficientes positivos de assimetria, sugere cauda à direita. O desvio padrão relativamente elevado e a diferença entre medidas sensíveis e resistentes também merecem atenção.</p>
 </section>
 <section id="histograma-e-densidade" class="level3" data-number="8.9.3">
 <h3 data-number="8.9.3" class="anchored" data-anchor-id="histograma-e-densidade"><span class="header-section-number">8.9.3</span> 3. Histograma e densidade</h3>
@@ -2022,7 +2148,7 @@ Figura&nbsp;8.6: Histograma com curva de densidade do tempo de deslocamento.
 </div>
 </div>
 </div>
-<p>A <a href="#fig-histograma-integrado-tempo-r" class="quarto-xref">Figura&nbsp;<span>8.6</span></a> evidencia uma distribuição concentrada principalmente nos menores e intermediários tempos de deslocamento, acompanhada por uma cauda que se prolonga para valores maiores.</p>
+<p>A <a href="#fig-histograma-integrado-tempo-r" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-histograma-integrado-tempo-r</span></a> evidencia uma distribuição concentrada principalmente nos menores e intermediários tempos de deslocamento, acompanhada por uma cauda que se prolonga para valores maiores.</p>
 </section>
 <section id="boxplot" class="level3" data-number="8.9.4">
 <h3 data-number="8.9.4" class="anchored" data-anchor-id="boxplot"><span class="header-section-number">8.9.4</span> 4. Boxplot</h3>
@@ -2058,7 +2184,7 @@ Figura&nbsp;8.7: Boxplot do tempo de deslocamento dos estudantes.
 </div>
 </div>
 </div>
-<p>A <a href="#fig-boxplot-integrado-tempo-r" class="quarto-xref">Figura&nbsp;<span>8.7</span></a> complementa o histograma ao destacar mediana, quartis, amplitude interquartílica e observações que ultrapassam os limites usuais do boxplot.</p>
+<p>A <a href="#fig-boxplot-integrado-tempo-r" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-boxplot-integrado-tempo-r</span></a> complementa o histograma ao destacar mediana, quartis, amplitude interquartílica e observações que ultrapassam os limites usuais do boxplot.</p>
 </section>
 <section id="investigando-valores-potencialmente-atípicos" class="level3" data-number="8.9.5">
 <h3 data-number="8.9.5" class="anchored" data-anchor-id="investigando-valores-potencialmente-atípicos"><span class="header-section-number">8.9.5</span> 5. Investigando valores potencialmente atípicos</h3>
@@ -2208,7 +2334,7 @@ Tabela&nbsp;8.10: : Observações potencialmente atípicas para o tempo de deslo
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-atipicos-integrado-tempo-r" class="quarto-xref">Tabela&nbsp;<span>8.10</span></a> identifica os registros que merecem investigação. Como discutido anteriormente, a classificação estatística não significa que esses tempos estejam errados.</p>
+<p>A <a href="#tbl-atipicos-integrado-tempo-r" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-atipicos-integrado-tempo-r</span></a> identifica os registros que merecem investigação. Como discutido anteriormente, a classificação estatística não significa que esses tempos estejam errados.</p>
 </section>
 <section id="comparando-medidas-sensíveis-e-resistentes" class="level3" data-number="8.9.6">
 <h3 data-number="8.9.6" class="anchored" data-anchor-id="comparando-medidas-sensíveis-e-resistentes"><span class="header-section-number">8.9.6</span> 6. Comparando medidas sensíveis e resistentes</h3>
@@ -2327,7 +2453,7 @@ Tabela&nbsp;8.11: : Comparação entre medidas sensíveis e resistentes para o t
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-sensiveis-resistentes-tempo-r" class="quarto-xref">Tabela&nbsp;<span>8.11</span></a> mostra por que uma análise integrada é mais informativa do que a apresentação de uma única estatística.</p>
+<p>A <a href="#tbl-sensiveis-resistentes-tempo-r" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-sensiveis-resistentes-tempo-r</span></a> mostra por que uma análise integrada é mais informativa do que a apresentação de uma única estatística.</p>
 </section>
 <section id="escrevendo-uma-interpretação-integrada" class="level3" data-number="8.9.7">
 <h3 data-number="8.9.7" class="anchored" data-anchor-id="escrevendo-uma-interpretação-integrada"><span class="header-section-number">8.9.7</span> 7. Escrevendo uma interpretação integrada</h3>
@@ -2499,7 +2625,7 @@ Tabela&nbsp;8.12: : Medidas de centro, dispersão e assimetria do tempo de deslo
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-forma-transporte-r" class="quarto-xref">Tabela&nbsp;<span>8.12</span></a> permite verificar se a relação entre média e mediana e o grau de assimetria são semelhantes entre os grupos. Como alguns grupos possuem poucas observações, os coeficientes de forma devem ser interpretados com cautela.</p>
+<p>A <a href="#tbl-forma-transporte-r" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-forma-transporte-r</span></a> permite verificar se a relação entre média e mediana e o grau de assimetria são semelhantes entre os grupos. Como alguns grupos possuem poucas observações, os coeficientes de forma devem ser interpretados com cautela.</p>
 <p>Também podemos comparar graficamente.</p>
 <div class="cell">
 <details open="" class="code-fold">
@@ -2537,14 +2663,14 @@ Figura&nbsp;8.8: Boxplots do tempo de deslocamento segundo o meio de transporte.
 </div>
 </div>
 </div>
-<p>A <a href="#fig-boxplot-transporte-forma-r" class="quarto-xref">Figura&nbsp;<span>8.8</span></a> evidencia diferenças de posição e dispersão entre os meios de transporte. Entretanto, como o boxplot não mostra detalhes de modalidade, uma investigação mais aprofundada pode exigir histogramas ou densidades por grupo.</p>
+<p>A <a href="#fig-boxplot-transporte-forma-r" class="quarto-xref">Figura&nbsp;<span class="quarto-unresolved-ref">fig-boxplot-transporte-forma-r</span></a> evidencia diferenças de posição e dispersão entre os meios de transporte. Entretanto, como o boxplot não mostra detalhes de modalidade, uma investigação mais aprofundada pode exigir histogramas ou densidades por grupo.</p>
 </div>
 </div>
 </section>
 <section id="cuidados-na-interpretação-de-assimetria-e-curtose" class="level2" data-number="8.11">
 <h2 data-number="8.11" class="anchored" data-anchor-id="cuidados-na-interpretação-de-assimetria-e-curtose"><span class="header-section-number">8.11</span> Cuidados na interpretação de assimetria e curtose</h2>
 <p>Coeficientes de forma são úteis, mas podem ser facilmente utilizados de maneira mecânica.</p>
-<p>A <a href="#tbl-cuidados-forma" class="quarto-xref">Tabela&nbsp;<span>8.13</span></a> reúne alguns cuidados importantes.</p>
+<p>A <a href="#tbl-cuidados-forma" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-cuidados-forma</span></a> reúne alguns cuidados importantes.</p>
 <div id="tbl-cuidados-forma" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cuidados-forma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2600,11 +2726,11 @@ Tabela&nbsp;8.13: Cuidados na interpretação da forma de uma distribuição.
 </div>
 </figure>
 </div>
-<p>A <a href="#tbl-cuidados-forma" class="quarto-xref">Tabela&nbsp;<span>8.13</span></a> reforça uma ideia central da AED: <strong>medidas e gráficos são ferramentas de investigação, e não mecanismos automáticos de decisão</strong>.</p>
+<p>A <a href="#tbl-cuidados-forma" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-cuidados-forma</span></a> reforça uma ideia central da AED: <strong>medidas e gráficos são ferramentas de investigação, e não mecanismos automáticos de decisão</strong>.</p>
 </section>
 <section id="propriedades-resumidas-das-medidas-de-forma" class="level2" data-number="8.12">
 <h2 data-number="8.12" class="anchored" data-anchor-id="propriedades-resumidas-das-medidas-de-forma"><span class="header-section-number">8.12</span> Propriedades resumidas das medidas de forma</h2>
-<p>A <a href="#tbl-propriedades-forma" class="quarto-xref">Tabela&nbsp;<span>8.14</span></a> apresenta algumas propriedades dos coeficientes estudados.</p>
+<p>A <a href="#tbl-propriedades-forma" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-propriedades-forma</span></a> apresenta algumas propriedades dos coeficientes estudados.</p>
 <div id="tbl-propriedades-forma" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-propriedades-forma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2662,7 +2788,7 @@ Tabela&nbsp;8.14: Propriedades de medidas de forma estudadas no capítulo.
 </div>
 </figure>
 </div>
-<p>Como mostra a <a href="#tbl-propriedades-forma" class="quarto-xref">Tabela&nbsp;<span>8.14</span></a>, esses coeficientes são invariantes a mudanças positivas de localização e escala. No caso da assimetria por momentos, uma multiplicação por constante negativa inverte o sinal; a curtose permanece inalterada.</p>
+<p>Como mostra a <a href="#tbl-propriedades-forma" class="quarto-xref">Tabela&nbsp;<span class="quarto-unresolved-ref">tbl-propriedades-forma</span></a>, esses coeficientes são invariantes a mudanças positivas de localização e escala. No caso da assimetria por momentos, uma multiplicação por constante negativa inverte o sinal; a curtose permanece inalterada.</p>
 </section>
 <section id="como-apresentar-uma-análise-univariada" class="level2" data-number="8.13">
 <h2 data-number="8.13" class="anchored" data-anchor-id="como-apresentar-uma-análise-univariada"><span class="header-section-number">8.13</span> Como apresentar uma análise univariada</h2>

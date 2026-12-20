@@ -1,0 +1,33 @@
+## Representações gráficas para duas variáveis qualitativas
+
+A tabela de contingência é fundamental, mas gráficos podem tornar os padrões de associação mais fáceis de perceber.
+
+### Barras agrupadas
+
+No gráfico de barras agrupadas, as categorias de uma variável são colocadas lado a lado dentro das categorias da outra.
+
+Esse gráfico facilita comparações diretas entre alturas de barras, principalmente quando o número de categorias não é muito grande.
+
+### Barras empilhadas
+
+No gráfico de barras empilhadas, as categorias são acumuladas dentro de cada barra.
+
+A altura total pode representar o número de indivíduos de cada grupo, enquanto os segmentos mostram sua composição.
+
+A comparação dos segmentos internos, entretanto, pode ser difícil quando eles não compartilham a mesma linha de base.
+
+### Barras proporcionais
+
+No gráfico proporcional, todas as barras possuem a mesma altura, correspondente a 100%.
+
+Assim, o foco deixa de ser o tamanho absoluto dos grupos e passa a ser a comparação das **distribuições condicionais**.
+
+Esse gráfico é particularmente útil para investigar associação entre duas variáveis qualitativas.
+
+### Gráfico mosaico
+
+O gráfico mosaico representa cada combinação de categorias por um retângulo cuja **área é proporcional à frequência conjunta**.
+
+As larguras e alturas dos retângulos refletem as distribuições marginais e condicionais. Por isso, o gráfico mosaico permite visualizar simultaneamente o tamanho dos grupos e sua composição.
+
+A interpretação exige alguma familiaridade, mas ele é especialmente útil quando a tabela possui várias categorias.

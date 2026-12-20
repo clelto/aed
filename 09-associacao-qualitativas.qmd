@@ -56,13 +56,13 @@ Considere cinco estudantes para os quais foram registrados o turno e a avaliaç�
 
 | Estudante | Turno | Avaliação |
 |:----------|:------|:----------|
-| 1 | Manhã | Alta |
-| 2 | Noite | Baixa |
-| 3 | Manhã | Média |
-| 4 | Manhã | Alta |
-| 5 | Noite | Média |
+| 1         | Manhã | Alta      |
+| 2         | Noite | Baixa     |
+| 3         | Manhã | Média     |
+| 4         | Manhã | Alta      |
+| 5         | Noite | Média     |
 
-: Exemplo de observações bivariadas. {#tbl-exemplo-pares-bivariados}
+: Exemplo de observações bivariadas.
 
 Para o primeiro estudante, o par observado é
 
@@ -95,13 +95,13 @@ Considere:
 
 Suponha que 40 estudantes tenham produzido a seguinte distribuição:
 
-| Turno | Baixa | Média | Alta | Total |
-|:------|------:|------:|-----:|------:|
-| Manhã | 4 | 6 | 10 | 20 |
-| Noite | 8 | 7 | 5 | 20 |
+| Turno     |  Baixa |  Média |   Alta |  Total |
+|:----------|-------:|-------:|-------:|-------:|
+| Manhã     |      4 |      6 |     10 |     20 |
+| Noite     |      8 |      7 |      5 |     20 |
 | **Total** | **12** | **13** | **15** | **40** |
 
-: Distribuição conjunta do turno e da avaliação. {#tbl-conjunta-turno-avaliacao}
+: Distribuição conjunta do turno e da avaliação.
 
 A parte interna da @tbl-conjunta-turno-avaliacao contém as **frequências conjuntas**.
 
@@ -179,13 +179,13 @@ Portanto, 25% de todos os estudantes pertencem simultaneamente ao turno da manh�
 
 A distribuição conjunta em porcentagens é:
 
-| Turno | Baixa | Média | Alta | Total |
-|:------|------:|------:|-----:|------:|
-| Manhã | 10,0% | 15,0% | 25,0% | 50,0% |
-| Noite | 20,0% | 17,5% | 12,5% | 50,0% |
+| Turno     |     Baixa |     Média |      Alta |      Total |
+|:----------|----------:|----------:|----------:|-----------:|
+| Manhã     |     10,0% |     15,0% |     25,0% |      50,0% |
+| Noite     |     20,0% |     17,5% |     12,5% |      50,0% |
 | **Total** | **30,0%** | **32,5%** | **37,5%** | **100,0%** |
 
-: Distribuição conjunta percentual do turno e da avaliação. {#tbl-conjunta-percentual-turno}
+: Distribuição conjunta percentual do turno e da avaliação.
 
 Observe que, nessa tabela, todas as células foram divididas pelo mesmo denominador:
 
@@ -299,10 +299,10 @@ Quando a variável que estabelece a condição está nas linhas, calculamos perc
 
 | Turno | Baixa | Média | Alta | Total |
 |:------|------:|------:|-----:|------:|
-| Manhã | 20% | 30% | 50% | 100% |
-| Noite | 40% | 35% | 25% | 100% |
+| Manhã |   20% |   30% |  50% |  100% |
+| Noite |   40% |   35% |  25% |  100% |
 
-: Distribuição percentual da avaliação dentro de cada turno. {#tbl-percentuais-linha-turno}
+: Distribuição percentual da avaliação dentro de cada turno.
 
 Cada linha da @tbl-percentuais-linha-turno soma 100%.
 
@@ -346,13 +346,13 @@ são do turno da noite.
 
 A tabela completa de percentuais por coluna é:
 
-| Turno | Baixa | Média | Alta |
-|:------|------:|------:|-----:|
-| Manhã | 33,3% | 46,2% | 66,7% |
-| Noite | 66,7% | 53,8% | 33,3% |
+| Turno     |    Baixa |    Média |     Alta |
+|:----------|---------:|---------:|---------:|
+| Manhã     |    33,3% |    46,2% |    66,7% |
+| Noite     |    66,7% |    53,8% |    33,3% |
 | **Total** | **100%** | **100%** | **100%** |
 
-: Distribuição percentual do turno dentro de cada categoria de avaliação. {#tbl-percentuais-coluna-turno}
+: Distribuição percentual do turno dentro de cada categoria de avaliação.
 
 ### A escolha do denominador
 
@@ -400,8 +400,8 @@ No exemplo, a distribuição da avaliação é:
 
 | Turno | Baixa | Média | Alta |
 |:------|------:|------:|-----:|
-| Manhã | 20% | 30% | 50% |
-| Noite | 40% | 35% | 25% |
+| Manhã |   20% |   30% |  50% |
+| Noite |   40% |   35% |  25% |
 
 A proporção de avaliações altas cai de 50% no turno da manhã para 25% no turno da noite. A proporção de avaliações baixas, por sua vez, aumenta de 20% para 40%.
 
@@ -419,12 +419,12 @@ Em termos descritivos, duas variáveis seriam independentes se a distribuição 
 
 Imagine, por exemplo:
 
-| Turno | Baixa | Média | Alta |
-|:------|------:|------:|-----:|
-| Manhã | 30% | 32,5% | 37,5% |
-| Noite | 30% | 32,5% | 37,5% |
+| Turno | Baixa | Média |  Alta |
+|:------|------:|------:|------:|
+| Manhã |   30% | 32,5% | 37,5% |
+| Noite |   30% | 32,5% | 37,5% |
 
-: Exemplo de perfis condicionais compatíveis com independência. {#tbl-independencia-perfis}
+: Exemplo de perfis condicionais compatíveis com independência.
 
 Nesse caso, saber o turno do estudante não modifica o perfil da avaliação. A informação sobre o turno não acrescenta informação descritiva sobre a distribuição da avaliação.
 
@@ -474,10 +474,10 @@ Para toda a tabela, as frequências de referência sob independência são:
 
 | Turno | Baixa | Média | Alta |
 |:------|------:|------:|-----:|
-| Manhã | 6,0 | 6,5 | 7,5 |
-| Noite | 6,0 | 6,5 | 7,5 |
+| Manhã |   6,0 |   6,5 |  7,5 |
+| Noite |   6,0 |   6,5 |  7,5 |
 
-: Frequências de referência sob independência. {#tbl-frequencias-esperadas-independencia}
+: Frequências de referência sob independência.
 
 Quanto maiores forem, de forma conjunta, as diferenças entre frequências observadas e frequências de referência, maior será a evidência **descritiva** de associação.
 
@@ -539,10 +539,10 @@ Para uma tabela $2\times2$, podemos resumir a intensidade da associação pelo *
 
 Considere uma tabela genérica:
 
-|  | $Y_1$ | $Y_2$ |
-|:--|------:|------:|
-| $X_1$ | $a$ | $b$ |
-| $X_2$ | $c$ | $d$ |
+|       | $Y_1$ | $Y_2$ |
+|:------|------:|------:|
+| $X_1$ |   $a$ |   $b$ |
+| $X_2$ |   $c$ |   $d$ |
 
 O coeficiente Phi pode ser calculado por
 
@@ -556,11 +556,11 @@ $$
 No exemplo, vamos reunir Média e Baixa em uma única categoria, “Não alta”:
 
 | Turno | Alta | Não alta | Total |
-|:------|-----:|----------:|------:|
-| Manhã | 10 | 10 | 20 |
-| Noite | 5 | 15 | 20 |
+|:------|-----:|---------:|------:|
+| Manhã |   10 |       10 |    20 |
+| Noite |    5 |       15 |    20 |
 
-: Tabela $2\times2$ para avaliação alta. {#tbl-exemplo-phi}
+: Tabela $2\times2$ para avaliação alta.
 
 Assim,
 
@@ -581,7 +581,7 @@ $$
 
 O valor zero corresponde à ausência de associação segundo essa medida, enquanto magnitudes maiores indicam associação mais intensa.
 
-Entretanto, o **sinal de $\phi$ depende da ordem e da codificação das categorias**. Para variáveis puramente nominais, essa ordem pode ser arbitrária. Por isso, muitas vezes a interpretação concentra-se em $|\phi|$ e a direção é descrita por meio das proporções.
+Entretanto, o **sinal de** $\phi$ depende da ordem e da codificação das categorias. Para variáveis puramente nominais, essa ordem pode ser arbitrária. Por isso, muitas vezes a interpretação concentra-se em $|\phi|$ e a direção é descrita por meio das proporções.
 
 ::: {.callout-warning title="Evite classificações rígidas"}
 Não existe uma regra universal que transforme automaticamente valores de $\phi$ em “associação fraca”, “moderada” ou “forte”.
@@ -665,60 +665,338 @@ $$
 Portanto, o V de Cramér é uma medida geral de associação entre variáveis qualitativas, mas não é uma medida específica de associação ordinal.
 :::
 
+
+
 ## Representações gráficas para duas variáveis qualitativas
 
-A tabela de contingência é fundamental, mas gráficos podem tornar os padrões de associação mais fáceis de perceber.
+A tabela de contingência é uma das principais ferramentas para organizar e resumir conjuntamente duas variáveis qualitativas. Entretanto, quando o objetivo é identificar padrões de associação, algumas características podem ser percebidas mais facilmente por meio de representações gráficas.
+
+Nesta seção, utilizaremos as variáveis `curso` e `satisfacao` para apresentar quatro representações gráficas:
+
+1. barras agrupadas;
+2. barras empilhadas;
+3. barras proporcionais;
+4. gráfico mosaico.
+
+Em todos os casos, as duas variáveis analisadas são as mesmas. O que muda é a forma utilizada para representar suas frequências conjuntas ou condicionais.
+
+Os códigos utilizados para construir os gráficos estão ocultos nesta parte da apostila. Posteriormente, no **Laboratório no R**, os mesmos procedimentos serão apresentados com os códigos completos.
 
 ### Barras agrupadas
 
-No gráfico de barras agrupadas, as categorias de uma variável são colocadas lado a lado dentro das categorias da outra.
+No **gráfico de barras agrupadas**, as categorias de uma variável são colocadas lado a lado dentro das categorias da outra.
 
-Esse gráfico facilita comparações diretas entre alturas de barras, principalmente quando o número de categorias não é muito grande.
+Essa representação facilita comparações diretas entre as frequências, principalmente quando o número de categorias não é muito grande.
+
+```{r}
+#| include: false
+#| echo: false
+#| warning: false
+#| message: false
+library(ggplot2)
+library(tidyverse)
+library(dplyr)
+
+dados <- read_csv(
+  "dados/estudantes80n.csv",
+  show_col_types = FALSE
+)
+```
+
+```{r}
+#| label: fig-barras-agrupadas-qualitativas
+#| fig-cap: "Distribuição dos níveis de satisfação segundo o curso — barras agrupadas."
+#| fig-alt: "Gráfico de barras agrupadas mostrando as frequências dos níveis de satisfação em cada curso."
+#| echo: false
+#| warning: false
+#| message: false
+
+dados |>
+  ggplot(
+    aes(
+      x = curso,
+      fill = satisfacao
+    )
+  ) +
+  geom_bar(
+    position = "dodge"
+  ) +
+  labs(
+    x = "Curso",
+    y = "Frequência",
+    fill = "Satisfação"
+  ) +
+  theme_minimal()
+```
+
+Na @fig-barras-agrupadas-qualitativas, as barras correspondentes aos níveis de satisfação aparecem lado a lado dentro de cada curso.
+
+Esse tipo de gráfico permite comparar diretamente as **frequências absolutas** observadas em cada combinação das categorias.
+
+Por exemplo, podemos comparar quantos estudantes de determinado curso se encontram em cada nível de satisfação.
+
+Entretanto, a altura das barras também depende do número total de estudantes pertencentes a cada curso. Assim, quando os grupos apresentam tamanhos muito diferentes, a comparação baseada apenas nas frequências absolutas pode não revelar adequadamente diferenças em sua composição.
+
+---
 
 ### Barras empilhadas
 
-No gráfico de barras empilhadas, as categorias são acumuladas dentro de cada barra.
+No **gráfico de barras empilhadas**, as categorias de uma variável são acumuladas dentro de uma única barra correspondente a cada categoria da outra variável.
 
-A altura total pode representar o número de indivíduos de cada grupo, enquanto os segmentos mostram sua composição.
+```{r}
+#| label: fig-barras-empilhadas-qualitativas
+#| fig-cap: "Distribuição dos níveis de satisfação segundo o curso — barras empilhadas."
+#| fig-alt: "Gráfico de barras empilhadas mostrando a composição dos níveis de satisfação em cada curso."
+#| echo: false
+#| warning: false
+#| message: false
 
-A comparação dos segmentos internos, entretanto, pode ser difícil quando eles não compartilham a mesma linha de base.
+dados |>
+  ggplot(
+    aes(
+      x = curso,
+      fill = satisfacao
+    )
+  ) +
+  geom_bar() +
+  labs(
+    x = "Curso",
+    y = "Frequência",
+    fill = "Satisfação"
+  ) +
+  theme_minimal()
+```
+
+Na @fig-barras-empilhadas-qualitativas, a altura total de cada barra representa o número de estudantes pertencentes ao respectivo curso.
+
+Os segmentos internos da barra representam os diferentes níveis de satisfação.
+
+Dessa forma, o gráfico permite visualizar simultaneamente:
+
+- o **tamanho absoluto de cada grupo**;
+- a **composição interna de cada grupo**.
+
+Essa representação, entretanto, apresenta uma limitação importante.
+
+Apenas os segmentos localizados na base das barras compartilham uma mesma linha de referência. Os demais segmentos começam em alturas diferentes, tornando mais difícil comparar precisamente seus tamanhos.
+
+Assim, o gráfico de barras empilhadas é útil para visualizar a composição geral dos grupos, mas nem sempre é a melhor escolha quando o principal interesse é comparar proporções entre categorias.
+
+---
 
 ### Barras proporcionais
 
-No gráfico proporcional, todas as barras possuem a mesma altura, correspondente a 100%.
+Quando o objetivo principal é comparar a **composição relativa dos grupos**, podemos transformar cada barra em uma barra de altura igual a 100%.
 
-Assim, o foco deixa de ser o tamanho absoluto dos grupos e passa a ser a comparação das **distribuições condicionais**.
+Nesse caso, obtemos o **gráfico de barras proporcionais**.
 
-Esse gráfico é particularmente útil para investigar associação entre duas variáveis qualitativas.
+```{r}
+#| label: fig-barras-proporcionais-qualitativas
+#| fig-cap: "Distribuição percentual dos níveis de satisfação segundo o curso."
+#| fig-alt: "Gráfico de barras proporcionais em que cada curso corresponde a cem por cento e os segmentos representam os percentuais dos níveis de satisfação."
+#| echo: false
+#| warning: false
+#| message: false
+
+dados |>
+  ggplot(
+    aes(
+      x = curso,
+      fill = satisfacao
+    )
+  ) +
+  geom_bar(
+    position = "fill"
+  ) +
+  scale_y_continuous(
+    labels = scales::percent
+  ) +
+  labs(
+    x = "Curso",
+    y = "Percentual",
+    fill = "Satisfação"
+  ) +
+  theme_minimal()
+```
+
+Na @fig-barras-proporcionais-qualitativas, todas as barras possuem a mesma altura, correspondente a
+
+\[
+100\%.
+\]
+
+Consequentemente, o tamanho absoluto dos grupos deixa de ser o principal elemento da comparação.
+
+O foco passa a ser a forma como os níveis de satisfação se distribuem **dentro de cada curso**.
+
+Em termos das distribuições estudadas anteriormente, o gráfico apresenta visualmente as **distribuições condicionais de `satisfacao`, dado o `curso`**.
+
+Assim, cada barra responde a uma pergunta do tipo:
+
+> Como os níveis de satisfação se distribuem entre os estudantes deste curso?
+
+Esse tipo de gráfico é especialmente importante no estudo da associação entre duas variáveis qualitativas.
+
+Se os perfis percentuais forem aproximadamente semelhantes entre os grupos, temos um comportamento mais compatível com ausência de associação.
+
+Por outro lado, diferenças marcantes entre os perfis percentuais constituem evidência descritiva de associação entre as variáveis.
+
+::: {.callout-important title="Frequências absolutas ou percentuais?"}
+
+Os gráficos de barras agrupadas e empilhadas apresentados anteriormente utilizam **frequências absolutas**.
+
+O gráfico de barras proporcionais utiliza **frequências relativas condicionais**.
+
+Por isso, a escolha da representação depende da pergunta que desejamos responder.
+
+- Se queremos observar **quantos indivíduos** estão em cada combinação de categorias, as frequências absolutas são informativas.
+- Se queremos comparar **a composição relativa dos grupos**, as frequências condicionais geralmente são mais adequadas.
+
+:::
+
+---
 
 ### Gráfico mosaico
 
-O gráfico mosaico representa cada combinação de categorias por um retângulo cuja **área é proporcional à frequência conjunta**.
+O **gráfico mosaico** é uma representação especialmente desenvolvida para tabelas de contingência.
 
-As larguras e alturas dos retângulos refletem as distribuições marginais e condicionais. Por isso, o gráfico mosaico permite visualizar simultaneamente o tamanho dos grupos e sua composição.
+Cada combinação das categorias das duas variáveis é representada por um retângulo cuja **área é proporcional à frequência conjunta observada**.
 
-A interpretação exige alguma familiaridade, mas ele é especialmente útil quando a tabela possui várias categorias.
+```{r}
+#| label: fig-mosaico-qualitativas
+#| fig-cap: "Gráfico mosaico para curso e nível de satisfação."
+#| fig-alt: "Gráfico mosaico em que as áreas dos retângulos representam as frequências conjuntas entre curso e satisfação."
+#| echo: false
+#| warning: false
+#| message: false
+
+tab_curso_satisfacao <- table(
+  dados$curso,
+  dados$satisfacao
+)
+
+mosaicplot(
+  tab_curso_satisfacao,
+  main = "",
+  xlab = "Curso",
+  ylab = "Satisfação"
+)
+```
+
+Na @fig-mosaico-qualitativas, cada retângulo corresponde a uma combinação entre uma categoria de `curso` e uma categoria de `satisfacao`.
+
+A largura correspondente a cada curso está relacionada à sua **frequência marginal**.
+
+Dentro de cada curso, as divisões representam como os estudantes se distribuem entre os diferentes níveis de satisfação.
+
+Dessa forma, a área de cada retângulo depende simultaneamente:
+
+- da frequência do curso;
+- da frequência do nível de satisfação dentro daquele curso.
+
+Portanto, quanto maior a frequência conjunta correspondente a determinada combinação de categorias, maior será a área ocupada pelo respectivo retângulo.
+
+::: {.callout-note title="Como ler um gráfico mosaico"}
+
+Para interpretar um gráfico mosaico, observe que:
+
+1. a **largura** dos grandes blocos está relacionada à frequência marginal de uma das variáveis;
+2. as subdivisões internas representam a distribuição da segunda variável dentro de cada grupo;
+3. a **área** de cada retângulo é proporcional à frequência conjunta da respectiva combinação de categorias.
+
+Assim, retângulos maiores representam combinações mais frequentes no conjunto de dados.
+
+:::
+
+Uma vantagem do gráfico mosaico é representar simultaneamente informações marginais, conjuntas e condicionais.
+
+Sua interpretação, entretanto, exige um pouco mais de familiaridade do que a interpretação dos gráficos de barras.
+
+---
+
+### Comparação entre as representações
+
+As quatro representações apresentadas utilizam as mesmas duas variáveis, mas destacam aspectos diferentes dos dados.
+
+| Representação | Principal característica |
+|:--------------|:-------------------------|
+| Barras agrupadas | facilita a comparação direta das frequências absolutas |
+| Barras empilhadas | mostra simultaneamente o tamanho dos grupos e sua composição |
+| Barras proporcionais | facilita a comparação das distribuições condicionais |
+| Gráfico mosaico | representa frequências marginais, conjuntas e condicionais por meio das áreas |
+
+: Comparação das principais representações gráficas para duas variáveis qualitativas. {#tbl-graficos-duas-qualitativas}
+
+Não existe, portanto, um gráfico que seja sempre superior aos demais.
+
+A escolha deve considerar principalmente **qual aspecto dos dados desejamos destacar**.
+
+Se o interesse estiver nas frequências absolutas, gráficos de barras agrupadas ou empilhadas podem ser adequados.
+
+Se o interesse estiver na comparação da composição relativa dos grupos, o gráfico de barras proporcionais tende a ser mais informativo.
+
+Se desejamos representar simultaneamente a estrutura marginal e conjunta da tabela de contingência, o gráfico mosaico oferece uma alternativa particularmente útil.
+
+Podemos resumir essas escolhas da seguinte forma:
+
+\[
+\text{frequências absolutas}
+\quad\longrightarrow\quad
+\text{barras agrupadas ou empilhadas},
+\]
+
+\[
+\text{distribuições condicionais}
+\quad\longrightarrow\quad
+\text{barras proporcionais},
+\]
+
+\[
+\text{estrutura conjunta e marginal}
+\quad\longrightarrow\quad
+\text{gráfico mosaico}.
+\]
+
+::: {.callout-important title="O gráfico deve acompanhar a pergunta estatística"}
+
+Uma representação gráfica não deve ser escolhida apenas por sua aparência.
+
+Ela deve responder à pergunta estatística que motivou a análise.
+
+No estudo da associação entre duas variáveis qualitativas, os gráficos devem ser interpretados conjuntamente com:
+
+- a tabela de contingência;
+- as frequências marginais;
+- as distribuições condicionais;
+- as medidas de associação, quando utilizadas.
+
+O gráfico ajuda a identificar padrões, mas não substitui a análise numérica.
+
+:::
+
+
+
 
 | Representação | Principal destaque | Observação |
-|:--------------|:-------------------|:-----------|
+|:----------------------|:-----------------------------|:------------------|
 | Barras agrupadas | comparação direta entre categorias | pode ficar carregado com muitas categorias |
 | Barras empilhadas | total e composição do grupo | segmentos internos são mais difíceis de comparar |
 | Barras proporcionais | comparação das distribuições condicionais | perde a informação visual do tamanho dos grupos |
 | Mosaico | frequências conjuntas, marginais e composição | exige maior atenção na leitura |
 
-: Comparação entre representações gráficas de duas variáveis qualitativas. {#tbl-graficos-qualitativos-bivariados}
+: Comparação entre representações gráficas de duas variáveis qualitativas.
 
 ## Como escrever a interpretação de uma tabela de contingência
 
 Uma boa análise não deve limitar-se a reproduzir números da tabela. Uma sequência útil é:
 
-1. identificar claramente as duas variáveis;
-2. indicar qual variável será utilizada como condição;
-3. comparar os percentuais condicionais relevantes;
-4. destacar as principais diferenças entre os grupos;
-5. verificar se essas diferenças sugerem associação;
-6. quando adequado, complementar a interpretação com diferença de proporções, Phi ou V de Cramér;
-7. evitar conclusões causais não sustentadas pelos dados.
+1.  identificar claramente as duas variáveis;
+2.  indicar qual variável será utilizada como condição;
+3.  comparar os percentuais condicionais relevantes;
+4.  destacar as principais diferenças entre os grupos;
+5.  verificar se essas diferenças sugerem associação;
+6.  quando adequado, complementar a interpretação com diferença de proporções, Phi ou V de Cramér;
+7.  evitar conclusões causais não sustentadas pelos dados.
 
 Por exemplo, para a @tbl-percentuais-linha-turno, uma interpretação adequada seria:
 
@@ -745,7 +1023,7 @@ Alguns cuidados são importantes:
 
 Nesta parte prática, utilizaremos novamente o banco com 80 estudantes empregado nos capítulos anteriores. O arquivo contém, entre outras, as variáveis qualitativas `curso`, `meio_transporte` e `satisfacao`.
 
-O objetivo não é apenas aprender comandos, mas desenvolver um fluxo de análise: construir a tabela, escolher o percentual adequado, representar graficamente e escrever uma interpretação. 
+O objetivo não é apenas aprender comandos, mas desenvolver um fluxo de análise: construir a tabela, escolher o percentual adequado, representar graficamente e escrever uma interpretação.
 
 ### Preparando os dados
 
@@ -815,15 +1093,15 @@ addmargins(
 
 No banco dos 80 estudantes, a tabela conjunta é:
 
-| Curso | Muito baixa | Baixa | Média | Alta | Muito alta | Total |
-|:------|------------:|------:|------:|-----:|-----------:|------:|
-| Estatística | 3 | 6 | 9 | 10 | 4 | 32 |
-| Física | 0 | 0 | 4 | 7 | 4 | 15 |
-| Matemática | 1 | 1 | 6 | 7 | 3 | 18 |
-| Química | 0 | 2 | 5 | 6 | 2 | 15 |
-| **Total** | **4** | **9** | **24** | **30** | **13** | **80** |
+| Curso       | Muito baixa | Baixa |  Média |   Alta | Muito alta |  Total |
+|:------------|------------:|------:|-------:|-------:|-----------:|-------:|
+| Estatística |           3 |     6 |      9 |     10 |          4 |     32 |
+| Física      |           0 |     0 |      4 |      7 |          4 |     15 |
+| Matemática  |           1 |     1 |      6 |      7 |          3 |     18 |
+| Química     |           0 |     2 |      5 |      6 |          2 |     15 |
+| **Total**   |       **4** | **9** | **24** | **30** |     **13** | **80** |
 
-: Distribuição conjunta do curso e da satisfação dos 80 estudantes. {#tbl-r-curso-satisfacao}
+: Distribuição conjunta do curso e da satisfação dos 80 estudantes.
 
 A @tbl-r-curso-satisfacao permite recuperar simultaneamente as frequências conjuntas e marginais.
 
@@ -879,14 +1157,14 @@ Cada linha soma 100%.
 
 Para os dados observados, obtemos aproximadamente:
 
-| Curso | Muito baixa | Baixa | Média | Alta | Muito alta |
-|:------|------------:|------:|------:|-----:|-----------:|
-| Estatística | 9,4% | 18,8% | 28,1% | 31,2% | 12,5% |
-| Física | 0,0% | 0,0% | 26,7% | 46,7% | 26,7% |
-| Matemática | 5,6% | 5,6% | 33,3% | 38,9% | 16,7% |
-| Química | 0,0% | 13,3% | 33,3% | 40,0% | 13,3% |
+| Curso       | Muito baixa | Baixa | Média |  Alta | Muito alta |
+|:------------|------------:|------:|------:|------:|-----------:|
+| Estatística |        9,4% | 18,8% | 28,1% | 31,2% |      12,5% |
+| Física      |        0,0% |  0,0% | 26,7% | 46,7% |      26,7% |
+| Matemática  |        5,6% |  5,6% | 33,3% | 38,9% |      16,7% |
+| Química     |        0,0% | 13,3% | 33,3% | 40,0% |      13,3% |
 
-: Distribuição percentual da satisfação dentro de cada curso. {#tbl-r-percentual-linha}
+: Distribuição percentual da satisfação dentro de cada curso.
 
 A @tbl-r-percentual-linha mostra que os perfis de satisfação não são idênticos entre os cursos. Por exemplo, as categorias Alta e Muito alta representam conjuntamente 73,4% dos estudantes de Física e 43,7% dos estudantes de Estatística.
 
@@ -1287,16 +1565,15 @@ Por isso, a medida deve ser interpretada juntamente com percentuais condicionais
 
 Para duas variáveis qualitativas, um fluxo de trabalho útil é:
 
-1. verificar o significado e as categorias das duas variáveis;
-2. construir a tabela de contingência;
-3. examinar as frequências marginais;
-4. formular claramente a pergunta de comparação;
-5. calcular percentuais por linha ou por coluna conforme o condicionamento;
-6. construir um gráfico adequado, preferencialmente proporcional quando o objetivo é comparar perfis;
-7. quando houver interesse, calcular diferença de proporções, Phi ou V de Cramér;
-8. interpretar conjuntamente tabela, gráfico e medida numérica;
-9. evitar afirmações causais.
-
+1.  verificar o significado e as categorias das duas variáveis;
+2.  construir a tabela de contingência;
+3.  examinar as frequências marginais;
+4.  formular claramente a pergunta de comparação;
+5.  calcular percentuais por linha ou por coluna conforme o condicionamento;
+6.  construir um gráfico adequado, preferencialmente proporcional quando o objetivo é comparar perfis;
+7.  quando houver interesse, calcular diferença de proporções, Phi ou V de Cramér;
+8.  interpretar conjuntamente tabela, gráfico e medida numérica;
+9.  evitar afirmações causais.
 
 ## Síntese
 
@@ -1326,148 +1603,152 @@ Toda interpretação realizada neste capítulo é **descritiva**. Não utilizamo
 
 ## Exercícios teóricos
 
-1. Explique a diferença entre análise univariada e análise bivariada. Por que preservar o pareamento das observações é indispensável?
+1.  Explique a diferença entre análise univariada e análise bivariada. Por que preservar o pareamento das observações é indispensável?
 
-2. Considere a tabela:
+2.  Considere a tabela:
 
-| Modalidade | Satisfeito | Não satisfeito | Total |
-|:-----------|-----------:|---------------:|------:|
-| Presencial | 36 | 14 | 50 |
-| Remota | 24 | 26 | 50 |
-| **Total** | **60** | **40** | **100** |
+| Modalidade | Satisfeito | Não satisfeito |   Total |
+|:-----------|-----------:|---------------:|--------:|
+| Presencial |         36 |             14 |      50 |
+| Remota     |         24 |             26 |      50 |
+| **Total**  |     **60** |         **40** | **100** |
 
 Responda:
 
-   a. Qual é a frequência conjunta correspondente a modalidade remota e estudante satisfeito?
+a.  Qual é a frequência conjunta correspondente a modalidade remota e estudante satisfeito?
 
-   b. Quais são as frequências marginais da variável modalidade?
+b.  Quais são as frequências marginais da variável modalidade?
 
-   c. Qual percentual de todos os estudantes é presencial e satisfeito?
+c.  Qual percentual de todos os estudantes é presencial e satisfeito?
 
-   d. Entre os estudantes presenciais, qual percentual está satisfeito?
+d.  Entre os estudantes presenciais, qual percentual está satisfeito?
 
-   e. Entre os estudantes satisfeitos, qual percentual pertence à modalidade presencial?
+e.  Entre os estudantes satisfeitos, qual percentual pertence à modalidade presencial?
 
-   f. Explique por que os percentuais obtidos nos itens c, d e e são diferentes, embora partam da mesma célula.
+f.  Explique por que os percentuais obtidos nos itens c, d e e são diferentes, embora partam da mesma célula.
 
-3. A partir da tabela do exercício anterior, construa a distribuição percentual por linha e compare os dois perfis. Os dados sugerem associação? Justifique descritivamente.
+<!-- -->
 
-4. Considere duas tabelas de percentuais condicionais:
+3.  A partir da tabela do exercício anterior, construa a distribuição percentual por linha e compare os dois perfis. Os dados sugerem associação? Justifique descritivamente.
+
+4.  Considere duas tabelas de percentuais condicionais:
 
 **Situação A**
 
 | Grupo | Categoria 1 | Categoria 2 | Categoria 3 |
 |:------|------------:|------------:|------------:|
-| G1 | 20% | 50% | 30% |
-| G2 | 20% | 50% | 30% |
+| G1    |         20% |         50% |         30% |
+| G2    |         20% |         50% |         30% |
 
 **Situação B**
 
 | Grupo | Categoria 1 | Categoria 2 | Categoria 3 |
 |:------|------------:|------------:|------------:|
-| G1 | 10% | 30% | 60% |
-| G2 | 40% | 40% | 20% |
+| G1    |         10% |         30% |         60% |
+| G2    |         40% |         40% |         20% |
 
 Em qual situação há maior evidência descritiva de associação? Explique sem utilizar testes estatísticos.
 
-5. Em uma comparação entre dois grupos, a proporção de determinada categoria foi de 62% no grupo A e 47% no grupo B.
+5.  Em uma comparação entre dois grupos, a proporção de determinada categoria foi de 62% no grupo A e 47% no grupo B.
 
-   a. Calcule a diferença de proporções em pontos percentuais.
+    a.  Calcule a diferença de proporções em pontos percentuais.
 
-   b. Interprete o sinal se a diferença for definida como $p_A-p_B$.
+    b.  Interprete o sinal se a diferença for definida como $p_A-p_B$.
 
-   c. O resultado seria o mesmo se a ordem dos grupos fosse invertida? Explique.
+    c.  O resultado seria o mesmo se a ordem dos grupos fosse invertida? Explique.
 
-6. Considere a tabela $2\times2$:
+6.  Considere a tabela $2\times2$:
 
-|  | Resposta Sim | Resposta Não |
-|:--|-------------:|-------------:|
-| Grupo A | 30 | 10 |
-| Grupo B | 15 | 25 |
+|         | Resposta Sim | Resposta Não |
+|:--------|-------------:|-------------:|
+| Grupo A |           30 |           10 |
+| Grupo B |           15 |           25 |
 
-   a. Calcule as proporções de resposta Sim em cada grupo.
+a.  Calcule as proporções de resposta Sim em cada grupo.
 
-   b. Calcule a diferença de proporções.
+b.  Calcule a diferença de proporções.
 
-   c. Calcule o coeficiente Phi.
+c.  Calcule o coeficiente Phi.
 
-   d. Interprete conjuntamente a diferença de proporções e $|\phi|$.
+d.  Interprete conjuntamente a diferença de proporções e $|\phi|$.
 
-7. Explique por que o V de Cramér não deve ser interpretado isoladamente, sem examinar a tabela de contingência.
+<!-- -->
 
-8. Uma variável possui categorias ordinais. Explique por que o V de Cramér pode ser utilizado, mas não aproveita a informação de ordenação das categorias.
+7.  Explique por que o V de Cramér não deve ser interpretado isoladamente, sem examinar a tabela de contingência.
 
-9. Explique a diferença entre associação e causalidade. Dê um exemplo em que duas variáveis possam estar associadas sem que seja apropriado afirmar que uma causa a outra.
+8.  Uma variável possui categorias ordinais. Explique por que o V de Cramér pode ser utilizado, mas não aproveita a informação de ordenação das categorias.
+
+9.  Explique a diferença entre associação e causalidade. Dê um exemplo em que duas variáveis possam estar associadas sem que seja apropriado afirmar que uma causa a outra.
 
 10. Em uma tabela de contingência, algumas categorias possuem apenas uma ou duas observações. Que cuidados devem ser tomados antes de interpretar percentuais muito elevados ou muito baixos nessas categorias?
 
 ## Exercícios no R
 
-1. Utilize as variáveis `curso` e `meio_transporte` do banco `dados`.
+1.  Utilize as variáveis `curso` e `meio_transporte` do banco `dados`.
 
-   a. Construa a tabela de contingência.
+    a.  Construa a tabela de contingência.
 
-   b. Acrescente as frequências marginais.
+    b.  Acrescente as frequências marginais.
 
-   c. Calcule os percentuais conjuntos.
+    c.  Calcule os percentuais conjuntos.
 
-   d. Calcule os percentuais por curso.
+    d.  Calcule os percentuais por curso.
 
-   e. Calcule os percentuais por meio de transporte.
+    e.  Calcule os percentuais por meio de transporte.
 
-   f. Escreva duas perguntas que sejam respondidas pelos percentuais por linha e duas que sejam respondidas pelos percentuais por coluna.
+    f.  Escreva duas perguntas que sejam respondidas pelos percentuais por linha e duas que sejam respondidas pelos percentuais por coluna.
 
-2. Para `curso` e `meio_transporte`, construa:
+2.  Para `curso` e `meio_transporte`, construa:
 
-   a. um gráfico de barras agrupadas;
+    a.  um gráfico de barras agrupadas;
 
-   b. um gráfico de barras empilhadas;
+    b.  um gráfico de barras empilhadas;
 
-   c. um gráfico de barras proporcionais;
+    c.  um gráfico de barras proporcionais;
 
-   d. um gráfico mosaico.
+    d.  um gráfico mosaico.
 
 Compare o que cada representação destaca e indique qual delas você considera mais adequada para comparar os perfis de transporte entre os cursos.
 
-3. Estude as variáveis `meio_transporte` e `satisfacao`.
+3.  Estude as variáveis `meio_transporte` e `satisfacao`.
 
-   a. Construa a tabela de contingência.
+    a.  Construa a tabela de contingência.
 
-   b. Calcule percentuais por meio de transporte.
+    b.  Calcule percentuais por meio de transporte.
 
-   c. Construa um gráfico de barras proporcionais.
+    c.  Construa um gráfico de barras proporcionais.
 
-   d. Descreva os principais padrões observados.
+    d.  Descreva os principais padrões observados.
 
-   e. Calcule o V de Cramér e interprete-o juntamente com a tabela e o gráfico.
+    e.  Calcule o V de Cramér e interprete-o juntamente com a tabela e o gráfico.
 
-4. Considere como “satisfação elevada” as categorias Alta e Muito alta. Compare a proporção de satisfação elevada entre:
+4.  Considere como “satisfação elevada” as categorias Alta e Muito alta. Compare a proporção de satisfação elevada entre:
 
-   a. estudantes de Estatística e estudantes dos demais cursos;
+    a.  estudantes de Estatística e estudantes dos demais cursos;
 
-   b. usuários de ônibus e usuários dos demais meios de transporte.
+    b.  usuários de ônibus e usuários dos demais meios de transporte.
 
 Para cada comparação, obtenha a diferença em pontos percentuais e o coeficiente Phi.
 
-5. Crie uma função em R que receba uma tabela de contingência e retorne:
+5.  Crie uma função em R que receba uma tabela de contingência e retorne:
 
-   - número total de observações;
-   - número de linhas e colunas;
-   - tabela de percentuais conjuntos;
-   - tabela de percentuais por linha;
-   - tabela de percentuais por coluna;
-   - V de Cramér.
+    - número total de observações;
+    - número de linhas e colunas;
+    - tabela de percentuais conjuntos;
+    - tabela de percentuais por linha;
+    - tabela de percentuais por coluna;
+    - V de Cramér.
 
 Teste a função com `curso` e `satisfacao`.
 
-6. Escolha duas variáveis qualitativas do banco e produza uma pequena análise bivariada contendo:
+6.  Escolha duas variáveis qualitativas do banco e produza uma pequena análise bivariada contendo:
 
-   - identificação das variáveis e de suas categorias;
-   - tabela de contingência;
-   - frequências marginais;
-   - percentuais condicionais adequados à pergunta escolhida;
-   - pelo menos uma representação gráfica;
-   - uma medida de associação apropriada;
-   - uma interpretação final em linguagem estatística.
+    - identificação das variáveis e de suas categorias;
+    - tabela de contingência;
+    - frequências marginais;
+    - percentuais condicionais adequados à pergunta escolhida;
+    - pelo menos uma representação gráfica;
+    - uma medida de associação apropriada;
+    - uma interpretação final em linguagem estatística.
 
 Não utilize linguagem causal.

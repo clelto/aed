@@ -67,10 +67,10 @@ Considere quatro estudantes descritos por idade, número de faltas, tempo de des
 
 | Estudante | Idade (anos) | Faltas | Tempo (min) | Altura (m) |
 |:----------|-------------:|-------:|------------:|-----------:|
-| A | 18 | 1 | 20 | 1,60 |
-| B | 20 | 3 | 50 | 1,80 |
-| C | 23 | 2 | 35 | 1,68 |
-| D | 25 | 4 | 70 | 1,72 |
+| A         |           18 |      1 |          20 |       1,60 |
+| B         |           20 |      3 |          50 |       1,80 |
+| C         |           23 |      2 |          35 |       1,68 |
+| D         |           25 |      4 |          70 |       1,72 |
 
 : Exemplo de dados multivariados quantitativos. {#tbl-exemplo-multivariado}
 
@@ -188,7 +188,7 @@ $$
 \end{pmatrix}.
 $$
 
-Podemos pensar em cada observação como um **ponto em um espaço de $p$ dimensões**.
+Podemos pensar em cada observação como um **ponto em um espaço de** $p$ dimensões.
 
 Com duas variáveis, conseguimos desenhar esse ponto em um plano.
 
@@ -467,7 +467,7 @@ $$
 
 em que $s_j$ é o desvio padrão da variável.
 
-O valor padronizado também é chamado de **escore padronizado** ou **escore $z$**.
+O valor padronizado também é chamado de **escore padronizado** ou **escore** $z$.
 
 Depois da padronização amostral, cada variável apresenta:
 
@@ -533,26 +533,26 @@ Agora a unidade "anos" desapareceu.
 
 Para as quatro variáveis quantitativas do banco dos 80 estudantes, as médias são aproximadamente:
 
-| Variável | Média | Desvio padrão |
-|:---------|------:|--------------:|
-| Idade (anos) | 21,425 | 3,193 |
-| Faltas | 2,125 | 1,236 |
-| Tempo de deslocamento (min) | 40,761 | 21,569 |
-| Altura (m) | 1,6765 | 0,0893 |
+| Variável                    |  Média | Desvio padrão |
+|:----------------------------|-------:|--------------:|
+| Idade (anos)                | 21,425 |         3,193 |
+| Faltas                      |  2,125 |         1,236 |
+| Tempo de deslocamento (min) | 40,761 |        21,569 |
+| Altura (m)                  | 1,6765 |        0,0893 |
 
-: Médias e desvios padrão das variáveis quantitativas. {#tbl-medias-dp-multi}
+: Médias e desvios padrão das variáveis quantitativas.
 
 Depois da padronização, os cinco primeiros estudantes apresentam aproximadamente:
 
 | Estudante | Idade | Faltas | Tempo | Altura |
 |:----------|------:|-------:|------:|-------:|
-| E001 | 1,12 | -0,91 | 2,58 | 0,82 |
-| E002 | -0,13 | -0,91 | -0,14 | 0,38 |
-| E003 | 1,43 | -0,10 | 0,20 | -0,52 |
-| E004 | 0,49 | -0,10 | 0,47 | -0,97 |
-| E005 | -0,76 | 2,33 | 3,30 | -0,75 |
+| E001      |  1,12 |  -0,91 |  2,58 |   0,82 |
+| E002      | -0,13 |  -0,91 | -0,14 |   0,38 |
+| E003      |  1,43 |  -0,10 |  0,20 |  -0,52 |
+| E004      |  0,49 |  -0,10 |  0,47 |  -0,97 |
+| E005      | -0,76 |   2,33 |  3,30 |  -0,75 |
 
-: Perfis padronizados dos cinco primeiros estudantes. {#tbl-perfis-padronizados}
+: Perfis padronizados dos cinco primeiros estudantes.
 
 A @tbl-perfis-padronizados permite comparar características originalmente incomparáveis.
 
@@ -1018,15 +1018,15 @@ Uma boa análise multivariada combina diferentes representações em vez de tent
 
 Antes de aplicar métodos mais avançados, uma exploração multivariada pode seguir este percurso:
 
-1. identificar as unidades estatísticas;
-2. selecionar as variáveis de interesse;
-3. verificar tipos, unidades e escalas;
-4. realizar análises univariadas básicas;
-5. examinar relações bivariadas importantes;
-6. decidir se a centralização ou padronização é necessária;
-7. construir matrizes de covariâncias e correlações;
-8. examinar diagramas de dispersão;
-9. estudar perfis padronizados;
+1.  identificar as unidades estatísticas;
+2.  selecionar as variáveis de interesse;
+3.  verificar tipos, unidades e escalas;
+4.  realizar análises univariadas básicas;
+5.  examinar relações bivariadas importantes;
+6.  decidir se a centralização ou padronização é necessária;
+7.  construir matrizes de covariâncias e correlações;
+8.  examinar diagramas de dispersão;
+9.  estudar perfis padronizados;
 10. calcular distâncias quando o objetivo envolver semelhança entre unidades;
 11. combinar medidas numéricas e representações gráficas.
 
@@ -1090,7 +1090,7 @@ dim(
 
 O resultado esperado é
 
-```text
+``` text
 80 4
 ```
 
@@ -1184,7 +1184,7 @@ colMeans(
 
 Devido a arredondamentos numéricos, podem aparecer valores extremamente pequenos, como
 
-```text
+``` text
 2e-16
 ```
 
@@ -1299,14 +1299,14 @@ round(
 
 A matriz obtida é aproximadamente:
 
-|  | Idade | Faltas | Tempo | Altura |
-|:--|------:|-------:|------:|-------:|
-| Idade | 10,197 | -0,092 | 14,784 | -0,020 |
-| Faltas | -0,092 | 1,528 | 5,556 | -0,011 |
-| Tempo | 14,784 | 5,556 | 465,243 | -0,051 |
-| Altura | -0,020 | -0,011 | -0,051 | 0,008 |
+|        |  Idade | Faltas |   Tempo | Altura |
+|:-------|-------:|-------:|--------:|-------:|
+| Idade  | 10,197 | -0,092 |  14,784 | -0,020 |
+| Faltas | -0,092 |  1,528 |   5,556 | -0,011 |
+| Tempo  | 14,784 |  5,556 | 465,243 | -0,051 |
+| Altura | -0,020 | -0,011 |  -0,051 |  0,008 |
 
-: Matriz de covariâncias das variáveis quantitativas. {#tbl-covariancias-multi}
+: Matriz de covariâncias das variáveis quantitativas.
 
 Observe a diagonal da @tbl-covariancias-multi:
 
@@ -1364,14 +1364,14 @@ round(
 
 A matriz é aproximadamente:
 
-|  | Idade | Faltas | Tempo | Altura |
-|:--|------:|-------:|------:|-------:|
-| Idade | 1,000 | -0,023 | 0,215 | -0,070 |
-| Faltas | -0,023 | 1,000 | 0,208 | -0,102 |
-| Tempo | 0,215 | 0,208 | 1,000 | -0,026 |
-| Altura | -0,070 | -0,102 | -0,026 | 1,000 |
+|        |  Idade | Faltas |  Tempo | Altura |
+|:-------|-------:|-------:|-------:|-------:|
+| Idade  |  1,000 | -0,023 |  0,215 | -0,070 |
+| Faltas | -0,023 |  1,000 |  0,208 | -0,102 |
+| Tempo  |  0,215 |  0,208 |  1,000 | -0,026 |
+| Altura | -0,070 | -0,102 | -0,026 |  1,000 |
 
-: Matriz de correlações das variáveis quantitativas. {#tbl-correlacoes-multi}
+: Matriz de correlações das variáveis quantitativas.
 
 A @tbl-correlacoes-multi mostra que, nesse conjunto, nenhuma das correlações lineares entre as quatro variáveis é intensa.
 
@@ -1603,15 +1603,15 @@ round(
 
 O resultado é aproximadamente:
 
-|  | E001 | E002 | E003 | E004 | E005 |
-|:--|-----:|-----:|-----:|-----:|-----:|
+|      | E001 | E002 | E003 | E004 | E005 |
+|:-----|-----:|-----:|-----:|-----:|-----:|
 | E001 | 0,00 | 3,03 | 2,87 | 2,95 | 4,12 |
 | E002 | 3,03 | 0,00 | 2,01 | 1,80 | 4,90 |
 | E003 | 2,87 | 2,01 | 0,00 | 1,08 | 4,51 |
 | E004 | 2,95 | 1,80 | 1,08 | 0,00 | 3,94 |
 | E005 | 4,12 | 4,90 | 4,51 | 3,94 | 0,00 |
 
-: Distâncias euclidianas padronizadas entre os cinco primeiros estudantes. {#tbl-distancias-z}
+: Distâncias euclidianas padronizadas entre os cinco primeiros estudantes.
 
 Na @tbl-distancias-z, E003 e E004 formam o par mais próximo entre esses cinco estudantes:
 
@@ -1884,15 +1884,15 @@ Valores positivos ou negativos indicam grupos acima ou abaixo da média geral.
 
 Um fluxo de trabalho inicial pode ser:
 
-1. selecionar as variáveis quantitativas relevantes;
-2. verificar unidades, amplitudes e valores ausentes;
-3. calcular medidas resumo;
-4. construir a matriz de correlações;
-5. examinar a matriz de diagramas de dispersão;
-6. decidir se as escalas exigem padronização;
-7. construir perfis padronizados;
-8. utilizar mapas de calor para reconhecer padrões;
-9. calcular distâncias padronizadas quando houver interesse em semelhança entre observações;
+1.  selecionar as variáveis quantitativas relevantes;
+2.  verificar unidades, amplitudes e valores ausentes;
+3.  calcular medidas resumo;
+4.  construir a matriz de correlações;
+5.  examinar a matriz de diagramas de dispersão;
+6.  decidir se as escalas exigem padronização;
+7.  construir perfis padronizados;
+8.  utilizar mapas de calor para reconhecer padrões;
+9.  calcular distâncias padronizadas quando houver interesse em semelhança entre observações;
 10. integrar as informações em uma interpretação exploratória.
 
 ### Exemplo de conclusão exploratória
@@ -1976,17 +1976,17 @@ Matrizes de dispersão, mapas de calor, gráficos de perfis e coordenadas parale
 
 ## Exercícios teóricos
 
-1. Explique a diferença entre um dado univariado, bivariado e multivariado.
+1.  Explique a diferença entre um dado univariado, bivariado e multivariado.
 
-2. Uma pesquisa registra, para 200 pessoas, idade, renda, número de filhos, altura e meio de transporte.
+2.  Uma pesquisa registra, para 200 pessoas, idade, renda, número de filhos, altura e meio de transporte.
 
-   a. Quantas variáveis foram registradas?
+    a.  Quantas variáveis foram registradas?
 
-   b. Quais são quantitativas?
+    b.  Quais são quantitativas?
 
-   c. Se apenas as quatro quantitativas forem colocadas em uma matriz, qual será sua dimensão?
+    c.  Se apenas as quatro quantitativas forem colocadas em uma matriz, qual será sua dimensão?
 
-3. Considere
+3.  Considere
 
 $$
 \mathbf{X}
@@ -1999,39 +1999,43 @@ $$
 \end{pmatrix}.
 $$
 
-   a. Determine $n$ e $p$.
+a.  Determine $n$ e $p$.
 
-   b. Escreva o vetor correspondente à terceira observação.
+b.  Escreva o vetor correspondente à terceira observação.
 
-   c. Escreva a segunda variável como um vetor.
+c.  Escreva a segunda variável como um vetor.
 
-4. Explique por que o identificador de um indivíduo não deve ser incluído automaticamente no cálculo de covariâncias, correlações ou distâncias.
+<!-- -->
 
-5. Considere a variável
+4.  Explique por que o identificador de um indivíduo não deve ser incluído automaticamente no cálculo de covariâncias, correlações ou distâncias.
+
+5.  Considere a variável
 
 $$
 5,\;7,\;9,\;11,\;13.
 $$
 
-   a. Calcule a média.
+a.  Calcule a média.
 
-   b. Centralize os valores.
+b.  Centralize os valores.
 
-   c. Verifique que a média dos valores centralizados é zero.
+c.  Verifique que a média dos valores centralizados é zero.
 
-6. Qual é a diferença conceitual entre centralização e padronização?
+<!-- -->
 
-7. Explique por que a centralização não altera as distâncias euclidianas entre observações.
+6.  Qual é a diferença conceitual entre centralização e padronização?
 
-8. Uma variável possui média 50 e desvio padrão 10.
+7.  Explique por que a centralização não altera as distâncias euclidianas entre observações.
 
-   a. Qual é o escore padronizado de um valor igual a 70?
+8.  Uma variável possui média 50 e desvio padrão 10.
 
-   b. E de um valor igual a 35?
+    a.  Qual é o escore padronizado de um valor igual a 70?
 
-   c. Interprete os resultados.
+    b.  E de um valor igual a 35?
 
-9. Considere a matriz de covariâncias
+    c.  Interprete os resultados.
+
+9.  Considere a matriz de covariâncias
 
 $$
 \mathbf{S}
@@ -2043,13 +2047,15 @@ $$
 \end{pmatrix}.
 $$
 
-   a. Quais são as variâncias?
+a.  Quais são as variâncias?
 
-   b. Quais pares apresentam covariância positiva?
+b.  Quais pares apresentam covariância positiva?
 
-   c. Qual par apresenta covariância negativa?
+c.  Qual par apresenta covariância negativa?
 
-   d. É possível determinar apenas por essa matriz qual par possui associação linear mais intensa? Justifique.
+d.  É possível determinar apenas por essa matriz qual par possui associação linear mais intensa? Justifique.
+
+<!-- -->
 
 10. Considere
 
@@ -2063,11 +2069,13 @@ $$
 \end{pmatrix}.
 $$
 
-   a. Qual é o par com maior correlação em módulo?
+a.  Qual é o par com maior correlação em módulo?
 
-   b. Por que os elementos da diagonal são iguais a 1?
+b.  Por que os elementos da diagonal são iguais a 1?
 
-   c. Por que a matriz é simétrica?
+c.  Por que a matriz é simétrica?
+
+<!-- -->
 
 11. Explique por que uma matriz de correlações não substitui uma matriz de diagramas de dispersão.
 
@@ -2093,17 +2101,19 @@ $$
 
 17. Explique uma vantagem e uma limitação de:
 
-   a. mapa de calor;
+<!-- -->
 
-   b. gráfico de perfis;
+a.  mapa de calor;
 
-   c. coordenadas paralelas.
+b.  gráfico de perfis;
+
+c.  coordenadas paralelas.
 
 ## Exercícios no R
 
-1. Selecione as variáveis:
+1.  Selecione as variáveis:
 
-```r
+``` r
 idade_anos
 faltas
 tempo_deslocamento_min
@@ -2112,13 +2122,15 @@ altura_m
 
 e:
 
-   a. converta-as para uma matriz;
+a.  converta-as para uma matriz;
 
-   b. obtenha sua dimensão;
+b.  obtenha sua dimensão;
 
-   c. mostre os vetores correspondentes aos estudantes E001, E002 e E003.
+c.  mostre os vetores correspondentes aos estudantes E001, E002 e E003.
 
-2. Calcule para cada variável:
+<!-- -->
+
+2.  Calcule para cada variável:
 
 - média;
 - desvio padrão;
@@ -2128,58 +2140,62 @@ e:
 
 Compare as ordens de grandeza e discuta por que uma análise de distância nos dados originais pode ser problemática.
 
-3. Centralize as quatro variáveis com `scale()` utilizando:
+3.  Centralize as quatro variáveis com `scale()` utilizando:
 
-```r
+``` r
 center = TRUE
 scale = FALSE
 ```
 
 Depois:
 
-   a. calcule as médias das colunas;
+a.  calcule as médias das colunas;
 
-   b. calcule os desvios padrão;
+b.  calcule os desvios padrão;
 
-   c. compare com os desvios padrão originais.
+c.  compare com os desvios padrão originais.
 
-4. Padronize as quatro variáveis.
+<!-- -->
 
-   a. verifique as médias;
+4.  Padronize as quatro variáveis.
 
-   b. verifique os desvios padrão;
+    a.  verifique as médias;
 
-   c. interprete o perfil padronizado do estudante E005.
+    b.  verifique os desvios padrão;
 
-5. Construa a matriz de covariâncias.
+    c.  interprete o perfil padronizado do estudante E005.
 
-   a. identifique a diagonal;
+5.  Construa a matriz de covariâncias.
 
-   b. confirme que os valores da diagonal são as variâncias;
+    a.  identifique a diagonal;
 
-   c. identifique os sinais das covariâncias.
+    b.  confirme que os valores da diagonal são as variâncias;
 
-6. Construa a matriz de correlações e uma matriz de diagramas de dispersão.
+    c.  identifique os sinais das covariâncias.
+
+6.  Construa a matriz de correlações e uma matriz de diagramas de dispersão.
 
 Escolha os dois maiores coeficientes em módulo e verifique se os respectivos gráficos são compatíveis com a interpretação linear.
 
-7. Construa um mapa de calor da matriz de correlações.
+7.  Construa um mapa de calor da matriz de correlações.
 
 Explique quais informações ficam mais fáceis de identificar no mapa do que na tabela numérica.
 
-8. Construa um mapa de calor dos valores padronizados dos 20 primeiros estudantes.
+8.  Construa um mapa de calor dos valores padronizados dos 20 primeiros estudantes.
 
 Identifique:
 
-   a. um estudante com tempo de deslocamento relativamente alto;
+a.  um estudante com tempo de deslocamento relativamente alto;
 
-   b. um estudante com número de faltas relativamente alto;
+b.  um estudante com número de faltas relativamente alto;
 
-   c. um estudante cujo perfil esteja relativamente próximo da média em várias variáveis.
+c.  um estudante cujo perfil esteja relativamente próximo da média em várias variáveis.
 
-9. Calcule:
+<!-- -->
 
-```r
+9.  Calcule:
+
+``` r
 dist(
   dados_quantitativos
 )
@@ -2187,7 +2203,7 @@ dist(
 
 e depois:
 
-```r
+``` r
 dist(
   scale(
     dados_quantitativos
@@ -2199,17 +2215,21 @@ Compare as duas abordagens e explique por que as distâncias não têm o mesmo s
 
 10. Utilizando as variáveis padronizadas:
 
-   a. construa a matriz de distâncias;
+<!-- -->
 
-   b. encontre os cinco estudantes mais próximos de E001;
+a.  construa a matriz de distâncias;
 
-   c. encontre os cinco estudantes mais distantes de E001;
+b.  encontre os cinco estudantes mais próximos de E001;
 
-   d. examine os perfis desses estudantes.
+c.  encontre os cinco estudantes mais distantes de E001;
+
+d.  examine os perfis desses estudantes.
+
+<!-- -->
 
 11. Construa um gráfico de perfis para os estudantes:
 
-```r
+``` r
 E001
 E002
 E003
@@ -2224,21 +2244,25 @@ Interprete pelo menos dois contrastes entre os perfis.
 
 Utilize `curso` apenas como variável de identificação visual e responda:
 
-   a. há grande sobreposição entre os perfis?
+a.  há grande sobreposição entre os perfis?
 
-   b. algum curso parece apresentar um padrão claramente distinto?
+b.  algum curso parece apresentar um padrão claramente distinto?
 
-   c. quais são as limitações do gráfico quando muitas linhas são mostradas?
+c.  quais são as limitações do gráfico quando muitas linhas são mostradas?
+
+<!-- -->
 
 13. Calcule os perfis médios padronizados por curso e construa um gráfico de linhas.
 
 Explique o significado de um valor médio:
 
-   a. próximo de zero;
+a.  próximo de zero;
 
-   b. positivo;
+b.  positivo;
 
-   c. negativo.
+c.  negativo.
+
+<!-- -->
 
 14. Produza uma exploração multivariada completa das quatro variáveis quantitativas do banco contendo:
 

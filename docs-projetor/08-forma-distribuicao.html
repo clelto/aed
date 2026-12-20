@@ -64,6 +64,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./09-associacao-qualitativas.html" rel="next">
 <link href="./07-medidas-dispersao.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -248,6 +249,52 @@ window.Quarto = {
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Parte III — Análise Bivariada</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Alternar seção">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-associacao-qualitativas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribuições de frequências para dados bivariados e associação entre duas variáveis qualitativas</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-associacao-quantitativas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Associação entre duas variáveis quantitativas</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-qualitativa-quantitativa.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Associação entre uma variável qualitativa e uma quantitativa</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">Parte IV - Extensões para dados multivariados</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Alternar seção">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-extensoes-analise-multivariada.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Extensões para dados multivariados</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -265,6 +312,7 @@ window.Quarto = {
   <li><a href="#assimetria-positiva" id="toc-assimetria-positiva" class="nav-link" data-scroll-target="#assimetria-positiva"><span class="header-section-number">8.2.2</span> Assimetria positiva</a></li>
   <li><a href="#assimetria-negativa" id="toc-assimetria-negativa" class="nav-link" data-scroll-target="#assimetria-negativa"><span class="header-section-number">8.2.3</span> Assimetria negativa</a></li>
   <li><a href="#propriedades-relacionadas-à-simetria" id="toc-propriedades-relacionadas-à-simetria" class="nav-link" data-scroll-target="#propriedades-relacionadas-à-simetria"><span class="header-section-number">8.2.4</span> Propriedades relacionadas à simetria</a></li>
+  <li><a href="#simetria-a-partir-do-resumo-de-cinco-números" id="toc-simetria-a-partir-do-resumo-de-cinco-números" class="nav-link" data-scroll-target="#simetria-a-partir-do-resumo-de-cinco-números"><span class="header-section-number">8.2.5</span> Simetria a partir do resumo de cinco números</a></li>
   </ul></li>
   <li><a href="#coeficientes-de-assimetria" id="toc-coeficientes-de-assimetria" class="nav-link" data-scroll-target="#coeficientes-de-assimetria"><span class="header-section-number">8.3</span> Coeficientes de assimetria</a>
   <ul class="collapse">
@@ -355,9 +403,9 @@ Tabela&nbsp;8.1: Componentes de uma análise exploratória univariada.
 <div aria-describedby="tbl-componentes-analise-univariada-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 22%">
-<col style="width: 29%">
-<col style="width: 48%">
+<col style="width: 24%">
+<col style="width: 28%">
+<col style="width: 46%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -561,6 +609,129 @@ Figura&nbsp;8.2: Histograma e curva de densidade do tempo de deslocamento dos 80
 </div>
 </div>
 </section>
+<section id="simetria-a-partir-do-resumo-de-cinco-números" class="level3" data-number="8.2.5">
+<h3 data-number="8.2.5" class="anchored" data-anchor-id="simetria-a-partir-do-resumo-de-cinco-números"><span class="header-section-number">8.2.5</span> Simetria a partir do resumo de cinco números</h3>
+<p>O <strong>resumo de cinco números</strong> também fornece informações importantes sobre a forma de uma distribuição. Recorde que ele é formado por</p>
+<p><span class="math display">\[
+x_{(1)},\qquad Q_1,\qquad Q_2,\qquad Q_3,\qquad x_{(n)},
+\]</span></p>
+<p>em que</p>
+<ul>
+<li><span class="math inline">\(x_{(1)}\)</span> é o menor valor observado;</li>
+<li><span class="math inline">\(Q_1\)</span> é o primeiro quartil;</li>
+<li><span class="math inline">\(Q_2=Md\)</span> é a mediana;</li>
+<li><span class="math inline">\(Q_3\)</span> é o terceiro quartil;</li>
+<li><span class="math inline">\(x_{(n)}\)</span> é o maior valor observado.</li>
+</ul>
+<p>Quando a distribuição é <strong>simétrica ou aproximadamente simétrica</strong>, espera-se que esses valores apresentem certo equilíbrio em torno da mediana.</p>
+<p>Uma primeira comparação pode ser feita entre a distância da mediana ao menor valor e a distância da mediana ao maior valor:</p>
+<p><span class="math display">\[
+Q_2-x_{(1)} \approx x_{(n)}-Q_2.
+\]</span></p>
+<p>Assim, em uma distribuição aproximadamente simétrica, a extensão dos dados abaixo da mediana tende a ser semelhante à extensão observada acima dela.</p>
+<p>Também podemos examinar a posição da mediana dentro da caixa formada pelos quartis. Para uma distribuição aproximadamente simétrica, esperamos</p>
+<p><span class="math display">\[
+Q_2-Q_1 \approx Q_3-Q_2.
+\]</span></p>
+<p>Isto é, a mediana tende a estar aproximadamente no centro do intervalo interquartílico.</p>
+<p>Podemos ainda comparar as regiões externas ao intervalo interquartílico:</p>
+<p><span class="math display">\[
+Q_1-x_{(1)} \approx x_{(n)}-Q_3.
+\]</span></p>
+<p>Nesse caso, estamos verificando se a extensão da parte inferior da distribuição, entre o mínimo e <span class="math inline">\(Q_1\)</span>, é aproximadamente semelhante à extensão da parte superior, entre <span class="math inline">\(Q_3\)</span> e o máximo.</p>
+<p>Essas comparações podem ser organizadas da seguinte forma:</p>
+<p><span class="math display">\[
+\boxed{
+Q_2-x_{(1)}
+\approx
+x_{(n)}-Q_2
+}
+\]</span></p>
+<p><span class="math display">\[
+\boxed{
+Q_2-Q_1
+\approx
+Q_3-Q_2
+}
+\]</span></p>
+<p><span class="math display">\[
+\boxed{
+Q_1-x_{(1)}
+\approx
+x_{(n)}-Q_3
+}
+\]</span></p>
+<p>A ideia comum às três expressões é a existência de um <strong>equilíbrio das distâncias em torno da mediana</strong>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Uma leitura geométrica da simetria">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Uma leitura geométrica da simetria
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Em uma distribuição aproximadamente simétrica, esperamos encontrar certo equilíbrio entre as partes correspondentes do resumo de cinco números: - a mediana aproximadamente equidistante dos dois extremos; - a mediana aproximadamente equidistante de <span class="math inline">\(Q_1\)</span> e <span class="math inline">\(Q_3\)</span>; - <span class="math inline">\(Q_1\)</span> e <span class="math inline">\(Q_3\)</span> aproximadamente equidistantes dos respectivos extremos. Essas relações constituem indícios descritivos de simetria, e não condições matemáticas que precisem ser satisfeitas exatamente em uma amostra.</p>
+</div>
+</div>
+<p>Extensões abaixo e acima da mediana Podemos denominar <span class="math display">\[
+D_{\text{inf}} = Q_2-x_{(1)}
+\]</span> de extensão inferior em relação à mediana e <span class="math display">\[
+D_{\text{sup}} = x_{(n)}-Q_2
+\]</span> de extensão superior em relação à mediana.</p>
+<p>Em uma distribuição aproximadamente simétrica, <span class="math display">\[
+D_{\text{inf}} \approx D_{\text{sup}}.
+\]</span> Se, ao contrário, <span class="math display">\[
+D_{\text{sup}} &gt; D_{\text{inf}},
+\]</span> há indicação de que a distribuição se estende mais para valores elevados, o que pode ser compatível com assimetria à direita.</p>
+<p>Se <span class="math display">\[
+D_{\text{inf}} &gt; D_{\text{sup}},
+\]</span> a distribuição apresenta maior extensão para valores baixos, o que pode ser compatível com assimetria à esquerda.</p>
+<p>Entretanto, os extremos são sensíveis a observações muito afastadas. Por isso, essa comparação deve ser feita juntamente com outras informações, especialmente <span class="math display">\[
+Q_2-Q_1 \qquad\text{e}\qquad
+Q_3-Q_2,
+\]</span> que utilizam a região central da distribuição. Exemplo Considere o seguinte resumo de cinco números: <span class="math display">\[
+x_{(1)}=10,\qquad Q_1=20,\qquad Q_2=30,\qquad
+Q_3=40,\qquad x_{(n)}=50.
+\]</span> Comparando as distâncias da mediana aos extremos, <span class="math display">\[
+Q_2-x_{(1)} = 30-10 = 20
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_2 = 50-30 = 20.
+\]</span> Na região central, <span class="math display">\[
+Q_2-Q_1 = 30-20 = 10
+\]</span> e <span class="math display">\[
+Q_3-Q_2 = 40-30 = 10.
+\]</span> Nas regiões externas, <span class="math display">\[
+Q_1-x_{(1)} = 20-10 = 10
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_3 = 50-40 = 10.
+\]</span> Temos, portanto, <span class="math display">\[
+20=20,\qquad 10=10,\qquad 10=10.
+\]</span> O resumo de cinco números apresenta perfeito equilíbrio em torno da mediana, sendo compatível com uma distribuição simétrica.</p>
+<p>Agora suponha que o máximo seja alterado para <span class="math display">\[
+x_{(n)}=80,
+\]</span> mantendo os demais valores.</p>
+<p>Teríamos <span class="math display">\[
+Q_2-x_{(1)}=20
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_2=50.
+\]</span> Além disso, <span class="math display">\[
+Q_1-x_{(1)}=10
+\]</span> e <span class="math display">\[
+x_{(n)}-Q_3=40.
+\]</span> A distribuição passa a apresentar extensão muito maior para valores elevados, sugerindo uma cauda mais longa à direita. ::: {.callout-important title=“O resumo de cinco números fornece pistas, não uma conclusão isolada”} O resumo de cinco números é muito útil para investigar a forma da distribuição, mas não mostra todos os seus detalhes.</p>
+<p>Distribuições diferentes podem apresentar resumos de cinco números semelhantes. Por isso, a avaliação da simetria deve combinar:</p>
+<ul>
+<li>resumo de cinco números;</li>
+<li>posição da mediana no boxplot;</li>
+<li>comprimento dos bigodes;</li>
+<li>histograma ou gráfico de densidade;</li>
+<li>medidas de assimetria, quando utilizadas.</li>
+</ul>
+<p>A análise da forma é mais confiável quando <strong>medidas e gráficos apontam na mesma direção</strong>. :::</p>
+<p>:::</p>
+</section>
 </section>
 <section id="coeficientes-de-assimetria" class="level2" data-number="8.3">
 <h2 data-number="8.3" class="anchored" data-anchor-id="coeficientes-de-assimetria"><span class="header-section-number">8.3</span> Coeficientes de assimetria</h2>
@@ -575,13 +746,15 @@ Figura&nbsp;8.2: Histograma e curva de densidade do tempo de deslocamento dos 80
 <section id="primeiro-coeficiente-de-pearson" class="level3" data-number="8.3.1">
 <h3 data-number="8.3.1" class="anchored" data-anchor-id="primeiro-coeficiente-de-pearson"><span class="header-section-number">8.3.1</span> Primeiro coeficiente de Pearson</h3>
 <p>Uma forma clássica é comparar média e moda:</p>
-<p><span class="math display">\[A_{P1}
+<p><span class="math display">\[
+A_{P1}
 =
 \frac{
 \bar{x}-Mo
 }{
 s
-},\]</span></p>
+},
+\]</span></p>
 <p>em que <span class="math inline">\(Mo\)</span> representa a moda e <span class="math inline">\(s\)</span> o desvio padrão amostral.</p>
 <p>A ideia é simples: quanto maior a diferença entre média e moda em relação ao desvio padrão, maior a indicação de assimetria.</p>
 <p>Entretanto, esse coeficiente possui uma limitação importante: a moda pode ser pouco estável ou difícil de definir, especialmente para variáveis quantitativas contínuas.</p>
@@ -723,10 +896,10 @@ Tabela&nbsp;8.2: Comparação entre coeficientes de assimetria.
 <div aria-describedby="tbl-coeficientes-assimetria-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 21%">
+<col style="width: 23%">
+<col style="width: 25%">
 <col style="width: 27%">
-<col style="width: 29%">
-<col style="width: 21%">
+<col style="width: 23%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1060,9 +1233,9 @@ Tabela&nbsp;8.4: Classificação tradicional pelo excesso de curtose.
 <div aria-describedby="tbl-classificacao-curtose-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 24%">
+<col style="width: 25%">
 <col style="width: 30%">
-<col style="width: 45%">
+<col style="width: 44%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1495,9 +1668,9 @@ Tabela&nbsp;8.6: Medidas sensíveis e resistentes úteis na análise univariada.
 <div aria-describedby="tbl-sensiveis-resistentes-forma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 22%">
-<col style="width: 37%">
-<col style="width: 40%">
+<col style="width: 25%">
+<col style="width: 36%">
+<col style="width: 38%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1623,9 +1796,9 @@ Tabela&nbsp;8.8: Roteiro para uma análise exploratória univariada integrada.
 <div aria-describedby="tbl-roteiro-univariado-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 56%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 52%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -2508,9 +2681,9 @@ Tabela&nbsp;8.13: Cuidados na interpretação da forma de uma distribuição.
 <div aria-describedby="tbl-cuidados-forma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 23%">
-<col style="width: 41%">
-<col style="width: 35%">
+<col style="width: 25%">
+<col style="width: 40%">
+<col style="width: 34%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -2568,11 +2741,11 @@ Tabela&nbsp;8.14: Propriedades de medidas de forma estudadas no capítulo.
 <div aria-describedby="tbl-propriedades-forma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 18%">
-<col style="width: 18%">
-<col style="width: 22%">
-<col style="width: 23%">
-<col style="width: 18%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -3434,6 +3607,9 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="./09-associacao-qualitativas.html" class="pagination-link" aria-label="Distribuições de frequências para dados bivariados e associação entre duas variáveis qualitativas">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Distribuições de frequências para dados bivariados e associação entre duas variáveis qualitativas</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->

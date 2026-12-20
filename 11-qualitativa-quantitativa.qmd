@@ -629,6 +629,386 @@ Neste contexto, podemos dizer que a variável qualitativa está associada à qua
 A mudança pode envolver centro, dispersão, forma ou uma combinação desses aspectos.
 :::
 
+
+
+## Quantificando a associação por meio da variância
+
+Até aqui, avaliamos a associação entre uma variável qualitativa e uma variável quantitativa comparando as distribuições da variável quantitativa entre os grupos.
+
+Diferenças de médias, medianas, dispersões e formas, juntamente com as representações gráficas, permitem identificar se os grupos apresentam comportamentos distintos.
+
+Podemos avançar um pouco mais e perguntar:
+
+> **Quanto da variabilidade total da variável quantitativa está relacionado às diferenças entre as categorias da variável qualitativa?**
+
+Uma forma de responder a essa pergunta consiste em comparar:
+
+1. a variabilidade da variável quantitativa quando todos os indivíduos são considerados conjuntamente;
+2. a variabilidade que permanece **dentro dos grupos** depois que os indivíduos são separados segundo a variável qualitativa.
+
+Considere:
+
+- \(G\): variável qualitativa, com categorias \(g_1,g_2,\ldots,g_k\);
+- \(Y\): variável quantitativa;
+- \(n_j\): número de observações pertencentes ao grupo \(g_j\);
+- \(n\): número total de observações.
+
+### Variância total
+
+Inicialmente, ignoramos a informação sobre os grupos e calculamos a variância de \(Y\) considerando conjuntamente todas as observações:
+
+\[
+\operatorname{Var}(Y)
+=
+\frac{1}{n}
+\sum_{i=1}^{n}
+(y_i-\bar{y})^2.
+\]
+
+Essa quantidade mede a **variabilidade total** existente nos dados.
+
+Se as categorias da variável qualitativa estiverem relacionadas aos valores de \(Y\), parte dessa variabilidade poderá ser atribuída às diferenças existentes entre os grupos.
+
+### Variâncias dentro dos grupos
+
+Em seguida, calculamos separadamente a variância de \(Y\) dentro de cada categoria de \(G\).
+
+Para o grupo \(g_j\),
+
+\[
+\operatorname{Var}_j(Y)
+=
+\frac{1}{n_j}
+\sum_{i \in g_j}
+(y_i-\bar{y}_j)^2,
+\]
+
+em que \(\bar{y}_j\) é a média da variável quantitativa no grupo \(g_j\).
+
+Teremos, portanto,
+
+\[
+\operatorname{Var}_1(Y),
+\operatorname{Var}_2(Y),
+\ldots,
+\operatorname{Var}_k(Y).
+\]
+
+Essas variâncias descrevem a heterogeneidade que permanece **entre indivíduos pertencentes ao mesmo grupo**.
+
+Entretanto, simplesmente calcular a média aritmética dessas variâncias não é adequado quando os grupos possuem tamanhos diferentes.
+
+Um grupo com 40 indivíduos deve ter maior participação na medida global do que um grupo com apenas 5 indivíduos.
+
+Por isso, utilizamos uma **média ponderada das variâncias dentro dos grupos**.
+
+### Variância média dentro dos grupos
+
+A variância média dentro dos grupos é definida por
+
+\[
+\overline{\operatorname{Var}}(Y)
+=
+\frac{
+\displaystyle
+\sum_{j=1}^{k}
+n_j\operatorname{Var}_j(Y)
+}{
+\displaystyle
+\sum_{j=1}^{k} n_j
+}.
+\]
+
+Como
+
+\[
+\sum_{j=1}^{k}n_j=n,
+\]
+
+podemos escrever também
+
+\[
+\overline{\operatorname{Var}}(Y)
+=
+\sum_{j=1}^{k}
+\frac{n_j}{n}
+\operatorname{Var}_j(Y).
+\]
+
+Assim, cada variância é ponderada pela proporção de indivíduos pertencentes ao respectivo grupo.
+
+::: {.callout-note title="Por que ponderar?"}
+
+Suponha dois grupos:
+
+- grupo A: \(n_A=90\);
+- grupo B: \(n_B=10\).
+
+Uma média simples das duas variâncias daria peso de 50% a cada grupo.
+
+Isso faria com que o grupo B, mesmo possuindo apenas 10% das observações, tivesse a mesma influência que o grupo A.
+
+A ponderação por \(n_j\) preserva a participação de cada grupo no conjunto de dados.
+
+:::
+
+### Interpretando a variância dentro dos grupos
+
+A comparação entre
+
+\[
+\operatorname{Var}(Y)
+\]
+
+e
+
+\[
+\overline{\operatorname{Var}}(Y)
+\]
+
+é particularmente informativa.
+
+Se
+
+\[
+\overline{\operatorname{Var}}(Y)
+\approx
+\operatorname{Var}(Y),
+\]
+
+separar os indivíduos segundo as categorias de \(G\) praticamente não reduz a variabilidade.
+
+Nesse caso, conhecer a categoria à qual um indivíduo pertence acrescenta pouca informação sobre \(Y\).
+
+Por outro lado, se
+
+\[
+\overline{\operatorname{Var}}(Y)
+\ll
+\operatorname{Var}(Y),
+\]
+
+a variabilidade dentro dos grupos é muito menor do que a variabilidade observada globalmente.
+
+Isso indica que uma parcela importante da heterogeneidade total está relacionada às diferenças existentes **entre os grupos**.
+
+Em outras palavras, conhecer a categoria de \(G\) ajuda a explicar descritivamente os diferentes valores assumidos por \(Y\).
+
+### Grau de associação baseado na redução da variância
+
+Podemos transformar essa comparação em uma medida entre 0 e 1.
+
+Definimos o grau de associação por
+
+\[
+R^2
+=
+\frac{
+\operatorname{Var}(Y)
+-
+\overline{\operatorname{Var}}(Y)
+}{
+\operatorname{Var}(Y)
+}.
+\]
+
+Equivalentemente,
+
+\[
+R^2
+=
+1-
+\frac{
+\overline{\operatorname{Var}}(Y)
+}{
+\operatorname{Var}(Y)
+}.
+\]
+
+Essa medida representa a **redução relativa da variabilidade** obtida quando a variável qualitativa é utilizada para separar as observações em grupos.
+
+Temos
+
+\[
+0\leq R^2\leq1.
+\]
+
+Quanto mais próximo de zero estiver \(R^2\), menor é a redução da variabilidade produzida pela divisão em grupos.
+
+Quanto mais próximo de 1, maior é a parcela da variabilidade total associada às diferenças entre as categorias.
+
+Podemos também expressar o resultado em porcentagem:
+
+\[
+100R^2\%.
+\]
+
+Assim, um resultado
+
+\[
+R^2=0{,}40
+\]
+
+pode ser interpretado, descritivamente, dizendo que aproximadamente
+
+\[
+40\%
+\]
+
+da variabilidade observada em \(Y\) está associada às diferenças entre as categorias de \(G\).
+
+::: {.callout-important title="O que significa 'explicar' a variabilidade?"}
+
+Neste contexto, dizer que uma porcentagem da variabilidade é **explicada** pela variável qualitativa possui sentido exclusivamente **descritivo**.
+
+Isso não significa que a variável qualitativa seja necessariamente a causa das diferenças observadas.
+
+Por exemplo, se estudantes de diferentes turnos apresentam notas distintas, um valor elevado de \(R^2\) indica que a separação por turno organiza uma parcela importante da variabilidade das notas.
+
+Não podemos concluir, somente com essa análise, que o turno seja a causa dessas diferenças.
+
+:::
+
+### Outra forma de compreender o \(R^2\)
+
+A variabilidade total pode ser vista como composta por duas partes:
+
+\[
+\text{variabilidade total}
+=
+\text{variabilidade entre os grupos}
++
+\text{variabilidade dentro dos grupos}.
+\]
+
+Nesse sentido,
+
+\[
+\operatorname{Var}(Y)
+-
+\overline{\operatorname{Var}}(Y)
+\]
+
+representa a parcela da variabilidade relacionada às diferenças entre os grupos.
+
+Assim,
+
+\[
+R^2
+=
+\frac{
+\text{variabilidade entre os grupos}
+}{
+\text{variabilidade total}
+}.
+\]
+
+Essa interpretação torna mais clara a lógica da medida:
+
+- se os grupos possuem médias muito semelhantes, a separação em categorias tende a reduzir pouco a variabilidade;
+- se os grupos apresentam centros bastante diferentes, a separação tende a reduzir mais a variabilidade.
+
+### Exemplo
+
+Considere três grupos de estudantes, A, B e C.
+
+Suponha que a variância global das notas seja
+
+\[
+\operatorname{Var}(Y)=25.
+\]
+
+Depois de calcular as variâncias dentro de cada grupo e ponderá-las pelos respectivos tamanhos, obtemos
+
+\[
+\overline{\operatorname{Var}}(Y)=15.
+\]
+
+Então,
+
+\[
+R^2
+=
+1-\frac{15}{25}
+=
+1-0{,}60
+=
+0{,}40.
+\]
+
+Portanto,
+
+\[
+R^2=0{,}40.
+\]
+
+Podemos dizer que **40% da variabilidade das notas observadas está associada às diferenças entre os grupos**, enquanto os outros 60% correspondem à variabilidade existente dentro dos próprios grupos.
+
+Observe que essa interpretação não exige testes de hipóteses nem afirmações sobre uma população. Trata-se de uma descrição da estrutura dos dados analisados.
+
+::: {.callout-note title="Uma conexão importante"}
+
+A medida apresentada nesta seção está diretamente relacionada à decomposição da variabilidade utilizada posteriormente em **análise de variância** e **regressão**.
+
+Neste capítulo, porém, seu uso é exclusivamente exploratório e descritivo.
+
+Em outros contextos, essa proporção de variabilidade explicada também aparece associada ao conceito de **eta quadrado** (\(\eta^2\)).
+
+:::
+
+### Um cuidado com o cálculo da variância
+
+Nesta seção, estamos utilizando a variância descritiva
+
+\[
+\operatorname{Var}(Y)
+=
+\frac{1}{n}
+\sum_{i=1}^{n}(y_i-\bar y)^2.
+\]
+
+Da mesma forma, dentro de cada grupo utilizamos
+
+\[
+\operatorname{Var}_j(Y)
+=
+\frac{1}{n_j}
+\sum_{i\in g_j}(y_i-\bar y_j)^2.
+\]
+
+Essa escolha garante a decomposição exata da variabilidade utilizada na definição de \(R^2\).
+
+::: {.callout-warning title="A função `var()` do R"}
+
+A função
+
+```r
+var(x)
+```
+
+utiliza, por padrão, o divisor
+
+\[
+n-1,
+\]
+
+produzindo a variância amostral.
+
+Para reproduzir diretamente a medida apresentada nesta seção, utilizaremos a variância com divisor \(n\).
+
+Uma forma simples de calculá-la no R é:
+
+```r
+var_n <- function(x) {
+  mean((x - mean(x))^2)
+}
+```
+
+Esse detalhe é importante porque não devemos misturar, na mesma decomposição, variâncias calculadas com denominadores diferentes.
+
+:::
+
+
 ## Tamanhos de grupo diferentes
 
 Na prática, as categorias frequentemente possuem números diferentes de observações.
